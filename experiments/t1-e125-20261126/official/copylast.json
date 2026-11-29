@@ -1,0 +1,29 @@
+{
+  "id": "5f303b71da21423b96818821533ae398",
+  "task": "T1",
+  "model": "CopyLast",
+  "setting": null,
+  "mode": null,
+  "target": null,
+  "phase": "p3",
+  "split": "test",
+  "bundle_key": "T1:test",
+  "filename": "copylast_E12.5.h5ad",
+  "bytes": 21127760,
+  "sha256": "ee5617d8315b5254534d9d642bda86ef521a71aa142ec928aa4f4b6fba2dde21",
+  "status": "scored",
+  "reject_reason": null,
+  "headline": 68.7773,
+  "created_at": "2026-11-26T11:43:09+00:00",
+  "scored_at": "2026-11-26T11:44:54+00:00",
+  "team": "Statistic",
+  "metrics": {
+    "de_score": 66.9027,
+    "de_direction": 76.6463,
+    "mmd_u": 64.8659,
+    "variogram": 67.1513
+  },
+  "rank": 511,
+  "board_size": 605,
+  "shows_scores": true
+}

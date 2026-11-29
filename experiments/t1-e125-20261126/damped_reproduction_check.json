@@ -1,0 +1,61 @@
+{
+  "seed": 20261122,
+  "target": "E12.5",
+  "hidden_truth_used": false,
+  "scope": "Artifact reproduction, not a new accuracy experiment.",
+  "data_files": {
+    "E8.5_RNA.h5ad": "8eab2d0ccaa89f92861b09816b76b6a731b8ed6b5995e4af196d9ed8ff76e504",
+    "E9.5_RNA.h5ad": "0296e0043842f944a663f3c11ac1542d1bbee733c1cd657bd56f75af65958361",
+    "E10.5_RNA.h5ad": "974e04e7fe64fb96142f17994a9678d4cebd4f1868dec4de034eda4245b7dd6c"
+  },
+  "shape": [
+    2000,
+    32285
+  ],
+  "fitted_steps": [
+    0.002826262674062268,
+    0.4385599666021456,
+    0.0,
+    0.22951094738547606,
+    0.0,
+    0.0,
+    0.1604361330782678,
+    0.3777508848506688,
+    0.18987357667028498,
+    0.24024587078939663,
+    0.4886701321393816,
+    0.14885600686514788
+  ],
+  "unique_source_cells": 2000,
+  "source_indices_sha256": "3e76b9e6ba3d707f7ae889140f9bbcfed1fd4e65230b166aaeffe54d1ff7f6cd",
+  "versions": {
+    "numpy": "2.4.6",
+    "scipy": "1.18.0",
+    "anndata": "0.13.4",
+    "pandas": "3.0.3",
+    "scikit-learn": "1.9.0",
+    "threadpoolctl": "3.5.0"
+  },
+  "outputs": {
+    "copylast": {
+      "filename": "copylast_E12.5.h5ad",
+      "sha256": "ee5617d8315b5254534d9d642bda86ef521a71aa142ec928aa4f4b6fba2dde21",
+      "bytes": 21127760,
+      "reference_sha256": "ee5617d8315b5254534d9d642bda86ef521a71aa142ec928aa4f4b6fba2dde21",
+      "matrix_max_absolute_difference": 0.0,
+      "matrix_exact_match": true
+    },
+    "damped_group": {
+      "filename": "damped_group_E12.5.h5ad",
+      "sha256": "45eb60e67381f57b61fbef010f8a9d1da1b8989c3434c8ad8759683a892e7121",
+      "bytes": 33291288,
+      "reference_sha256": "45eb60e67381f57b61fbef010f8a9d1da1b8989c3434c8ad8759683a892e7121",
+      "matrix_max_absolute_difference": 0.0,
+      "matrix_exact_match": true
+    }
+  },
+  "checked_on": "2026-11-30",
+  "source_indices_match_frozen": true,
+  "coefficients_match_frozen": true,
+  "script_sha256": "b1a244ca26d58631cc64f339a8bb226005d17c29ac1a4b1018852b4f295c7d6a"
+}

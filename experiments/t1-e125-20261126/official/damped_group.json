@@ -1,0 +1,29 @@
+{
+  "id": "8f58a1c888b84b8497521d25b201fd42",
+  "task": "T1",
+  "model": "Damped group",
+  "setting": null,
+  "mode": null,
+  "target": null,
+  "phase": "p3",
+  "split": "test",
+  "bundle_key": "T1:test",
+  "filename": "damped_group_E12.5.h5ad",
+  "bytes": 33291288,
+  "sha256": "45eb60e67381f57b61fbef010f8a9d1da1b8989c3434c8ad8759683a892e7121",
+  "status": "scored",
+  "reject_reason": null,
+  "headline": 69.5202,
+  "created_at": "2026-11-26T11:35:13+00:00",
+  "scored_at": "2026-11-26T11:36:58+00:00",
+  "team": "Statistic",
+  "metrics": {
+    "de_score": 67.1123,
+    "de_direction": 77.0816,
+    "mmd_u": 66.2864,
+    "variogram": 67.9291
+  },
+  "rank": 511,
+  "board_size": 605,
+  "shows_scores": true
+}
