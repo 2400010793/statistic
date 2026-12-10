@@ -1,0 +1,28 @@
+{
+  "frozen_parameters_and_indices_identical_after_numerical_fix": true,
+  "checked_fields": [
+    "sources",
+    "source_groups",
+    "early_means",
+    "middle_means",
+    "middle_A",
+    "middle_B",
+    "middle_indices_A",
+    "middle_indices_B",
+    "e10_fold0",
+    "e10_fold1",
+    "pca_mean",
+    "pca_components",
+    "cluster_centers",
+    "e10_groups",
+    "fold0_copylast_coefficients",
+    "fold0_global_cross_coefficients",
+    "fold0_group_naive_coefficients",
+    "fold0_group_cross_coefficients",
+    "fold1_copylast_coefficients",
+    "fold1_global_cross_coefficients",
+    "fold1_group_naive_coefficients",
+    "fold1_group_cross_coefficients"
+  ],
+  "scope": "Only sparse-mean numerical implementation changed before first successful evaluation."
+}

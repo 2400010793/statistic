@@ -1,0 +1,433 @@
+{
+  "aggregates": {
+    "copylast": {
+      "fixed_within_rmse": {
+        "mean": 0.07119603458061695,
+        "min": 0.07059797516420885,
+        "max": 0.07172261056556789
+      },
+      "fixed_equal_rmse": {
+        "mean": 0.07018792383164811,
+        "min": 0.06992060511806085,
+        "max": 0.07048848514639755
+      },
+      "pooled_rmse": {
+        "mean": 0.06561303311436975,
+        "min": 0.06533669958069634,
+        "max": 0.06594714740987934
+      },
+      "cosine": {
+        "mean": -0.0330691014259835,
+        "min": -0.09640893139151559,
+        "max": 0.017075113721625332
+      },
+      "mmd2": {
+        "mean": 0.08480620472790952,
+        "min": 0.08274163931309153,
+        "max": 0.0871078037461616
+      },
+      "covariance_rel": {
+        "mean": 0.8034573882358913,
+        "min": 0.7963328432316006,
+        "max": 0.8134931329390439
+      },
+      "reassigned_cells": {
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      }
+    },
+    "global_cross": {
+      "fixed_within_rmse": {
+        "mean": 0.07094443343594008,
+        "min": 0.07030289880190589,
+        "max": 0.07147717052183948
+      },
+      "fixed_equal_rmse": {
+        "mean": 0.06979502363690464,
+        "min": 0.06957294694690283,
+        "max": 0.07007998019203246
+      },
+      "pooled_rmse": {
+        "mean": 0.06511956723484992,
+        "min": 0.0648533001295967,
+        "max": 0.06546269461929896
+      },
+      "cosine": {
+        "mean": 0.07426825959843036,
+        "min": 0.02631679463970102,
+        "max": 0.1102131794466357
+      },
+      "mmd2": {
+        "mean": 0.08321584704728244,
+        "min": 0.08116474254384332,
+        "max": 0.08557943191533912
+      },
+      "covariance_rel": {
+        "mean": 0.8024657256506025,
+        "min": 0.7952612752722261,
+        "max": 0.8127724539712683
+      },
+      "reassigned_cells": {
+        "mean": 24.666666666666668,
+        "min": 21.0,
+        "max": 27.0
+      }
+    },
+    "group_naive": {
+      "fixed_within_rmse": {
+        "mean": 0.07059637224112077,
+        "min": 0.06997072833555565,
+        "max": 0.0711366459201278
+      },
+      "fixed_equal_rmse": {
+        "mean": 0.06927978003817535,
+        "min": 0.06904640807318885,
+        "max": 0.06956681670528778
+      },
+      "pooled_rmse": {
+        "mean": 0.06502377781525001,
+        "min": 0.06475138801098816,
+        "max": 0.06536809211304039
+      },
+      "cosine": {
+        "mean": 0.08947947317634854,
+        "min": 0.041469845043871495,
+        "max": 0.1261308266506355
+      },
+      "mmd2": {
+        "mean": 0.0826522755773988,
+        "min": 0.08058913944429553,
+        "max": 0.08499576733145031
+      },
+      "covariance_rel": {
+        "mean": 0.8048044506731191,
+        "min": 0.7972136810460039,
+        "max": 0.8158421216057431
+      },
+      "reassigned_cells": {
+        "mean": 6.833333333333333,
+        "min": 5.0,
+        "max": 9.0
+      }
+    },
+    "group_cross": {
+      "fixed_within_rmse": {
+        "mean": 0.07062975201895143,
+        "min": 0.06998267971425114,
+        "max": 0.07116991327879574
+      },
+      "fixed_equal_rmse": {
+        "mean": 0.06931954402353178,
+        "min": 0.06911952790030824,
+        "max": 0.06958759250451717
+      },
+      "pooled_rmse": {
+        "mean": 0.06493313679750715,
+        "min": 0.06466405554615247,
+        "max": 0.06527668942306732
+      },
+      "cosine": {
+        "mean": 0.10345838623934152,
+        "min": 0.05653886002128897,
+        "max": 0.13829721911499115
+      },
+      "mmd2": {
+        "mean": 0.08241695297326358,
+        "min": 0.08035997862507667,
+        "max": 0.0847632404645932
+      },
+      "covariance_rel": {
+        "mean": 0.8034932453091842,
+        "min": 0.7958835445958888,
+        "max": 0.8145468924773129
+      },
+      "reassigned_cells": {
+        "mean": 11.666666666666666,
+        "min": 8.0,
+        "max": 14.0
+      }
+    }
+  },
+  "comparisons": {
+    "copylast": {
+      "paired": [
+        {
+          "fold": 0,
+          "pool": 0,
+          "relative_rmse_improvement": 0.007706039732991665,
+          "differences": {
+            "fixed_within_rmse": -0.0005526972867721525,
+            "fixed_equal_rmse": -0.000908794085282591,
+            "pooled_rmse": -0.0006726440345438678,
+            "cosine": 0.12122210539336582,
+            "mmd2": -0.002381660688014861,
+            "covariance_rel": -0.000245950379080484,
+            "reassigned_cells": 12
+          }
+        },
+        {
+          "fold": 0,
+          "pool": 1,
+          "relative_rmse_improvement": 0.00744076627072543,
+          "differences": {
+            "fixed_within_rmse": -0.0005306144435140991,
+            "fixed_equal_rmse": -0.0008169163120502337,
+            "pooled_rmse": -0.0006655145056759515,
+            "cosine": 0.15294779141280457,
+            "mmd2": -0.002365513829366936,
+            "covariance_rel": 0.001053759538269028,
+            "reassigned_cells": 8
+          }
+        },
+        {
+          "fold": 0,
+          "pool": 2,
+          "relative_rmse_improvement": 0.008698595986199154,
+          "differences": {
+            "fixed_within_rmse": -0.00061509203407141,
+            "fixed_equal_rmse": -0.0009008926418803825,
+            "pooled_rmse": -0.0006936969040681473,
+            "cosine": 0.13393930289202083,
+            "mmd2": -0.0024519741372467097,
+            "covariance_rel": -4.9716764544571745e-05,
+            "reassigned_cells": 13
+          }
+        },
+        {
+          "fold": 1,
+          "pool": 0,
+          "relative_rmse_improvement": 0.007694714166268435,
+          "differences": {
+            "fixed_within_rmse": -0.0005512168243197724,
+            "fixed_equal_rmse": -0.0008954625873903166,
+            "pooled_rmse": -0.0006774385830027874,
+            "cosine": 0.12222905372554424,
+            "mmd2": -0.0023590243254891785,
+            "covariance_rel": -0.0006546678662028294,
+            "reassigned_cells": 13
+          }
+        },
+        {
+          "fold": 1,
+          "pool": 1,
+          "relative_rmse_improvement": 0.007483234254273219,
+          "differences": {
+            "fixed_within_rmse": -0.0005327793313580492,
+            "fixed_equal_rmse": -0.0008010772177526049,
+            "pooled_rmse": -0.0006704579868120203,
+            "cosine": 0.15399844745507751,
+            "mmd2": -0.0023445632815684014,
+            "covariance_rel": 0.0005610165470287809,
+            "reassigned_cells": 10
+          }
+        },
+        {
+          "fold": 1,
+          "pool": 2,
+          "relative_rmse_improvement": 0.008715482965716115,
+          "differences": {
+            "fixed_within_rmse": -0.0006152954499577118,
+            "fixed_equal_rmse": -0.0008871360043417736,
+            "pooled_rmse": -0.0006996258870728411,
+            "cosine": 0.13482822511313713,
+            "mmd2": -0.002432774266189666,
+            "covariance_rel": -0.0004492986357117479,
+            "reassigned_cells": 14
+          }
+        }
+      ],
+      "mean_relative_rmse_improvement": 0.007956472229362336,
+      "rmse_wins_out_of_6": 6,
+      "preregistered_component_criterion_met": true,
+      "equal_weight_mean_rmse_difference": -0.0008683798081163171
+    },
+    "global_cross": {
+      "paired": [
+        {
+          "fold": 0,
+          "pool": 0,
+          "relative_rmse_improvement": 0.004298676637596643,
+          "differences": {
+            "fixed_within_rmse": -0.00030725724304374313,
+            "fixed_equal_rmse": -0.00048530249340929255,
+            "pooled_rmse": -0.00018924458344422856,
+            "cosine": 0.02808403966835546,
+            "mmd2": -0.0008047639187666461,
+            "covariance_rel": 0.0009437287199298705,
+            "reassigned_cells": -15
+          }
+        },
+        {
+          "fold": 0,
+          "pool": 1,
+          "relative_rmse_improvement": 0.004421558727698116,
+          "differences": {
+            "fixed_within_rmse": -0.000314353103843118,
+            "fixed_equal_rmse": -0.0004673829736734775,
+            "pooled_rmse": -0.00017777305952461353,
+            "cosine": 0.02994100155235665,
+            "mmd2": -0.0007807556933439042,
+            "covariance_rel": 0.00177443850604464,
+            "reassigned_cells": -13
+          }
+        },
+        {
+          "fold": 0,
+          "pool": 2,
+          "relative_rmse_improvement": 0.004502385176745838,
+          "differences": {
+            "fixed_within_rmse": -0.000317029069393307,
+            "fixed_equal_rmse": -0.0004923876875152916,
+            "pooled_rmse": -0.0001795415595983174,
+            "cosine": 0.02767671699742541,
+            "mmd2": -0.0007586591532553477,
+            "covariance_rel": 0.0010396153355024529,
+            "reassigned_cells": -13
+          }
+        },
+        {
+          "fold": 1,
+          "pool": 0,
+          "relative_rmse_improvement": 0.00433214105094748,
+          "differences": {
+            "fixed_within_rmse": -0.00030928821929233907,
+            "fixed_equal_rmse": -0.00047331577301670813,
+            "pooled_rmse": -0.00019735239812841698,
+            "cosine": 0.029049101633047122,
+            "mmd2": -0.0008387591264632094,
+            "covariance_rel": 0.0005185671854828211,
+            "reassigned_cells": -14
+          }
+        },
+        {
+          "fold": 1,
+          "pool": 1,
+          "relative_rmse_improvement": 0.0045072658011785505,
+          "differences": {
+            "fixed_within_rmse": -0.00031994177870471596,
+            "fixed_equal_rmse": -0.00045341904659458587,
+            "pooled_rmse": -0.00018600519623164502,
+            "cosine": 0.03146612973441164,
+            "mmd2": -0.0008161914507459206,
+            "covariance_rel": 0.001266498880868494,
+            "reassigned_cells": -11
+          }
+        },
+        {
+          "fold": 1,
+          "pool": 2,
+          "relative_rmse_improvement": 0.0045548489907513146,
+          "differences": {
+            "fixed_within_rmse": -0.00032021908765475504,
+            "fixed_equal_rmse": -0.00048106970602777854,
+            "pooled_rmse": -0.00018866582712936952,
+            "cosine": 0.028923770259870668,
+            "mmd2": -0.0007942351015381988,
+            "covariance_rel": 0.0006222693236627164,
+            "reassigned_cells": -12
+          }
+        }
+      ],
+      "mean_relative_rmse_improvement": 0.00443614606415299,
+      "rmse_wins_out_of_6": 6,
+      "preregistered_component_criterion_met": true,
+      "equal_weight_mean_rmse_difference": -0.0004754796133728557
+    },
+    "group_naive": {
+      "paired": [
+        {
+          "fold": 0,
+          "pool": 0,
+          "relative_rmse_improvement": -0.00046765430443951317,
+          "differences": {
+            "fixed_within_rmse": 3.326735866793218e-05,
+            "fixed_equal_rmse": 1.8114058558268975e-05,
+            "pooled_rmse": -8.733246483569324e-05,
+            "cosine": 0.012166392464355663,
+            "mmd2": -0.00022916081921886544,
+            "covariance_rel": -0.001287823811310207,
+            "reassigned_cells": 6
+          }
+        },
+        {
+          "fold": 0,
+          "pool": 1,
+          "relative_rmse_improvement": -0.0007835101028195179,
+          "differences": {
+            "fixed_within_rmse": 5.5414357040456386e-05,
+            "fixed_equal_rmse": 5.793213225957494e-05,
+            "pooled_rmse": -8.681411518150772e-05,
+            "cosine": 0.015069014977417472,
+            "mmd2": -0.0002223862490811912,
+            "covariance_rel": -0.0012952291284301642,
+            "reassigned_cells": 3
+          }
+        },
+        {
+          "fold": 0,
+          "pool": 2,
+          "relative_rmse_improvement": -0.0001915385869648567,
+          "differences": {
+            "fixed_within_rmse": 1.3423623623678993e-05,
+            "fixed_equal_rmse": 2.0775799229391656e-05,
+            "pooled_rmse": -9.077578685941223e-05,
+            "cosine": 0.013722867190424731,
+            "mmd2": -0.00023759620641272683,
+            "covariance_rel": -0.0012886896987005514,
+            "reassigned_cells": 6
+          }
+        },
+        {
+          "fold": 1,
+          "pool": 0,
+          "relative_rmse_improvement": -0.0004602511046087887,
+          "differences": {
+            "fixed_within_rmse": 3.2701696124001756e-05,
+            "fixed_equal_rmse": 3.311307649854489e-05,
+            "pooled_rmse": -9.156425773730603e-05,
+            "cosine": 0.012651824120991612,
+            "mmd2": -0.00023954415698912435,
+            "covariance_rel": -0.0013187994694119354,
+            "reassigned_cells": 5
+          }
+        },
+        {
+          "fold": 1,
+          "pool": 1,
+          "relative_rmse_improvement": -0.000757968807828302,
+          "differences": {
+            "fixed_within_rmse": 5.352025283233974e-05,
+            "fixed_equal_rmse": 7.311982711939724e-05,
+            "pooled_rmse": -9.14026899730691e-05,
+            "cosine": 0.015866744460740587,
+            "mmd2": -0.00023252686685711066,
+            "covariance_rel": -0.001346553625640956,
+            "reassigned_cells": 4
+          }
+        },
+        {
+          "fold": 1,
+          "pool": 2,
+          "relative_rmse_improvement": -0.00017080540648617415,
+          "differences": {
+            "fixed_within_rmse": 1.1951378695487791e-05,
+            "fixed_equal_rmse": 3.55290184734236e-05,
+            "pooled_rmse": -9.595679187017481e-05,
+            "cosine": 0.014396635164027699,
+            "mmd2": -0.00025072132625243715,
+            "covariance_rel": -0.0013301364501150381,
+            "reassigned_cells": 5
+          }
+        }
+      ],
+      "mean_relative_rmse_improvement": -0.0004719547188578588,
+      "rmse_wins_out_of_6": 0,
+      "preregistered_component_criterion_met": false,
+      "equal_weight_mean_rmse_difference": 3.976398535643355e-05
+    }
+  },
+  "scope": "E10.5 calibrated cell-holdout diagnostic, 2 folds x 3 source pools; no independent temporal or biological replicates.",
+  "decision_rule": "mean paired relative primary-RMSE improvement >= 0.1% and wins >= 5/6",
+  "official_scores_generated": false
+}

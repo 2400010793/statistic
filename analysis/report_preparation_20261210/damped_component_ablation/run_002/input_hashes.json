@@ -1,0 +1,11 @@
+{
+  "data/raw/T1/E8.5_RNA.h5ad": "8eab2d0ccaa89f92861b09816b76b6a731b8ed6b5995e4af196d9ed8ff76e504",
+  "data/raw/T1/E9.5_RNA.h5ad": "0296e0043842f944a663f3c11ac1542d1bbee733c1cd657bd56f75af65958361",
+  "data/p3/T1/E10.5_RNA.h5ad": "974e04e7fe64fb96142f17994a9678d4cebd4f1868dec4de034eda4245b7dd6c",
+  "panels/T1__test.genes.txt": "2aeae4cd284933956242bbc9c5ab4f565c1d2acc7cc3fd3037977e4bce8be4bf",
+  "analysis/report_preparation_20261210/damped_component_ablation/protocol.md": "1ce779793d775f05c16d03f786ba38a5d97c52b1394351e7e66cb54c9ace2a74",
+  "analysis/report_preparation_20261210/damped_component_ablation/run_experiment.py": "0ad45da8fd9cc9a23d6430b986481c41399f979b1f4a8faa16b3dd268a67ab54",
+  "analysis/results/p3_preparation/damped_group_forecast/results.json": "d5b7ef2872f0a169d63fe6ac2da4110c9bc65c711218df67d47d77ea1e74e200",
+  "analysis/results/p3_preparation/damped_group_forecast/copylast_E12.5.h5ad": "ee5617d8315b5254534d9d642bda86ef521a71aa142ec928aa4f4b6fba2dde21",
+  "analysis/results/p3_preparation/damped_group_forecast/damped_group_E12.5.h5ad": "45eb60e67381f57b61fbef010f8a9d1da1b8989c3434c8ad8759683a892e7121"
+}

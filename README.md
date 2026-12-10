@@ -4,6 +4,8 @@
 
 ## NeurIPS 2026 Virtual Embryo Challenge
 
+**2026-12-10 组件实验**：[分群收缩的四组配对对照](analysis/report_preparation_20261210/damped_component_ablation/README.md)。已发布运行前方案、代码、冻结索引/参数和全部 24 条结果。E10.5 校准诊断支持群级强度优于共同强度，但交叉校正的群内 RMSE 略差于未校正版本；没有新增 E12.5 官方成绩。可先运行无需原始数据的结果一致性检查。
+
 **2026-11-30 团队共用资料**：[从这里开始](docs/t1-team/README.md)。已补充实际提交方法、无 E12.5 真值的本地实验设计、主结论证据表、报告分工模板、独立预测复现入口，以及[两次 E12.5 官方自动评分](experiments/t1-e125-20261126/official/README.md)：CopyLast 68.7773，damped_group 69.5202，同源增益 0.7429。以下旧记录保留其编写时的状态；神经候选仍无 E12.5 官方评分。
 
 **2026-11-26 P3研究更新**：已上传[独立审查、两步模型结果与复现入口](experiments/t1-e125-20261126/README.md)，以及[E12.5预测和完整复现包](https://github.com/2400010793/statistic/releases/tag/t1-e125-research-20261126)。两步训练改善已观察区间的拟合，但未来来源稳定性门槛未通过；E12.5无本地真值，不宣称新官方成绩。
