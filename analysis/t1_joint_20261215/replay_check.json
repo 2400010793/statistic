@@ -1,0 +1,23 @@
+{
+  "identical_files": {
+    "freeze.json": true,
+    "records.csv": true,
+    "models.csv": true,
+    "summary.json": true,
+    "allocation_freeze.json": true,
+    "allocation_records.csv": true,
+    "allocation_summary.json": true
+  },
+  "internal_checks": true,
+  "identical_gate_counts": {
+    "summary.json": true,
+    "allocation_summary.json": true
+  },
+  "nonzero_max_abs_differences": {
+    "records.csv": {},
+    "allocation_records.csv": {}
+  },
+  "all_exact": true,
+  "seconds": 2195.65,
+  "clock_cache_supplied": false
+}

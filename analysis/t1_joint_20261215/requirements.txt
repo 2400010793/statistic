@@ -1,0 +1,2 @@
+# Use a dedicated Python 3.14.6 environment, distinct from the legacy benchmark.
+-r ../t1_clock_transfer_20261215/requirements.txt

@@ -1,0 +1,18 @@
+{
+  "identical_files": {
+    "paired.csv": true,
+    "boundary_freeze.json": true,
+    "boundary_counts.json": true,
+    "boundary_records.csv": true,
+    "boundary_summary.json": true,
+    "exceptions.json": true,
+    "mixture_records.csv": true,
+    "mixture_summary.json": true,
+    "profile_freeze.json": true,
+    "profile_records.csv": true,
+    "profile_summary.json": true
+  },
+  "internal_checks": true,
+  "all_exact": true,
+  "seconds": 1749.31
+}

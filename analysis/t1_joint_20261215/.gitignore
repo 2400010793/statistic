@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+*.h5ad
+*.npz
+*.npy
+*.log
+*.tmp
+private/
+blocks/
+run_*/
+!run_001/
+run_001/*
+!run_001/*.json
+!run_001/*.csv

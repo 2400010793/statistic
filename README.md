@@ -4,6 +4,18 @@
 
 ## NeurIPS 2026 Virtual Embryo Challenge
 
+**12 月 22 日汇报准备**　[十分钟研究主线和插图](docs/t1-team/research-20261215.md) · [全部证据](docs/t1-team/evidence.md) · [组员复核指引](docs/t1-team/README.md)
+
+本轮聚焦一个问题。给定同样的 2,000 个名额，怎样兼顾未来的群构成、群内均值和基因协方差？[发育阶段分类与迁移](analysis/t1_clock_transfer_20261215/README.md)发现能分清过去两天的分数难以迁移。[配对选样与表达修正](analysis/t1_joint_20261215/README.md)显示，改选次数相同、早期增长得分相近时，按频率和方差分配使群内误差在五套划分都低于随机改选。直接对比只用群频率的版本，原判据未通过。所有新结论都属于 E10.5 回顾，不能换算成 E12.5 分数。
+
+在仓库根目录用 Python 3.11 以上版本核查三组研究的汇总、原始评分回执和反例。无需下载原始数据。
+
+```bash
+python3 -B analysis/t1_joint_20261215/verify_all.py
+```
+
+**2026-12-15 课程实验与复现**　[方向、步长、抽样和评价分群](analysis/t1_readiness_20261215/README.md)。只用 E8.5、E9.5 确定预测。原 12 簇下前推 0.25 的群内 RMSE 降低 0.1483%，九种评价分群中有两种翻转。调整实际改动幅度后，各群方向和固定组成的共同方向也会交换排序。记录含负结果、数值修正和[本机复跑回执](analysis/t1_readiness_20261215/replay_check.json)。所有新分析均为历史目标回顾，没有新增官方分数。
+
 **2026-12-10 组件实验**：[分群收缩的四组配对对照](analysis/report_preparation_20261210/damped_component_ablation/README.md)。已发布运行前方案、代码、冻结索引/参数和全部 24 条结果。E10.5 校准诊断支持群级强度优于共同强度，但交叉校正的群内 RMSE 略差于未校正版本；没有新增 E12.5 官方成绩。可先运行无需原始数据的结果一致性检查。
 
 **2026-11-30 团队共用资料**：[从这里开始](docs/t1-team/README.md)。已补充实际提交方法、无 E12.5 真值的本地实验设计、主结论证据表、报告分工模板、独立预测复现入口，以及[两次 E12.5 官方自动评分](experiments/t1-e125-20261126/official/README.md)：CopyLast 68.7773，damped_group 69.5202，同源增益 0.7429。以下旧记录保留其编写时的状态；神经候选仍无 E12.5 官方评分。
@@ -18,7 +30,9 @@
 
 计划按 2026-10-11 至 2026-12-02 安排，默认 4 人团队；同时提供单人/双人版本。文献与官网核查记录见 [sources.json](docs/virtual-embryo/sources.json)。
 
-## 可运行的 benchmark
+## 2026 年 10 月的 benchmark 记录
+
+以下是当时的工程验收。当下 T1 复现请使用上方 12 月 15 日入口。
 
 [使用文档](docs/virtual-embryo-benchmark.zh-CN.md)说明下载、配置、模型和评分入口。已接入 10 个可运行模型标识：T1/T2 的 `copy_last`、`pseudobulk_shift`、`ot_linear`、`ot_flow`，T1 的作者代码适配 `wot_linear`、`prescient`，以及 T3 的 `wt_identity`、`shift_transfer`、`gene_ko`、`gene_zero`。本地评分使用官方 `veckit==0.1.1`。
 
