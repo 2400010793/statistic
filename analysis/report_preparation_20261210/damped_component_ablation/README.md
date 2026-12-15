@@ -49,6 +49,8 @@ python3 analysis/report_preparation_20261210/damped_component_ablation/verify_sa
 
 ## 从原始数据完整复跑
 
+**12 月 15 日更新**　从三份授权原始数据重建必需输入时，建议使用[统一复跑脚本和依赖说明](../../t1_readiness_20261215/README.md)，无需下载历史大包。以下保留当时的独立运行方法。
+
 先从 [已有 Release](https://github.com/2400010793/statistic/releases/tag/t1-e125-research-20261126) 下载 `T1-research-replay-20261126.zip`。将包中 `panels/` 和 `analysis/results/p3_preparation/damped_group_forecast/` 放到仓库根目录下对应位置；无需覆盖当前仓库的其他文件。原始数据需由有访问权限的组员取得，本仓库不提供数据或凭据。
 
 脚本要求的文件布局：

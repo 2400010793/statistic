@@ -1,0 +1,131 @@
+{
+  "code": {
+    "sensitivity.py": "cba2c12204633230655b8ad70b1b601337a0ce06819705d19e46a8d0261f547b",
+    "followup_plan.md": "cde2141ebaa56f3944f47bece42cb7de77c7058d7c425591bbcebd44f31e2a12",
+    "research.py": "9242279b31981e7ab7c052cf067ea89f0500c5fe56708e2be404aa0603b526bb",
+    "mechanism.py": "a2a4fdb24d01921fd51125daa65639010d497849ccf1a45ffbebeeaeecac7ee9"
+  },
+  "early_freeze": "faa96ccd71b7c4e2c58a22cfc6990bf6783d5f07947b9b3dcb41a19cb13d243a",
+  "cases": [
+    {
+      "key": "genes_26121701_0",
+      "seed": 26121701,
+      "fold": 0,
+      "offset": 0,
+      "pca_seed": 20261122,
+      "mode": "genes",
+      "file_sha": "436df688208d3e947bd06db77c057bc9e6e917138962830946467b875e3daac8",
+      "early_auc": 0.9908710638144415,
+      "n_columns": 16143,
+      "bw": 355.2603186062232
+    },
+    {
+      "key": "genes_26121701_1",
+      "seed": 26121701,
+      "fold": 1,
+      "offset": 0,
+      "pca_seed": 20261122,
+      "mode": "genes",
+      "file_sha": "bfb66e66b7cb2148c3abdf095901ea23f110b091b81933f0269385f4f6ebc6ac",
+      "early_auc": 0.9895058047058188,
+      "n_columns": 16142,
+      "bw": 362.01168287706446
+    },
+    {
+      "key": "genes_26121702_0",
+      "seed": 26121702,
+      "fold": 0,
+      "offset": 0,
+      "pca_seed": 20261122,
+      "mode": "genes",
+      "file_sha": "be454dfd719ffad75e5cd69116f4c906a8e7179d547c24d33101c904a89a7cfd",
+      "early_auc": 0.9936271522401051,
+      "n_columns": 16143,
+      "bw": 344.04268143098966
+    },
+    {
+      "key": "genes_26121702_1",
+      "seed": 26121702,
+      "fold": 1,
+      "offset": 0,
+      "pca_seed": 20261122,
+      "mode": "genes",
+      "file_sha": "28551af1905d9f814862d0fe44df3e5593b3803ac949667372d7789f8d917e3d",
+      "early_auc": 0.9865506900052582,
+      "n_columns": 16142,
+      "bw": 373.3131624598582
+    },
+    {
+      "key": "genes_26121703_0",
+      "seed": 26121703,
+      "fold": 0,
+      "offset": 0,
+      "pca_seed": 20261122,
+      "mode": "genes",
+      "file_sha": "9fdcd8776f418283d9a2a654f904454bb708f68397881a31e28442d46575b672",
+      "early_auc": 0.9939622500279764,
+      "n_columns": 16143,
+      "bw": 355.3971002985124
+    },
+    {
+      "key": "genes_26121703_1",
+      "seed": 26121703,
+      "fold": 1,
+      "offset": 0,
+      "pca_seed": 20261122,
+      "mode": "genes",
+      "file_sha": "cb8865bd7bba6b03ba1fe6997d8a4d714a990762a41e1ac113c7f00d9585b613",
+      "early_auc": 0.9764173692518615,
+      "n_columns": 16142,
+      "bw": 360.8736906130261
+    },
+    {
+      "key": "split_1",
+      "seed": 26121600,
+      "fold": null,
+      "offset": 100,
+      "pca_seed": 20261123,
+      "mode": "split",
+      "file_sha": "ba27d1272fb360221016f7730cc96fae8dee8342f294e4f071708ade44fc56d4",
+      "early_auc": 0.9962829839681403,
+      "n_columns": 32285,
+      "bw": 711.9797090483914
+    },
+    {
+      "key": "split_2",
+      "seed": 26121700,
+      "fold": null,
+      "offset": 200,
+      "pca_seed": 20261124,
+      "mode": "split",
+      "file_sha": "5bbd9ba0b2e118fb20f30c274caebdbd4acc47063f27b2bffaea9fccf78b5141",
+      "early_auc": 0.997788899877515,
+      "n_columns": 32285,
+      "bw": 725.4878720898018
+    },
+    {
+      "key": "split_3",
+      "seed": 26121800,
+      "fold": null,
+      "offset": 300,
+      "pca_seed": 20261125,
+      "mode": "split",
+      "file_sha": "d6115bb40e98e1c0f2e4720fda1133c6b0033bf416e4e37d71a5f5e340b12427",
+      "early_auc": 0.9967911247335008,
+      "n_columns": 32285,
+      "bw": 696.0075380244716
+    },
+    {
+      "key": "split_4",
+      "seed": 26121900,
+      "fold": null,
+      "offset": 400,
+      "pca_seed": 20261126,
+      "mode": "split",
+      "file_sha": "992ec928d2a935e44f858a5575012988783cd6e0b5f1766f0d58a6c994193273",
+      "early_auc": 0.9973586263865797,
+      "n_columns": 32285,
+      "bw": 735.206142647412
+    }
+  ]
+}

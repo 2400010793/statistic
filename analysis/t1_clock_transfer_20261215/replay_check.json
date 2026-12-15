@@ -1,0 +1,23 @@
+{
+  "identical_json": {
+    "coarse.json": true,
+    "coarse_freeze.json": true,
+    "freeze.json": true,
+    "geometry.json": true,
+    "mechanism.json": true,
+    "pair_check.json": true,
+    "results.json": true,
+    "sensitivity.json": true,
+    "sensitivity_freeze.json": true,
+    "stress.json": true,
+    "stress_freeze.json": true
+  },
+  "identical_core_arrays": {
+    "design.npz": true,
+    "private/fit.npz": true,
+    "eval_design.npz": true
+  },
+  "internal_verification": true,
+  "all_exact": true,
+  "seconds": 287.13
+}

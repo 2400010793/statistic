@@ -1,0 +1,766 @@
+{
+  "code": {
+    "pair_plan.md": "e75e42ab64e3f285adbccb8a67632424319a04caeed334656043e5cc59f465b6",
+    "pair_check.py": "063c7584c723ecf954d97402d0d4f720ffa60c1d03782ee7fb6690451713cf6d"
+  },
+  "coarse_sha": "3b12229aea978d5a9d272dc0bec2aa11256d5659c337d0409de43e26c0631900",
+  "enumerated": {
+    "n_cases": 24,
+    "computed": {
+      "mmd_u": 0.011612382131976351,
+      "expected_switches": 3.3333333333333335,
+      "possible_pairs": 7,
+      "strata_n": 5,
+      "variance_correction": 0.0340799886014972
+    },
+    "enumerated": 0.01161238213197624,
+    "switches": 3.3333333333333335
+  },
+  "sim": {
+    "seed": 26122301,
+    "n_draws": 128,
+    "sim_mean": 0.07867771384328764,
+    "mc_se": 5.648211876430917e-05,
+    "analytic": 0.07859676751683686,
+    "mean_switches": 842.9375,
+    "expected_switches": 843.1800498185323
+  },
+  "cases": [
+    {
+      "key": "main",
+      "records": [
+        {
+          "seed": 26121601,
+          "coin": 0.08273169392605462,
+          "counts_only": 0.07903694319579302,
+          "clock": 0.07872293676019437,
+          "mmd_u": 0.07859676751683686,
+          "expected_switches": 843.1800498185323,
+          "possible_pairs": 1981,
+          "strata_n": 76,
+          "variance_correction": 3.38898261068652e-05
+        },
+        {
+          "seed": 26121602,
+          "coin": 0.08220789909470738,
+          "counts_only": 0.0762718800292953,
+          "clock": 0.0764818832664298,
+          "mmd_u": 0.07604950816881506,
+          "expected_switches": 790.9886764011148,
+          "possible_pairs": 1991,
+          "strata_n": 78,
+          "variance_correction": 3.145715362229403e-05
+        },
+        {
+          "seed": 26121603,
+          "coin": 0.08201475257990665,
+          "counts_only": 0.07819065397465774,
+          "clock": 0.07677105628448333,
+          "mmd_u": 0.0775238311613613,
+          "expected_switches": 821.0105243521747,
+          "possible_pairs": 1972,
+          "strata_n": 77,
+          "variance_correction": 3.292721748251656e-05
+        },
+        {
+          "seed": 26121604,
+          "coin": 0.08129856314387185,
+          "counts_only": 0.07690952981465471,
+          "clock": 0.07716077281661471,
+          "mmd_u": 0.07665394045106466,
+          "expected_switches": 776.2696414368854,
+          "possible_pairs": 1966,
+          "strata_n": 78,
+          "variance_correction": 3.1128200713234665e-05
+        },
+        {
+          "seed": 26121605,
+          "coin": 0.08197786797698514,
+          "counts_only": 0.07651253556075333,
+          "clock": 0.07613592275816483,
+          "mmd_u": 0.07604199541038881,
+          "expected_switches": 820.3423636364797,
+          "possible_pairs": 1976,
+          "strata_n": 77,
+          "variance_correction": 3.244051864589559e-05
+        },
+        {
+          "seed": 26121606,
+          "coin": 0.08129051107919272,
+          "counts_only": 0.07862434854944034,
+          "clock": 0.07703175657833983,
+          "mmd_u": 0.07834577280481825,
+          "expected_switches": 842.7083344146898,
+          "possible_pairs": 1980,
+          "strata_n": 76,
+          "variance_correction": 3.3456078864363105e-05
+        },
+        {
+          "seed": 26121607,
+          "coin": 0.0827070367102335,
+          "counts_only": 0.07787051226672881,
+          "clock": 0.07745349661788437,
+          "mmd_u": 0.07769179159978323,
+          "expected_switches": 837.8733515825639,
+          "possible_pairs": 1995,
+          "strata_n": 77,
+          "variance_correction": 3.3360543889422993e-05
+        },
+        {
+          "seed": 26121608,
+          "coin": 0.081508429087785,
+          "counts_only": 0.0797048154313238,
+          "clock": 0.07932405177018431,
+          "mmd_u": 0.07955608886389642,
+          "expected_switches": 793.4217604836407,
+          "possible_pairs": 1964,
+          "strata_n": 77,
+          "variance_correction": 3.225606571426226e-05
+        },
+        {
+          "seed": 26121609,
+          "coin": 0.08277649563067468,
+          "counts_only": 0.07914541364701366,
+          "clock": 0.07830403006617259,
+          "mmd_u": 0.0790559265579498,
+          "expected_switches": 808.3604791760586,
+          "possible_pairs": 1992,
+          "strata_n": 77,
+          "variance_correction": 3.2568742083790986e-05
+        },
+        {
+          "seed": 26121610,
+          "coin": 0.08320123532917312,
+          "counts_only": 0.08001394787746896,
+          "clock": 0.07906685613117681,
+          "mmd_u": 0.07985778198084303,
+          "expected_switches": 827.8841990031503,
+          "possible_pairs": 1979,
+          "strata_n": 75,
+          "variance_correction": 3.349528658774765e-05
+        },
+        {
+          "seed": 26121611,
+          "coin": 0.08264523643579469,
+          "counts_only": 0.07910837891510025,
+          "clock": 0.07867805933958705,
+          "mmd_u": 0.07887467104336943,
+          "expected_switches": 802.4682637229952,
+          "possible_pairs": 1969,
+          "strata_n": 78,
+          "variance_correction": 3.210827997573176e-05
+        },
+        {
+          "seed": 26121612,
+          "coin": 0.08306590299757488,
+          "counts_only": 0.07878379544260583,
+          "clock": 0.07873874058639474,
+          "mmd_u": 0.0787841948088015,
+          "expected_switches": 811.8079539700989,
+          "possible_pairs": 1979,
+          "strata_n": 76,
+          "variance_correction": 3.238943052084615e-05
+        }
+      ],
+      "means": {
+        "coin": 0.08228546866599619,
+        "counts_only": 0.07834772955873631,
+        "clock": 0.07782246358130222,
+        "mmd_u": 0.0780860225306607,
+        "expected_switches": 814.6929664998653,
+        "possible_pairs": 1978.6666666666667,
+        "variance_correction": 3.262311201724758e-05
+      },
+      "retained": 0.9409458550109292
+    },
+    {
+      "key": "split_1",
+      "records": [
+        {
+          "seed": 26121601,
+          "coin": 0.08195938334892028,
+          "counts_only": 0.07813553733289746,
+          "clock": 0.0791980721329687,
+          "mmd_u": 0.07860632675715862,
+          "expected_switches": 822.0266907814752,
+          "possible_pairs": 1960,
+          "strata_n": 76,
+          "variance_correction": 3.31550651191186e-05
+        },
+        {
+          "seed": 26121602,
+          "coin": 0.08155559422439207,
+          "counts_only": 0.07620493806548068,
+          "clock": 0.07639750677937795,
+          "mmd_u": 0.07626198300144882,
+          "expected_switches": 818.0936322163167,
+          "possible_pairs": 1984,
+          "strata_n": 76,
+          "variance_correction": 3.2800106043771553e-05
+        },
+        {
+          "seed": 26121603,
+          "coin": 0.08101818013994566,
+          "counts_only": 0.07729928126027075,
+          "clock": 0.07672711755402806,
+          "mmd_u": 0.07718234867035001,
+          "expected_switches": 817.115384990728,
+          "possible_pairs": 1957,
+          "strata_n": 76,
+          "variance_correction": 3.3467994562449896e-05
+        },
+        {
+          "seed": 26121604,
+          "coin": 0.08064181212387811,
+          "counts_only": 0.07665498517874136,
+          "clock": 0.07782238454298862,
+          "mmd_u": 0.07692936569658992,
+          "expected_switches": 809.8907929758751,
+          "possible_pairs": 1958,
+          "strata_n": 76,
+          "variance_correction": 3.2796405675165534e-05
+        },
+        {
+          "seed": 26121605,
+          "coin": 0.0815107645835742,
+          "counts_only": 0.0779995250238884,
+          "clock": 0.07827701594573433,
+          "mmd_u": 0.07828640914705054,
+          "expected_switches": 814.8986804758449,
+          "possible_pairs": 1968,
+          "strata_n": 75,
+          "variance_correction": 3.256722210456503e-05
+        },
+        {
+          "seed": 26121606,
+          "coin": 0.08256130924631433,
+          "counts_only": 0.07857767415348393,
+          "clock": 0.07894281736267561,
+          "mmd_u": 0.07856148061015,
+          "expected_switches": 803.398548698434,
+          "possible_pairs": 1971,
+          "strata_n": 75,
+          "variance_correction": 3.216976866396319e-05
+        },
+        {
+          "seed": 26121607,
+          "coin": 0.08160922753899313,
+          "counts_only": 0.07755835542272072,
+          "clock": 0.0781233230332643,
+          "mmd_u": 0.07766300404180271,
+          "expected_switches": 827.9104617293349,
+          "possible_pairs": 1962,
+          "strata_n": 75,
+          "variance_correction": 3.3263039842458085e-05
+        },
+        {
+          "seed": 26121608,
+          "coin": 0.08220882571383625,
+          "counts_only": 0.07715246890602123,
+          "clock": 0.07715145807354684,
+          "mmd_u": 0.07694089292117567,
+          "expected_switches": 821.6988980676624,
+          "possible_pairs": 1966,
+          "strata_n": 76,
+          "variance_correction": 3.283214871841819e-05
+        },
+        {
+          "seed": 26121609,
+          "coin": 0.08085145361978319,
+          "counts_only": 0.07744541817540895,
+          "clock": 0.0768999868903587,
+          "mmd_u": 0.07719922767851961,
+          "expected_switches": 831.1420026616482,
+          "possible_pairs": 1954,
+          "strata_n": 76,
+          "variance_correction": 3.3832629746638494e-05
+        },
+        {
+          "seed": 26121610,
+          "coin": 0.08065148226013152,
+          "counts_only": 0.07583550705328856,
+          "clock": 0.07683969199865304,
+          "mmd_u": 0.07575770584565578,
+          "expected_switches": 806.7843353563749,
+          "possible_pairs": 1966,
+          "strata_n": 76,
+          "variance_correction": 3.234221898697435e-05
+        },
+        {
+          "seed": 26121611,
+          "coin": 0.08195172915200799,
+          "counts_only": 0.07620369276411576,
+          "clock": 0.07602035637659121,
+          "mmd_u": 0.07613489311794996,
+          "expected_switches": 832.5145930079158,
+          "possible_pairs": 1978,
+          "strata_n": 77,
+          "variance_correction": 3.37125079005506e-05
+        },
+        {
+          "seed": 26121612,
+          "coin": 0.08036948712546932,
+          "counts_only": 0.07543903794952089,
+          "clock": 0.07527918452352145,
+          "mmd_u": 0.07564234984221185,
+          "expected_switches": 809.2675692969389,
+          "possible_pairs": 1986,
+          "strata_n": 76,
+          "variance_correction": 3.287639964870668e-05
+        }
+      ],
+      "means": {
+        "coin": 0.08140743742310384,
+        "counts_only": 0.07704220177381989,
+        "clock": 0.07730657626780907,
+        "mmd_u": 0.07709716561083862,
+        "expected_switches": 817.8951325215457,
+        "possible_pairs": 1967.5,
+        "variance_correction": 3.298462558439835e-05
+      },
+      "retained": 1.0510650443992882
+    },
+    {
+      "key": "split_2",
+      "records": [
+        {
+          "seed": 26121601,
+          "coin": 0.07860574562518119,
+          "counts_only": 0.07767300246130104,
+          "clock": 0.07703394779777328,
+          "mmd_u": 0.07763317287233762,
+          "expected_switches": 802.4621956969562,
+          "possible_pairs": 1949,
+          "strata_n": 75,
+          "variance_correction": 3.197581715309593e-05
+        },
+        {
+          "seed": 26121602,
+          "coin": 0.08044432266639079,
+          "counts_only": 0.07863634655068086,
+          "clock": 0.07901179228037991,
+          "mmd_u": 0.07815576245328026,
+          "expected_switches": 786.0024424306555,
+          "possible_pairs": 1985,
+          "strata_n": 74,
+          "variance_correction": 3.1419161670756344e-05
+        },
+        {
+          "seed": 26121603,
+          "coin": 0.07818380097073252,
+          "counts_only": 0.07626577429678072,
+          "clock": 0.07621718853317772,
+          "mmd_u": 0.07665919562689316,
+          "expected_switches": 814.0554949905203,
+          "possible_pairs": 1964,
+          "strata_n": 76,
+          "variance_correction": 3.2500877213220917e-05
+        },
+        {
+          "seed": 26121604,
+          "coin": 0.07933325563381388,
+          "counts_only": 0.07783551967857649,
+          "clock": 0.0762303878247268,
+          "mmd_u": 0.07752927625227679,
+          "expected_switches": 813.4585916893682,
+          "possible_pairs": 1963,
+          "strata_n": 77,
+          "variance_correction": 3.278951654393754e-05
+        },
+        {
+          "seed": 26121605,
+          "coin": 0.07988617585265123,
+          "counts_only": 0.07671807312807422,
+          "clock": 0.07753747724567617,
+          "mmd_u": 0.07711571169243592,
+          "expected_switches": 805.9657539388618,
+          "possible_pairs": 1966,
+          "strata_n": 75,
+          "variance_correction": 3.2534330984168184e-05
+        },
+        {
+          "seed": 26121606,
+          "coin": 0.07959878699100598,
+          "counts_only": 0.07643572148717093,
+          "clock": 0.07626886609982442,
+          "mmd_u": 0.07644906143817609,
+          "expected_switches": 836.6374978152007,
+          "possible_pairs": 1991,
+          "strata_n": 76,
+          "variance_correction": 3.349169527652376e-05
+        },
+        {
+          "seed": 26121607,
+          "coin": 0.0780470338644329,
+          "counts_only": 0.07670502015316882,
+          "clock": 0.077879924462955,
+          "mmd_u": 0.07696393705745153,
+          "expected_switches": 797.5021694346405,
+          "possible_pairs": 1958,
+          "strata_n": 76,
+          "variance_correction": 3.221734326384548e-05
+        },
+        {
+          "seed": 26121608,
+          "coin": 0.0792370760629949,
+          "counts_only": 0.07799719169199715,
+          "clock": 0.07800453560950538,
+          "mmd_u": 0.0781271414199598,
+          "expected_switches": 814.1450601157543,
+          "possible_pairs": 1959,
+          "strata_n": 76,
+          "variance_correction": 3.2575878514840456e-05
+        },
+        {
+          "seed": 26121609,
+          "coin": 0.07866627463634013,
+          "counts_only": 0.07670465184034247,
+          "clock": 0.0768111909374799,
+          "mmd_u": 0.077235785006319,
+          "expected_switches": 814.2677819088773,
+          "possible_pairs": 1954,
+          "strata_n": 74,
+          "variance_correction": 3.278830353531528e-05
+        },
+        {
+          "seed": 26121610,
+          "coin": 0.07911293279597065,
+          "counts_only": 0.07802993943472147,
+          "clock": 0.0782576735540953,
+          "mmd_u": 0.07780530834368737,
+          "expected_switches": 779.2940832197186,
+          "possible_pairs": 1972,
+          "strata_n": 76,
+          "variance_correction": 3.099846674018349e-05
+        },
+        {
+          "seed": 26121611,
+          "coin": 0.07933551094709468,
+          "counts_only": 0.07692150553246146,
+          "clock": 0.07673085983268091,
+          "mmd_u": 0.07731153318646489,
+          "expected_switches": 811.0240218561192,
+          "possible_pairs": 1985,
+          "strata_n": 77,
+          "variance_correction": 3.216559068338337e-05
+        },
+        {
+          "seed": 26121612,
+          "coin": 0.07850973311777443,
+          "counts_only": 0.07798870490766707,
+          "clock": 0.07811882772721868,
+          "mmd_u": 0.07778579792375195,
+          "expected_switches": 787.9945195673874,
+          "possible_pairs": 1945,
+          "strata_n": 76,
+          "variance_correction": 3.165969099106646e-05
+        }
+      ],
+      "means": {
+        "coin": 0.07908005409703193,
+        "counts_only": 0.07732595426357856,
+        "clock": 0.07734188932545778,
+        "mmd_u": 0.07739764027275287,
+        "expected_switches": 805.2341343886716,
+        "possible_pairs": 1965.9166666666667,
+        "variance_correction": 3.225972271419477e-05
+      },
+      "retained": 0.9679253956777685
+    },
+    {
+      "key": "split_3",
+      "records": [
+        {
+          "seed": 26121601,
+          "coin": 0.08068013720302813,
+          "counts_only": 0.07548213876190857,
+          "clock": 0.07486972219196053,
+          "mmd_u": 0.07564163903573617,
+          "expected_switches": 801.1785823686583,
+          "possible_pairs": 1970,
+          "strata_n": 76,
+          "variance_correction": 3.2564296558210194e-05
+        },
+        {
+          "seed": 26121602,
+          "coin": 0.08153937082694507,
+          "counts_only": 0.07568056144328028,
+          "clock": 0.07365275002071214,
+          "mmd_u": 0.07551734243841479,
+          "expected_switches": 830.1198846735327,
+          "possible_pairs": 1978,
+          "strata_n": 78,
+          "variance_correction": 3.426502748432725e-05
+        },
+        {
+          "seed": 26121603,
+          "coin": 0.0810123024456153,
+          "counts_only": 0.07529641893065908,
+          "clock": 0.07515672278539276,
+          "mmd_u": 0.0753829467793059,
+          "expected_switches": 806.3080708534951,
+          "possible_pairs": 1965,
+          "strata_n": 76,
+          "variance_correction": 3.285256941467241e-05
+        },
+        {
+          "seed": 26121604,
+          "coin": 0.0794400965678651,
+          "counts_only": 0.07517261838502332,
+          "clock": 0.07518226065583677,
+          "mmd_u": 0.07473215350186879,
+          "expected_switches": 819.6571735904608,
+          "possible_pairs": 1962,
+          "strata_n": 76,
+          "variance_correction": 3.347240155646294e-05
+        },
+        {
+          "seed": 26121605,
+          "coin": 0.08070266579725904,
+          "counts_only": 0.07532595348174731,
+          "clock": 0.07474285091334354,
+          "mmd_u": 0.0750049440348306,
+          "expected_switches": 813.5399947336005,
+          "possible_pairs": 1967,
+          "strata_n": 76,
+          "variance_correction": 3.335658939746484e-05
+        },
+        {
+          "seed": 26121606,
+          "coin": 0.08033080495784162,
+          "counts_only": 0.0749887532124539,
+          "clock": 0.07474630219131428,
+          "mmd_u": 0.07464332258857698,
+          "expected_switches": 815.5922824392837,
+          "possible_pairs": 1975,
+          "strata_n": 75,
+          "variance_correction": 3.328598389844554e-05
+        },
+        {
+          "seed": 26121607,
+          "coin": 0.07981011817171979,
+          "counts_only": 0.07408868744004304,
+          "clock": 0.0744744118001468,
+          "mmd_u": 0.07407004414223572,
+          "expected_switches": 799.1252475969184,
+          "possible_pairs": 1942,
+          "strata_n": 77,
+          "variance_correction": 3.299157400758012e-05
+        },
+        {
+          "seed": 26121608,
+          "coin": 0.07918556342447192,
+          "counts_only": 0.07361633374630894,
+          "clock": 0.07375399048001374,
+          "mmd_u": 0.07389334403179326,
+          "expected_switches": 817.90858500675,
+          "possible_pairs": 1957,
+          "strata_n": 74,
+          "variance_correction": 3.343485272639516e-05
+        },
+        {
+          "seed": 26121609,
+          "coin": 0.0802616513711506,
+          "counts_only": 0.0746325112513655,
+          "clock": 0.07439714993070479,
+          "mmd_u": 0.07455829385802337,
+          "expected_switches": 821.4254742027578,
+          "possible_pairs": 1948,
+          "strata_n": 77,
+          "variance_correction": 3.363211478712672e-05
+        },
+        {
+          "seed": 26121610,
+          "coin": 0.08135646486919246,
+          "counts_only": 0.0738184212017885,
+          "clock": 0.0739802956289668,
+          "mmd_u": 0.0739658272703756,
+          "expected_switches": 811.2484935538965,
+          "possible_pairs": 1971,
+          "strata_n": 77,
+          "variance_correction": 3.307293739986205e-05
+        },
+        {
+          "seed": 26121611,
+          "coin": 0.07888795924626935,
+          "counts_only": 0.07502806028096631,
+          "clock": 0.0746109823824499,
+          "mmd_u": 0.075131533967838,
+          "expected_switches": 817.0025945166908,
+          "possible_pairs": 1963,
+          "strata_n": 75,
+          "variance_correction": 3.376469526504789e-05
+        },
+        {
+          "seed": 26121612,
+          "coin": 0.08024745605474404,
+          "counts_only": 0.0741362416672039,
+          "clock": 0.07344330597348758,
+          "mmd_u": 0.07381545286320268,
+          "expected_switches": 798.0699326308716,
+          "possible_pairs": 1971,
+          "strata_n": 76,
+          "variance_correction": 3.3057840889913783e-05
+        }
+      ],
+      "means": {
+        "coin": 0.08028788257800853,
+        "counts_only": 0.07477222498356238,
+        "clock": 0.07441756207952747,
+        "mmd_u": 0.07469640370935016,
+        "expected_switches": 812.598026347243,
+        "possible_pairs": 1964.0833333333333,
+        "variance_correction": 3.331257361545907e-05
+      },
+      "retained": 0.952499760465407
+    },
+    {
+      "key": "split_4",
+      "records": [
+        {
+          "seed": 26121601,
+          "coin": 0.07721934523132634,
+          "counts_only": 0.07443596630242333,
+          "clock": 0.07332251690253022,
+          "mmd_u": 0.07445270123872882,
+          "expected_switches": 815.0579971449978,
+          "possible_pairs": 1967,
+          "strata_n": 76,
+          "variance_correction": 3.157048700603403e-05
+        },
+        {
+          "seed": 26121602,
+          "coin": 0.07565078006831871,
+          "counts_only": 0.07380766901383418,
+          "clock": 0.07273206706416657,
+          "mmd_u": 0.07379755618855799,
+          "expected_switches": 808.6093824272253,
+          "possible_pairs": 1976,
+          "strata_n": 76,
+          "variance_correction": 3.1158611833828124e-05
+        },
+        {
+          "seed": 26121603,
+          "coin": 0.07705708868703365,
+          "counts_only": 0.07469457845434158,
+          "clock": 0.07419498388575485,
+          "mmd_u": 0.0746811430673111,
+          "expected_switches": 816.8277492519004,
+          "possible_pairs": 1975,
+          "strata_n": 76,
+          "variance_correction": 3.208177542601143e-05
+        },
+        {
+          "seed": 26121604,
+          "coin": 0.07644396369728923,
+          "counts_only": 0.07393667936126325,
+          "clock": 0.07303844364225731,
+          "mmd_u": 0.07373997792880993,
+          "expected_switches": 825.4290155729495,
+          "possible_pairs": 1974,
+          "strata_n": 75,
+          "variance_correction": 3.226279719924598e-05
+        },
+        {
+          "seed": 26121605,
+          "coin": 0.07605331631794854,
+          "counts_only": 0.07438287627018603,
+          "clock": 0.07292749859293957,
+          "mmd_u": 0.0740414344432605,
+          "expected_switches": 800.6579344206098,
+          "possible_pairs": 1943,
+          "strata_n": 75,
+          "variance_correction": 3.172118974980131e-05
+        },
+        {
+          "seed": 26121606,
+          "coin": 0.07742018902087833,
+          "counts_only": 0.07555796692813399,
+          "clock": 0.07588605710820007,
+          "mmd_u": 0.07581880290326759,
+          "expected_switches": 808.5924922515451,
+          "possible_pairs": 1955,
+          "strata_n": 73,
+          "variance_correction": 3.15196311428016e-05
+        },
+        {
+          "seed": 26121607,
+          "coin": 0.07688050755722631,
+          "counts_only": 0.07447955144820284,
+          "clock": 0.07358102118454046,
+          "mmd_u": 0.07460630319869521,
+          "expected_switches": 829.0496276044623,
+          "possible_pairs": 1969,
+          "strata_n": 76,
+          "variance_correction": 3.2345212972990544e-05
+        },
+        {
+          "seed": 26121608,
+          "coin": 0.07653875577969182,
+          "counts_only": 0.0740855463302661,
+          "clock": 0.0738730636412196,
+          "mmd_u": 0.07401458312367493,
+          "expected_switches": 806.7606485037511,
+          "possible_pairs": 1957,
+          "strata_n": 75,
+          "variance_correction": 3.142466701047593e-05
+        },
+        {
+          "seed": 26121609,
+          "coin": 0.07688606351160254,
+          "counts_only": 0.07575463308625308,
+          "clock": 0.0750430679052827,
+          "mmd_u": 0.07525809523005544,
+          "expected_switches": 829.5958629350804,
+          "possible_pairs": 1976,
+          "strata_n": 76,
+          "variance_correction": 3.257455612607765e-05
+        },
+        {
+          "seed": 26121610,
+          "coin": 0.07663409456636339,
+          "counts_only": 0.07376638230061416,
+          "clock": 0.07199961955063572,
+          "mmd_u": 0.07324259663848398,
+          "expected_switches": 813.8359497050864,
+          "possible_pairs": 1974,
+          "strata_n": 75,
+          "variance_correction": 3.15491428690514e-05
+        },
+        {
+          "seed": 26121611,
+          "coin": 0.07635398849663622,
+          "counts_only": 0.07349180920178833,
+          "clock": 0.07268363739547445,
+          "mmd_u": 0.0733937532203337,
+          "expected_switches": 822.8304618445158,
+          "possible_pairs": 1968,
+          "strata_n": 73,
+          "variance_correction": 3.197703715348956e-05
+        },
+        {
+          "seed": 26121612,
+          "coin": 0.07618557987385666,
+          "counts_only": 0.07454029228409209,
+          "clock": 0.07421734974587602,
+          "mmd_u": 0.07469427537221174,
+          "expected_switches": 830.7852858820474,
+          "possible_pairs": 1973,
+          "strata_n": 77,
+          "variance_correction": 3.22947499314043e-05
+        }
+      ],
+      "means": {
+        "coin": 0.07661030606734764,
+        "counts_only": 0.07441116258178325,
+        "clock": 0.07362494388490647,
+        "mmd_u": 0.07431176854611592,
+        "expected_switches": 817.3360339620143,
+        "possible_pairs": 1967.25,
+        "variance_correction": 3.1873321535100985e-05
+      },
+      "retained": 0.7699359008266717
+    }
+  ],
+  "all_majority": true
+}

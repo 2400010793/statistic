@@ -1,0 +1,93 @@
+{
+  "inputs": {
+    "T1__val.genes.txt": "2aeae4cd284933956242bbc9c5ab4f565c1d2acc7cc3fd3037977e4bce8be4bf",
+    "E8.5_RNA.h5ad": "8eab2d0ccaa89f92861b09816b76b6a731b8ed6b5995e4af196d9ed8ff76e504",
+    "E9.5_RNA.h5ad": "0296e0043842f944a663f3c11ac1542d1bbee733c1cd657bd56f75af65958361"
+  },
+  "versions": {
+    "anndata": "0.13.4",
+    "numpy": "2.4.6",
+    "scipy": "1.18.0",
+    "scikit-learn": "1.9.0",
+    "threadpoolctl": "3.5.0",
+    "pandas": "3.0.3",
+    "h5py": "3.16.0"
+  },
+  "python": "3.14.6",
+  "profiles": {
+    "E8.5": {
+      "n": 16787,
+      "nnz": 65397989,
+      "density": 0.120667554916658,
+      "max_total_dev": 0.0006500230811070651,
+      "grid_distance_to_integer_max": 0.0029478859141818248,
+      "max_ratio_rounding": 0.0002858220118469035,
+      "grid_sum_fail_rows": 0,
+      "medians": {
+        "nonzero": 3836.0,
+        "grid_total": 10856.99987111353,
+        "entropy": 7.5445776355683005,
+        "concentration": 0.0015541530675383848,
+        "largest": 0.014271724905698793,
+        "log_sum": 3921.856930911541
+      }
+    },
+    "E9.5": {
+      "n": 17057,
+      "nnz": 67300558,
+      "density": 0.1222123864967546,
+      "max_total_dev": 0.0007814567034074571,
+      "grid_distance_to_integer_max": 0.0031546324462397024,
+      "max_ratio_rounding": 0.0005237908339950081,
+      "grid_sum_fail_rows": 0,
+      "medians": {
+        "nonzero": 3878.0,
+        "grid_total": 11079.999762093903,
+        "entropy": 7.550223516140463,
+        "concentration": 0.001479691612409584,
+        "largest": 0.013334276117461288,
+        "log_sum": 3922.5778356790543
+      }
+    }
+  },
+  "train_per_stage": 12000,
+  "fit_seed": 20261122,
+  "pool_seeds": [
+    26121601,
+    26121602,
+    26121603,
+    26121604,
+    26121605,
+    26121606,
+    26121607,
+    26121608,
+    26121609,
+    26121610,
+    26121611,
+    26121612
+  ],
+  "basis_variance": 0.18684075674088194,
+  "bandwidth_sq": 706.0799747828726,
+  "train_test_disjoint": true,
+  "early_auc": {
+    "gene": 0.9944237117375807,
+    "profile": 0.5743076246437159
+  },
+  "arms": [
+    "random",
+    "random_b",
+    "later",
+    "earlier",
+    "profile_later"
+  ],
+  "code": {
+    "protocol.md": "348cdf27a311964df97076dfc379d4ce7e2aa8b18ec8c59371dfc6f460c72846",
+    "initial_notes.md": "53e2289bd0b71e1d0e8b67f59070f6251d95a5eb0ed1f55f4f3e805437f7968c",
+    "fit.py": "34e56a9ec3ad925522f6ab34a23b97d4872eefc15ee1f1363c6c43e32fdb20d0",
+    "research.py": "9242279b31981e7ab7c052cf067ea89f0500c5fe56708e2be404aa0603b526bb"
+  },
+  "frozen": {
+    "design.npz": "447bf7b6feac357d95bc6238967fa9265a1db393f3507855d64159f498f4feb5",
+    "private/fit.npz": "bd3a8064a6fa597ffefdb1606733956e8f3082fe6ebf0a9464455fe68493cd22"
+  }
+}

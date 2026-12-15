@@ -1,0 +1,10 @@
+# Exact versions used for the published experiment. Python 3.14.6, macOS arm64.
+numpy==2.4.6
+scipy==1.18.0
+pandas==3.0.3
+anndata==0.13.4
+scikit-learn==1.9.0
+threadpoolctl==3.5.0
+h5py==3.16.0
+# Only necessary for figures.py
+matplotlib==3.11.0

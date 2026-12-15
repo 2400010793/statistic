@@ -1,0 +1,32 @@
+{
+  "same": {
+    "input_hashes": true,
+    "source_seeds": true,
+    "group_seed": true,
+    "arm_digests": true,
+    "counts": true,
+    "full_source_variance": true,
+    "same_sampling": true,
+    "target": true,
+    "evaluation_sha256": true,
+    "risk": true,
+    "decision": true,
+    "comparisons": true,
+    "paired_group_mse_gain": true,
+    "first_code": true,
+    "first_frozen_controls": true,
+    "mean_gain_decomposition": true,
+    "partitions": true,
+    "calibrated_diagnostic": true
+  },
+  "max_abs_difference": {
+    "within": 0.0,
+    "equal": 0.0,
+    "pooled": 0.0,
+    "cosine": 0.0,
+    "mmd2": 3.689468710543764e-07,
+    "cov_rel": 4.276771048417061e-09,
+    "rms_edit": 0.0
+  },
+  "explanation": "run_001 stopped during the direction control: the saved source projection used strided randomized PCA components whereas the reloaded projection used contiguous storage. run_002 uses the same contiguous layout and centering calculation for the two samples. No change to fitting, sample selection, predictions, thresholds or scoring definitions."
+}

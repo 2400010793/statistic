@@ -22,3 +22,7 @@ predictions/
 build/
 dist/
 .pytest_cache/
+
+# Locally regenerated matrices and trial outputs
+analysis/t1_readiness_20261215/**/private/
+T1_fresh_replay*/

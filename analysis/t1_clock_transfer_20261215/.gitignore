@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+*.log
+*.npz
+*.npy
+*.h5ad
+private/
+run_*/
+!run_001/
+run_001/*
+!run_001/*.json

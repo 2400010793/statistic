@@ -1,0 +1,475 @@
+{
+  "scope": "Only two early measurements. Retrospective fixed-step analysis.",
+  "input_hashes": {
+    "E8.5_RNA.h5ad": "8eab2d0ccaa89f92861b09816b76b6a731b8ed6b5995e4af196d9ed8ff76e504",
+    "E9.5_RNA.h5ad": "0296e0043842f944a663f3c11ac1542d1bbee733c1cd657bd56f75af65958361",
+    "T1__val.genes.txt": "2aeae4cd284933956242bbc9c5ab4f565c1d2acc7cc3fd3037977e4bce8be4bf"
+  },
+  "code": {
+    "fit.py": "08d5a1779494b331456597ac562e0738f5795d1a2d16b497da65e8875c2d745a",
+    "core.py": "fa2c6af64a1aab51044d7c66df9b141396c4ae4e07327e038d27b2c8544973e6",
+    "protocol.md": "b8e768d1cc71c199009618215df4aa9424b8bbb81d4e5b3149c0989cb67a4b5d"
+  },
+  "source_seeds": [
+    20261122,
+    20261210,
+    20261211,
+    2026121501,
+    2026121502,
+    2026121503,
+    2026121504,
+    2026121505,
+    2026121506,
+    2026121507,
+    2026121508,
+    2026121509
+  ],
+  "steps": {
+    "copy": 0.0,
+    "forward": 0.25,
+    "reverse": -0.25,
+    "larger": 0.5
+  },
+  "group_seed": 20261122,
+  "stages": {
+    "E8.5": {
+      "shape": [
+        16787,
+        32285
+      ],
+      "obs_columns": [
+        "celltype"
+      ],
+      "density": 0.120667554916658,
+      "median_detected": 3836.0,
+      "cp10k_min_max": [
+        9999.999335289001,
+        10000.000643014908
+      ],
+      "labels": {
+        "AVC-CM": 598,
+        "Blood": 266,
+        "EXEM": 863,
+        "Endothelium": 1139,
+        "Foregut": 2405,
+        "IFT-CM": 949,
+        "JCF": 1119,
+        "LV-CM": 344,
+        "NCC": 287,
+        "Neural Tube": 773,
+        "OFT/RV-CM": 1176,
+        "Paraxial Mesoderm": 934,
+        "Pericardium": 745,
+        "RV-CM": 442,
+        "SV-CM": 310,
+        "Surface Ectoderm": 1423,
+        "aSHF": 822,
+        "pSHF": 2192
+      }
+    },
+    "E9.5": {
+      "shape": [
+        17057,
+        32285
+      ],
+      "obs_columns": [
+        "celltype"
+      ],
+      "density": 0.1222123864967546,
+      "median_detected": 3878.0,
+      "cp10k_min_max": [
+        9999.999105453491,
+        10000.000696182251
+      ],
+      "labels": {
+        "AVC-CM": 326,
+        "BEC": 271,
+        "Blood": 213,
+        "Endocardium": 1555,
+        "Epithelium": 233,
+        "Foregut": 871,
+        "Hepatocyte": 1190,
+        "IFT-CM": 690,
+        "NCC": 47,
+        "NCC-derived": 621,
+        "OFT/RV-CM": 1830,
+        "Pericardium": 897,
+        "Proepicardium": 883,
+        "ST": 879,
+        "SV-CM": 1273,
+        "Surface Ectoderm": 554,
+        "V-CM": 1144,
+        "aPHM": 226,
+        "aSHF": 1050,
+        "pPHM": 1194,
+        "pSHF": 1110
+      }
+    }
+  },
+  "counts": {
+    "E8.5": [
+      2054,
+      1386,
+      3452,
+      1115,
+      1964,
+      992,
+      262,
+      1215,
+      866,
+      1204,
+      763,
+      1514
+    ],
+    "E9.5": [
+      2626,
+      1138,
+      1003,
+      1787,
+      1962,
+      2424,
+      211,
+      1481,
+      1907,
+      227,
+      1507,
+      784
+    ]
+  },
+  "by_cluster": {
+    "E8.5": [
+      {
+        "pSHF": 1060,
+        "JCF": 215,
+        "Paraxial Mesoderm": 190,
+        "IFT-CM": 172,
+        "EXEM": 139,
+        "Pericardium": 98,
+        "Neural Tube": 74,
+        "aSHF": 52,
+        "NCC": 17,
+        "OFT/RV-CM": 16,
+        "Surface Ectoderm": 10,
+        "Endothelium": 6,
+        "Foregut": 5
+      },
+      {
+        "IFT-CM": 629,
+        "AVC-CM": 456,
+        "SV-CM": 279,
+        "JCF": 11,
+        "RV-CM": 6,
+        "aSHF": 2,
+        "pSHF": 2,
+        "OFT/RV-CM": 1
+      },
+      {
+        "pSHF": 743,
+        "Paraxial Mesoderm": 687,
+        "aSHF": 638,
+        "Neural Tube": 598,
+        "Pericardium": 326,
+        "NCC": 262,
+        "OFT/RV-CM": 65,
+        "Surface Ectoderm": 53,
+        "JCF": 33,
+        "Endothelium": 17,
+        "IFT-CM": 13,
+        "EXEM": 9,
+        "Foregut": 8
+      },
+      {
+        "Endothelium": 1115
+      },
+      {
+        "Foregut": 1456,
+        "Surface Ectoderm": 417,
+        "Neural Tube": 53,
+        "pSHF": 20,
+        "Paraxial Mesoderm": 7,
+        "Blood": 3,
+        "aSHF": 3,
+        "EXEM": 1,
+        "Endothelium": 1,
+        "IFT-CM": 1,
+        "NCC": 1,
+        "Pericardium": 1
+      },
+      {
+        "pSHF": 353,
+        "JCF": 169,
+        "Pericardium": 136,
+        "aSHF": 98,
+        "Paraxial Mesoderm": 50,
+        "OFT/RV-CM": 48,
+        "EXEM": 43,
+        "Neural Tube": 38,
+        "IFT-CM": 32,
+        "Surface Ectoderm": 10,
+        "NCC": 7,
+        "SV-CM": 5,
+        "Foregut": 3
+      },
+      {
+        "Blood": 262
+      },
+      {
+        "RV-CM": 424,
+        "LV-CM": 344,
+        "OFT/RV-CM": 321,
+        "AVC-CM": 124,
+        "IFT-CM": 2
+      },
+      {
+        "JCF": 672,
+        "IFT-CM": 100,
+        "EXEM": 33,
+        "SV-CM": 26,
+        "Pericardium": 12,
+        "pSHF": 12,
+        "OFT/RV-CM": 8,
+        "aSHF": 3
+      },
+      {
+        "EXEM": 638,
+        "Surface Ectoderm": 363,
+        "Pericardium": 171,
+        "JCF": 19,
+        "OFT/RV-CM": 10,
+        "Blood": 1,
+        "Foregut": 1,
+        "pSHF": 1
+      },
+      {
+        "OFT/RV-CM": 707,
+        "aSHF": 26,
+        "AVC-CM": 18,
+        "RV-CM": 12
+      },
+      {
+        "Foregut": 932,
+        "Surface Ectoderm": 570,
+        "Neural Tube": 10,
+        "Pericardium": 1,
+        "pSHF": 1
+      }
+    ],
+    "E9.5": [
+      {
+        "pPHM": 595,
+        "aSHF": 466,
+        "pSHF": 349,
+        "ST": 296,
+        "Pericardium": 282,
+        "SV-CM": 205,
+        "NCC-derived": 194,
+        "OFT/RV-CM": 70,
+        "Proepicardium": 68,
+        "aPHM": 56,
+        "Surface Ectoderm": 16,
+        "BEC": 8,
+        "Endocardium": 8,
+        "NCC": 4,
+        "Hepatocyte": 3,
+        "IFT-CM": 3,
+        "Foregut": 2,
+        "Blood": 1
+      },
+      {
+        "IFT-CM": 651,
+        "SV-CM": 256,
+        "AVC-CM": 216,
+        "pSHF": 11,
+        "V-CM": 2,
+        "Hepatocyte": 1,
+        "OFT/RV-CM": 1
+      },
+      {
+        "NCC-derived": 299,
+        "aSHF": 195,
+        "pSHF": 161,
+        "pPHM": 118,
+        "Pericardium": 105,
+        "aPHM": 78,
+        "NCC": 28,
+        "Hepatocyte": 8,
+        "OFT/RV-CM": 5,
+        "Surface Ectoderm": 4,
+        "Foregut": 1,
+        "ST": 1
+      },
+      {
+        "Endocardium": 1525,
+        "BEC": 261,
+        "Hepatocyte": 1
+      },
+      {
+        "Hepatocyte": 950,
+        "Foregut": 531,
+        "Surface Ectoderm": 283,
+        "Epithelium": 154,
+        "NCC-derived": 26,
+        "Endocardium": 7,
+        "aSHF": 5,
+        "aPHM": 2,
+        "pPHM": 2,
+        "BEC": 1,
+        "IFT-CM": 1
+      },
+      {
+        "pSHF": 492,
+        "Pericardium": 465,
+        "pPHM": 436,
+        "aSHF": 327,
+        "ST": 260,
+        "SV-CM": 133,
+        "aPHM": 88,
+        "NCC-derived": 81,
+        "Surface Ectoderm": 36,
+        "OFT/RV-CM": 29,
+        "Foregut": 22,
+        "Proepicardium": 16,
+        "NCC": 13,
+        "Hepatocyte": 12,
+        "Endocardium": 9,
+        "V-CM": 2,
+        "BEC": 1,
+        "Blood": 1,
+        "Epithelium": 1
+      },
+      {
+        "Blood": 210,
+        "NCC": 1
+      },
+      {
+        "V-CM": 1131,
+        "OFT/RV-CM": 211,
+        "AVC-CM": 110,
+        "IFT-CM": 29
+      },
+      {
+        "Proepicardium": 794,
+        "SV-CM": 679,
+        "ST": 234,
+        "pSHF": 97,
+        "Pericardium": 43,
+        "pPHM": 18,
+        "OFT/RV-CM": 16,
+        "aSHF": 13,
+        "Endocardium": 6,
+        "IFT-CM": 4,
+        "Hepatocyte": 1,
+        "NCC": 1,
+        "NCC-derived": 1
+      },
+      {
+        "ST": 88,
+        "aSHF": 42,
+        "Surface Ectoderm": 39,
+        "pPHM": 25,
+        "NCC-derived": 20,
+        "Proepicardium": 5,
+        "OFT/RV-CM": 4,
+        "Pericardium": 2,
+        "Foregut": 1,
+        "aPHM": 1
+      },
+      {
+        "OFT/RV-CM": 1494,
+        "V-CM": 9,
+        "IFT-CM": 2,
+        "aSHF": 2
+      },
+      {
+        "Foregut": 314,
+        "Hepatocyte": 214,
+        "Surface Ectoderm": 176,
+        "Epithelium": 78,
+        "Blood": 1,
+        "aPHM": 1
+      }
+    ]
+  },
+  "explained_variance_ratio": 0.18673644959926605,
+  "bandwidth_squared": 642.2975598705195,
+  "versions": {
+    "numpy": "2.4.6",
+    "scipy": "1.18.0",
+    "anndata": "0.13.4",
+    "scikit-learn": "1.9.0",
+    "threadpoolctl": "3.5.0"
+  },
+  "python": "3.14.6",
+  "arm_digests": {
+    "copy": "4d983b643623be6eb15b009a0bffe604c86a9b3b160eb90b8131b51d4956ddfb",
+    "forward": "2d631c0989e0adcd26a504f1346799c81f372c1ffa6514dca18f41d9b4b91e3c",
+    "reverse": "29af92d5e11e778a36b2e3f025a93c1a6280545672603c97e366f4d5fdbd22da",
+    "larger": "2d890c2fcc303b4eccbac081dcc04f991d999180668c7625ff6d9e48c7108812"
+  },
+  "full_source_variance": {
+    "copy": [
+      0.056026853184788034,
+      0.045261380758710064,
+      0.056035135252297134,
+      0.05419429772166039,
+      0.055095753982608256,
+      0.06784983666485526,
+      0.06832014657214322,
+      0.03099893336269704,
+      0.055281485268012236,
+      0.06549184012481082,
+      0.04341412305677017,
+      0.06397868488535059
+    ],
+    "forward": [
+      0.05691163245467829,
+      0.04524714717815094,
+      0.055763476339986254,
+      0.05412929374159959,
+      0.05607797877593794,
+      0.06780137650152161,
+      0.06651344141805905,
+      0.030997853336691254,
+      0.05563735462292923,
+      0.06497696081366741,
+      0.04321580059744153,
+      0.06442310736382617
+    ],
+    "reverse": [
+      0.05514192061599979,
+      0.04533235403431085,
+      0.05637554539586323,
+      0.05428870860100487,
+      0.05408967964954749,
+      0.06786619022801571,
+      0.06987757090648235,
+      0.031038732020722486,
+      0.054885732340540595,
+      0.06591887121117836,
+      0.04367760623777041,
+      0.06346724393208658
+    ],
+    "larger": [
+      0.057689353184374244,
+      0.04521227402458489,
+      0.05562368988464645,
+      0.05411997427416961,
+      0.05696959348470523,
+      0.067766967918455,
+      0.0649298938899935,
+      0.031058042571185437,
+      0.055946266894275544,
+      0.06449008775760214,
+      0.04303294634650043,
+      0.06478486579453722
+    ]
+  },
+  "frozen_hashes": {
+    "sampling.npz": "28e09b72cd273e7a5e3bf1856b3ab1eba3cd4d8b24da23c7663277751e3b5368",
+    "private/copy.npz": "bb91d9c86235833cede3f99c9f6c46e1315a5053dbb70037af264c264650bc6a",
+    "private/forward.npz": "9183af7b4c2001db4ea9ced504a37748144dc4b83883c653ee5c9a9cfd43bc81",
+    "private/larger.npz": "00e0ab76e393c8b4b602cdc1cd1aa497151600a4bf57a755e9fb871f22640335",
+    "private/model.npz": "cce3ecc3ec5ca8a639abfbcc0697764f0547895935f0122eb28e9800a0f8231a",
+    "private/reverse.npz": "73fa67755bd3473ec5585ca9966c6a1211d232692f3d17c5ab74f1bd0294b258"
+  }
+}

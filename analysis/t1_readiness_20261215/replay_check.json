@@ -1,0 +1,40 @@
+{
+  "all_exact": true,
+  "checks": {
+    "pair_file_hashes": {
+      "copylast": true,
+      "damped_group": true
+    },
+    "calibration": {
+      "records": true,
+      "summary": true,
+      "legacy_verification": true,
+      "input_preservation": true
+    },
+    "early": {
+      "records": true,
+      "metrics": true,
+      "comparisons": true,
+      "decision": true,
+      "risk": true,
+      "target": true,
+      "leave_k_out_gain_mean": true
+    },
+    "sensitivity": {
+      "partitions": true,
+      "mean_gain_decomposition": true,
+      "calibrated_diagnostic": true,
+      "direct_dense_max_errors": true
+    },
+    "direction": {
+      "records": true,
+      "metrics": true,
+      "comparisons": true,
+      "full": true,
+      "partitions": true,
+      "max_group_rms_difference_from_budget": true
+    }
+  },
+  "elapsed_seconds": 550.55,
+  "details": "No server evaluation. File hashes, recorded summaries and numerical results only."
+}

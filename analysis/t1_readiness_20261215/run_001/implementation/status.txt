@@ -1,0 +1,1 @@
+Original implementation for the early experiment. Direction scoring stopped at the CopyLast MMD consistency check, before producing direction_results.json. See the numerical audit.

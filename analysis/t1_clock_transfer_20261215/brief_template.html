@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>分得清日期，就能预测下一天吗？ · T1 研究简报</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#152f46;--teal:#006e60;--warm:#ad431f;--soft:#506779;--rule:#d6e1e5;--wash:#f1f6f5;--blue:#365f9b}
+body{margin:0;background:#fbfcfa;color:var(--ink);font:17px/1.8 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif;letter-spacing:.01em;-webkit-text-size-adjust:100%}
+main,header,.foot{max-width:1030px;margin:auto;padding:0 38px}
+header{padding-top:34px;padding-bottom:34px;border-bottom:2px solid var(--ink)}
+mark{background:#dcf1e7;color:var(--teal);padding:0 .12em}
+header .line,footer,.ctrl,.row{display:flex;align-items:center;justify-content:space-between;gap:15px;flex-wrap:wrap}
+header .line{font-size:.79rem;font-weight:650;color:var(--teal);letter-spacing:.06em}
+h1,h2,h3,p,figure{margin:0}
+h1{font-size:clamp(32px,4.8vw,52px);line-height:1.25;letter-spacing:-.035em;margin:32px 0 18px;font-weight:760}
+h2{font-size:clamp(23px,3.1vw,31px);line-height:1.4;letter-spacing:-.02em;margin:10px 0 16px}
+h3{font-size:1.12em;margin:1em 0 .35em}
+p+p{margin-top:14px}
+.deck{font-size:clamp(17px,2vw,21px);line-height:1.65;max-width:890px}
+nav{display:flex;flex-wrap:wrap;gap:10px 24px;line-height:1.4;margin-top:26px;font-size:.94rem}
+a{color:var(--teal);text-decoration:underline;text-underline-offset:4px;text-decoration-color:#93bfb3}
+section{padding:36px 0;border-bottom:1px solid var(--rule)}
+.kicker{font-size:.83rem;color:var(--teal);font-weight:700;letter-spacing:.07em}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin:22px 0 17px}
+.steps div{border-top:3px solid var(--ink);padding:10px 0 0}
+.steps b{display:block;font-size:1.08em;margin-bottom:5px}
+.steps span,.note,figcaption,summary small{color:var(--soft);font-size:.938rem}
+.rule{border-left:3px solid var(--teal);background:var(--wash);padding:15px 20px;margin-top:20px}
+figure{margin:23px 0 8px}
+img{display:block;width:100%;height:auto;background:white;border:1px solid var(--rule)}
+figcaption{margin-top:9px}
+details{border-top:1px solid var(--rule);margin-top:20px;padding:15px 0 0}
+summary{font-weight:640;cursor:pointer}
+details[open] summary{margin-bottom:14px}
+.ctrl{padding:15px 0;border-top:2px solid var(--ink);margin-top:20px}
+select{color:var(--ink);background:#fff;padding:8px 12px;border:1px solid #8097a2;border-radius:6px;font:inherit;font-size:16px}
+.ctrl label{font-size:1rem;font-weight:640}
+.ctrl span{font-size:.9rem;color:var(--soft)}
+table{border-collapse:collapse;width:100%;font-size:.98em;font-variant-numeric:tabular-nums;margin-bottom:12px;line-height:1.5}
+th,td{padding:12px 8px;text-align:right;border-bottom:1px solid var(--rule)}
+th{font-weight:620}
+thead th{background:var(--wash);font-size:.93em}
+th:first-child,td:first-child{text-align:left}
+td small{display:block;font-size:.84em}
+.improve{color:var(--teal)}.worsen{color:var(--warm)}
+#current h3{font-weight:580;font-variant-numeric:tabular-nums;font-size:1.02em}
+small{color:var(--soft)}
+code{font: .92em/1.6 ui-monospace,SFMono-Regular,Consolas,monospace;overflow-wrap:anywhere}
+.foot{padding-top:24px;padding-bottom:48px;font-size:.87rem;color:var(--soft)}
+@media(max-width:700px){
+ body{font-size:16px}
+ main,header,.foot{padding-left:18px;padding-right:18px}
+ header{padding-top:22px;padding-bottom:24px}
+ h1{margin-top:20px;font-size:clamp(28px,8vw,34px)} h1 span{display:block}
+ header .line{gap:4px}
+ .steps{grid-template-columns:1fr;gap:12px}
+ .steps div{border-top:1px solid var(--rule);padding:8px 0 0}
+ .steps b{margin-bottom:0}
+ section{padding:26px 0}
+ th,td{padding:10px 5px}
+ table{font-size:.89em}
+ .aux{display:none}
+ .ctrl{gap:9px}
+ .rule{padding:12px 14px}
+ nav{gap:10px 14px}
+}
+@media print{
+ body{background:white;font-size:10.8pt;line-height:1.52}
+ main,header,.foot{max-width:none;padding-left:0;padding-right:0}
+ h1{font-size:27pt}
+ section{padding:16px 0}
+ nav,.ctrl select,footer a{display:none}
+ figure,.rule,table,details,summary{break-inside:avoid}
+ h1,h2,.kicker,h3{break-after:avoid}
+ img{width:95%;margin:auto}
+ .steps{gap:14px}
+}
+</style></head><body id="top">
+<header>
+<div class="line"><span>统计学习课程研究　/　Virtual Embryo · T1</span><span>2026.12.15　回顾性分析</span></div>
+<h1>分得清日期，<span>就能预测下一天吗？</span></h1>
+<p class="deck">在这次 E10.5 回顾中，最会区分早期日期的模型没有得到最低的分布距离。<mark>只看 12 个群的数量趋势，MMD² 降得更多，协方差误差也升得更多。</mark> 这两件事可以同时发生。</p>
+<nav aria-label="章节"><a href="#design">实验设计</a><a href="#clock">日期排序</a><a href="#outcome">切换划分</a><a href="#mechanism">群内重抽</a><a href="#bound">数量上限</a><a href="#negative">反例</a><a href="#test">官方记录</a></nav>
+</header>
+<main>
+<section id="design">
+<div class="kicker">01　问题与比较</div>
+<h2>每天的细胞，无法逐一配对</h2>
+<p>每行是一个小鼠胚胎细胞，每列是一个基因，共 32,285 列。每个发育阶段只提供一张横截面。T1 要预测后一天整批细胞的表达分布，无法给前一天的每一行指定唯一的下一行。</p>
+<div class="steps">
+<div><b>E8.5　16,787 个细胞</b><span>12,000 个用于训练，另留 4,787 个检验早期排序。与 E9.5 各取 1,500 个训练细胞，拟合 PCA20 和 12 群 KMeans。</span></div>
+<div><b>E9.5　17,057 个细胞</b><span>12,000 个用于训练。其余 5,057 个构成来源池。每批抽 4,000 个不重复的细胞，随机组成 2,000 对。</span></div>
+<div><b>E10.5　24,979 个细胞</b><span>12,000 个只用于重新拟合的诊断。留出 12,979 个做评价。主预测选样时不读取这一天的表达或频率。</span></div>
+</div>
+<p><strong>同一批候选，每对只留一个。</strong>随机复制保留左边。逐细胞分期用逻辑回归给每个细胞打分，选择更像 E9.5 的那一个。12 群趋势只比较两个细胞所在群从 E8.5 到 E9.5 的相对增长倍数，增长倍数更大的一群优先，同分留左。三种方法都输出 2,000 个真实、互异的 E9.5 细胞，不修改任何基因的数值。</p>
+<div class="rule"><strong>为什么能只选 2,000 个？</strong> 它们是本实验用来代表预测分布的样本，沿用小组提交的规模。训练和评价仍使用更多细胞。这里的随机配对只为控制选样，不代表跨天的谱系关系。</div>
+</section>
+<section id="clock">
+<div class="kicker">02　先检查模型学会了什么</div>
+<h2>早期 AUC 接近 1，沿用到下一段却接近 0.5</h2>
+<p>先固定从 E8.5 和 E9.5 学到的分数。各随机取一个细胞，后一天分数更高的概率就是这里的 AUC，平局计一半。主划分上，早期留出为 0.994，直接迁移到 E9.5 与 E10.5 为 0.441。四次重新划分后，迁移为 0.529 至 0.565。可以判断排序能力明显下降，无法判断方向稳定反转。</p>
+<figure><img src="@@01_auc@@" alt="固定分类器的早期 AUC 为 0.994，迁移为 0.441，使用后一天训练标签重新拟合为 0.929。"></figure>
+<p>同一套早期主成分上，允许用 E10.5 的训练部分重新学分类方向，AUC 回到 0.929。它说明后两天在此空间中仍可区分。这一行用到了目标日，只作可分性诊断。</p>
+<details><summary>群比例与分期分数的关系</summary>
+<p>将 E10.5 各群内的分数分布保持不变，只把各群权重换回 E9.5，迁移 AUC 从 0.441 升到 0.518。只在同群内比较两天的细胞，12 群等权平均为 0.497，各群却从 0.073 到 0.826。混合比例影响总体排序，均值也会掩盖群间差异。以上属于使用目标日信息的事后诊断。</p>
+</details>
+</section>
+<section id="outcome">
+<div class="kicker">03　直接评价预测的细胞群体</div>
+<h2>分布距离与协方差给出了不同答案</h2>
+<p>MMD² 用细胞间的核相似度比较两个群体。协方差误差检查主成分如何一起变化。两项都越小越好。五次划分都使用同一个 E10.5 时段，每次各有 12 批候选。切换划分可以核对所有方法的均值。</p>
+<div class="ctrl"><label for="split">细胞划分　<select id="split"><option value="0">主划分</option><option value="1">重新划分 1</option><option value="2">重新划分 2</option><option value="3">重新划分 3</option><option value="4">重新划分 4</option></select></label><span>绿色为误差下降　橙色为误差上升</span></div>
+<div id="current" aria-live="polite">
+<table><thead><tr><th scope="col">每对的选择规则</th><th class="aux" scope="col">早期 AUC</th><th class="aux" scope="col">迁移 AUC</th><th scope="col">MMD²</th><th scope="col">协方差误差</th></tr></thead><tbody id="metrics"></tbody></table>
+<p id="splitNotes" class="note"></p><h3 id="change"></h3>
+</div>
+<noscript>主划分的 MMD² 依次为 0.08194、0.07782 和 0.07407，协方差误差依次为 0.8032、0.8475 和 0.8859。请用浏览器开启脚本后切换其他划分。</noscript>
+<p class="note">百分比先相对同批随机复制计算，再取 12 批平均。组趋势反选是方向对照。0.5 代表随机排序，不用 AUC 给复制法评分。</p>
+<figure><img src="@@05_five_splits@@" alt="五次划分中，简单规则的分布距离降幅均高于分期方法，同时协方差代价也更大。"></figure>
+<details><summary>查看主划分的 12 批原始读数和其他指标</summary>
+<figure><img src="@@02_cost@@" alt="12 个候选池的两项误差与各自均值。"></figure>
+<p>主划分从随机复制换到 12 群趋势，全基因 log 均值 RMSE 从 0.06581 到 0.06415，12 群的比例总变差从 0.35525 到 0.29606。反过来选择增长更慢的群，MMD² 升到 0.10310，协方差误差却降到 0.76203。指标衡量的分布特征不同。</p></details>
+</section>
+<section id="mechanism">
+<div class="kicker">04　一个可以推翻解释的对照</div>
+<h2>保留各群数量，换掉群内的具体细胞</h2>
+<p>如果逐细胞分期主要靠找到群内更接近未来的状态，随机换掉这些细胞，收益应该消失大半。我们保留各群入选的数量，在各自的候选中无放回重抽，精确计算平均核距离。</p>
+<figure><img src="@@03_counts_control@@" alt="每对随机、固定各群数量、固定群对胜场、逐细胞高分的 MMD² 依次为 0.08229、0.07835、0.07809、0.07782。"></figure>
+<p>以每对随机选一个的<strong>数学期望</strong>为参照，重抽后仍保留约 88.2% 的降幅。这个参照是 0.08229，主表的 0.08194 来自实际固定的左侧样本。前者减少了随机左选本身造成的波动。重抽只保持候选池和各群数量，允许改变原配对里的入选身份。</p>
+<p><strong>如果不打散原配对呢？</strong> 在所有由 A 群与 B 群组成的配对里，保留高分方案选择 A 群的次数，只随机决定具体哪几对选 A 群。同群配对直接掷硬币。预计每批会换掉约 815 个入选细胞，主划分仍保留 94.1% 的距离降幅。这个对照额外固定了各群对的胜场，和仅控制各群总数回答的问题有所不同。</p>
+<p class="note">只固定各群总数时，五次划分对应的保留比例在 73.7% 至 106.4% 之间。超过 100% 表示那次重抽的预期距离更小。该比例取决于分群方式和核度量，不能当作发现的生物机制比例。</p>
+</section>
+<section id="bound">
+<div class="kicker">05　为什么协方差会受损</div>
+<h2>目标约需 311 个，来源池里只有 72 个</h2>
+<p>事后查看早期分群，发现第 0 群在 E8.5 训练集里有 180 个细胞，到 E9.5 训练集只剩 139 个，两个训练集各有 12,000 个细胞。按这一趋势继续外推会降低它的入选机会。可它在两天留出集里的比例从 1.42% 增至 15.56%。</p>
+<figure><img src="@@04_capacity@@" alt="主划分每批选中第 0 群的细胞数只有 6.6 个，即便解除配对也最多选 72 个，目标比例折算为 311.1 个。"></figure>
+<p>第 0 群在目标日有 2,019 个细胞，其中 1,949 个标注为 Blood。主划分按群趋势选样，平均只有 6.6 个进入预测。每对都优先选这一群也只能平均取到 53.8 个。解除配对且仍不重复，上限为 72 个。允许有放回抽样、使用更多来源或生成新状态都会改变这个上限。</p>
+<details><summary>这个例子能解释多少协方差损失？</summary>
+<p>在早期 PCA20 上，用 E9.5 留出细胞中第 0 群和其余细胞的均值差定义一条单位方向。把每批协方差误差矩阵正交投影到这条方向的方差分量上，新增的相对平方误差中，逐细胞方案约有 73.7%、按群趋势约有 42.4% 落在这一分量。投影描述的是几何关系，无法识别生物原因。</p>
+<p>在边际加权诊断里，来源和目标同时删除此群再归一化，群趋势的协方差误差仍比复制高 12.1%。此群是看过变化后挑选的例子，不能解释全部差异。</p></details>
+</section>
+<section id="negative">
+<div class="kicker">06　哪些解释经不起检查</div>
+<h2>降幅稳定，仍不能断言找到了时间规律</h2>
+<p><strong>分开选样和评价的特征。</strong> 随机将基因分半，用一半做分群和选样，用另一半的早期主成分评价，三个种子两个方向共六次。按群趋势的 MMD² 下降 11.31% 至 18.09%，协方差误差增加 4.78% 至 8.63%。两半仍共享细胞和归一化分母。</p>
+<p><strong>控制改动数量。</strong> 让增长差距更大的细胞对更可能改选，再比较随机改动同样多细胞的方案。五次划分没有一次在两个平均误差上同时胜过等改动数对照。现有数据不支持给增长差距更大的一对更高优先级就能消除代价。</p>
+<p><strong>打乱训练日期。</strong> 逐细胞分期和群趋势分别有 46/256、37/256 次置乱能达到真实日期带来的距离降幅。五次划分都面对同一目标，细胞分组本身就可能碰巧契合这一天的变化。</p>
+<figure><img src="@@06_scrambled_dates@@" alt="打乱日期仍可能产生相当的组合收益，两种方法都存在这样的例子。"></figure>
+<details><summary>为什么这里的数值和主表略有不同？</summary>
+<p>主分析直接比较 2,000 行样本，带宽由 E9.5 前 1,000 个训练细胞的两两平方距离中位数决定。MMD² 采用去掉自相似项的 U 形式，与 3 批互不重叠的 2,000 个 E10.5 评价细胞比较后平均。协方差、群频率和全基因均值使用全部 12,979 个评价细胞。</p>
+<p>置乱诊断用全体 5,057 个来源的边际入选概率和 12,979 个目标，核距离 V 包含对角项，协方差也用总体口径。它回答单次随机配对平均会赋予不同细胞多少权重。置乱次数比例只描述这里的参考分布。</p></details>
+</section>
+<section id="test">
+<div class="kicker">07　竞赛成绩的边界</div>
+<h2>提交记录只对应当时提交的两个模型</h2>
+<p>本组此前在 E12.5 的 T1:test 正式回执中，CopyLast 为 <b>@@copylast@@</b>，damped_group 为 <b>@@damped_group@@</b>，总分高 <b>@@difference@@</b> 分。它们使用相同的 2,000 个 E10.5 来源，后者修改表达。本次新研究改变入选来源，两个新规则没有 E12.5 得分。</p>
+<p>团队已经多次查看 E10.5。预测拟合与评价分离可以阻止直接把目标行用于选样，无法消除研究问题和方案选择受到既往结果影响的可能。数据只有一段后续时间用于本地核对，不能据此判断哪种方法在其他时期一定更好。</p>
+<div class="rule"><strong>下一步只做一个检验。</strong> 在新的、获准使用且未参与选择的后续时间区间，同时冻结群趋势和打乱群顺序的对照，检查真实趋势在分布距离与协方差两项上是否仍有优势。现有三天数据无法替代这个检验。</div>
+</section>
+</main>
+<footer class="foot"><span>统计学习 · T1　/　仅含汇总结果　/　随附复跑脚本与数据来源说明</span><a href="#top">回到开头</a></footer>
+<script>
+const data=@@splits@@
+const selector=document.getElementById('split')
+function draw(){
+ const d=data[Number(selector.value)]
+ const tbody=document.getElementById('metrics')
+ tbody.replaceChildren()
+ const methods=[['random','随机复制'],['clock','逐细胞分期'],['coarse','12 群趋势'],['reverse_coarse','反向群趋势']]
+ for(const [key,label] of methods){
+  const row=tbody.insertRow()
+  const h=document.createElement('th')
+  h.scope='row'
+  h.textContent=label
+  row.append(h)
+  const a=d.arms[key]
+  const auc=key==='clock'?d.auc:key==='coarse'?d.group_auc:[]
+  for(let j=0;j<2;j++){
+   const td=row.insertCell()
+   td.className='aux'
+   td.textContent=auc.length?auc[j].toFixed(3):'—'
+  }
+  for(const [value,delta,precision] of [[a.mmd2,-a.relative_drop,5],[a.cov_rel,a.cov_cost,4]]){
+   let td=row.insertCell()
+   td.textContent=value.toFixed(precision)
+   let change=document.createElement('small')
+   change.textContent=key==='random'?'基线':(delta>0?'+':'−')+Math.abs(delta*100).toFixed(2)+'%'
+   change.className=delta>0?'worsen':delta<0?'improve':''
+   td.append(change)
+  }
+ }
+ document.getElementById('splitNotes').textContent='早期 AUC 与迁移 AUC 分别为逐细胞 '+d.auc[0].toFixed(3)+'、'+d.auc[1].toFixed(3)+'，群趋势 '+d.group_auc[0].toFixed(3)+'、'+d.group_auc[1].toFixed(3)+'。重新拟合诊断为 '+d.auc[2].toFixed(3)+'。'
+ document.getElementById('change').textContent='这一划分中，12 群趋势相较随机复制在 '+d.arms.coarse.lower_pools+'/12 批里降低 MMD²，在 '+d.arms.coarse.higher_cov_pools+'/12 批里增加协方差误差。'
+}
+selector.addEventListener('change',draw)
+draw()
+</script></body></html>
