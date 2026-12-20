@@ -1,0 +1,420 @@
+{
+  "seed": 20261210,
+  "scope": "Mechanism controls in E9.5, not future validation. PCA is shared with candidate, not an independently fitted representation.",
+  "null": "For each of11 shared labels, split E9.5 into40%early-reference,40%late-reference,20%probe. Three deterministic partitions; at most384 anchors and16 probes. Fit raw and self-debiased OT moving heads. Source-support constrained decode to compare false gene movement. Same-cloud identity checked separately.",
+  "signal": "Add a fixed random direction of norm2 in PCA20 to late references and probes; refit cross/self OT. Compare debiased forecast increment against .5*known shift, subtracting the unshifted forecast. No gene truth or nonlinear future behavior implied.",
+  "fixed": "moving field horizon.5,8steps; bandwidth/ridge/cap same rules as candidate. One prespecified perturbation size, no sweep.",
+  "gates_before_run": {
+    "same_cloud_zero_atol": 1e-10,
+    "null_macro_relative_max": 0.8,
+    "null_improving_types_min": 9,
+    "signal_mean_cosine_min": 0.9,
+    "signal_min_type_cosine": 0.8,
+    "signal_type_response_range": [
+      0.5,
+      1.5
+    ]
+  },
+  "rows": [
+    {
+      "repeat": 0,
+      "celltype": "AVC-CM",
+      "n_probe": 16,
+      "raw_false_gene_motion": 1.5900983841338658,
+      "debiased_false_gene_motion": 1.1654361729660452,
+      "response_cosine": 0.99999257031041,
+      "response_norm_ratio": 0.9256645472764088
+    },
+    {
+      "repeat": 0,
+      "celltype": "Blood",
+      "n_probe": 16,
+      "raw_false_gene_motion": 1.2101483594897795,
+      "debiased_false_gene_motion": 0.8890606151673996,
+      "response_cosine": 0.99991732608839,
+      "response_norm_ratio": 0.8724236369443581
+    },
+    {
+      "repeat": 0,
+      "celltype": "Foregut",
+      "n_probe": 16,
+      "raw_false_gene_motion": 2.572048684890225,
+      "debiased_false_gene_motion": 1.491936265962945,
+      "response_cosine": 0.9999886479549943,
+      "response_norm_ratio": 0.9522888299594753
+    },
+    {
+      "repeat": 0,
+      "celltype": "IFT-CM",
+      "n_probe": 16,
+      "raw_false_gene_motion": 2.173947319807155,
+      "debiased_false_gene_motion": 1.414333037077725,
+      "response_cosine": 0.9999869477263059,
+      "response_norm_ratio": 0.9513849261297275
+    },
+    {
+      "repeat": 0,
+      "celltype": "NCC",
+      "n_probe": 11,
+      "raw_false_gene_motion": 2.400717133896476,
+      "debiased_false_gene_motion": 2.353167931268647,
+      "response_cosine": 0.9999723334400842,
+      "response_norm_ratio": 0.7842409159864749
+    },
+    {
+      "repeat": 0,
+      "celltype": "OFT/RV-CM",
+      "n_probe": 16,
+      "raw_false_gene_motion": 2.295127496798605,
+      "debiased_false_gene_motion": 1.2161339162375366,
+      "response_cosine": 0.9999918096353554,
+      "response_norm_ratio": 0.9538617607032576
+    },
+    {
+      "repeat": 0,
+      "celltype": "Pericardium",
+      "n_probe": 16,
+      "raw_false_gene_motion": 2.630729384484745,
+      "debiased_false_gene_motion": 1.7012938924651506,
+      "response_cosine": 0.9999775937877768,
+      "response_norm_ratio": 0.9599344371205094
+    },
+    {
+      "repeat": 0,
+      "celltype": "SV-CM",
+      "n_probe": 16,
+      "raw_false_gene_motion": 2.6599605321936606,
+      "debiased_false_gene_motion": 1.4510264313532621,
+      "response_cosine": 0.9999832259273842,
+      "response_norm_ratio": 0.9548807239044234
+    },
+    {
+      "repeat": 0,
+      "celltype": "Surface Ectoderm",
+      "n_probe": 16,
+      "raw_false_gene_motion": 2.289691725472915,
+      "debiased_false_gene_motion": 1.4146042145674036,
+      "response_cosine": 0.9999964947811057,
+      "response_norm_ratio": 0.961334243831483
+    },
+    {
+      "repeat": 0,
+      "celltype": "aSHF",
+      "n_probe": 16,
+      "raw_false_gene_motion": 2.71923808794633,
+      "debiased_false_gene_motion": 1.1945425661554747,
+      "response_cosine": 0.9999948968402259,
+      "response_norm_ratio": 0.962566200152495
+    },
+    {
+      "repeat": 0,
+      "celltype": "pSHF",
+      "n_probe": 16,
+      "raw_false_gene_motion": 2.4123692728031503,
+      "debiased_false_gene_motion": 1.53383885762763,
+      "response_cosine": 0.9999898114088864,
+      "response_norm_ratio": 0.9485542356185517
+    },
+    {
+      "repeat": 1,
+      "celltype": "AVC-CM",
+      "n_probe": 16,
+      "raw_false_gene_motion": 1.5767062450366918,
+      "debiased_false_gene_motion": 1.1308225327138453,
+      "response_cosine": 0.9999900397104027,
+      "response_norm_ratio": 0.9437088776244524
+    },
+    {
+      "repeat": 1,
+      "celltype": "Blood",
+      "n_probe": 16,
+      "raw_false_gene_motion": 1.7051833970797172,
+      "debiased_false_gene_motion": 1.4621344761675452,
+      "response_cosine": 0.9999375074827497,
+      "response_norm_ratio": 0.8433029642721309
+    },
+    {
+      "repeat": 1,
+      "celltype": "Foregut",
+      "n_probe": 16,
+      "raw_false_gene_motion": 2.355611632170989,
+      "debiased_false_gene_motion": 1.3318024540152795,
+      "response_cosine": 0.9999947656561012,
+      "response_norm_ratio": 0.9528073772514358
+    },
+    {
+      "repeat": 1,
+      "celltype": "IFT-CM",
+      "n_probe": 16,
+      "raw_false_gene_motion": 1.900999720999267,
+      "debiased_false_gene_motion": 1.0784242749032096,
+      "response_cosine": 0.9999892676542264,
+      "response_norm_ratio": 0.9615612339294441
+    },
+    {
+      "repeat": 1,
+      "celltype": "NCC",
+      "n_probe": 11,
+      "raw_false_gene_motion": 2.2700677396812297,
+      "debiased_false_gene_motion": 2.194726331081135,
+      "response_cosine": 0.9999505219634527,
+      "response_norm_ratio": 0.8363618834849298
+    },
+    {
+      "repeat": 1,
+      "celltype": "OFT/RV-CM",
+      "n_probe": 16,
+      "raw_false_gene_motion": 2.062610670745822,
+      "debiased_false_gene_motion": 1.0387235249125835,
+      "response_cosine": 0.9999949652030281,
+      "response_norm_ratio": 0.9336366336098235
+    },
+    {
+      "repeat": 1,
+      "celltype": "Pericardium",
+      "n_probe": 16,
+      "raw_false_gene_motion": 2.574177287211949,
+      "debiased_false_gene_motion": 1.1019295730856125,
+      "response_cosine": 0.9999940421997708,
+      "response_norm_ratio": 0.9726135675224816
+    },
+    {
+      "repeat": 1,
+      "celltype": "SV-CM",
+      "n_probe": 16,
+      "raw_false_gene_motion": 2.672090939534261,
+      "debiased_false_gene_motion": 1.2985904346146921,
+      "response_cosine": 0.9999857308445127,
+      "response_norm_ratio": 0.9651660976453739
+    },
+    {
+      "repeat": 1,
+      "celltype": "Surface Ectoderm",
+      "n_probe": 16,
+      "raw_false_gene_motion": 2.301589149858846,
+      "debiased_false_gene_motion": 1.3933930835042059,
+      "response_cosine": 0.9999944139423188,
+      "response_norm_ratio": 0.9568136278717048
+    },
+    {
+      "repeat": 1,
+      "celltype": "aSHF",
+      "n_probe": 16,
+      "raw_false_gene_motion": 2.6115079280336766,
+      "debiased_false_gene_motion": 1.3997690908088822,
+      "response_cosine": 0.9999840900890705,
+      "response_norm_ratio": 0.9678130023352642
+    },
+    {
+      "repeat": 1,
+      "celltype": "pSHF",
+      "n_probe": 16,
+      "raw_false_gene_motion": 2.714249829979545,
+      "debiased_false_gene_motion": 1.387022909137468,
+      "response_cosine": 0.9999930705722546,
+      "response_norm_ratio": 0.949867926277667
+    },
+    {
+      "repeat": 2,
+      "celltype": "AVC-CM",
+      "n_probe": 16,
+      "raw_false_gene_motion": 1.6552486865099498,
+      "debiased_false_gene_motion": 1.1642478279686863,
+      "response_cosine": 0.9999567373090301,
+      "response_norm_ratio": 0.9347836428428622
+    },
+    {
+      "repeat": 2,
+      "celltype": "Blood",
+      "n_probe": 16,
+      "raw_false_gene_motion": 1.77349584839709,
+      "debiased_false_gene_motion": 1.5092719992924395,
+      "response_cosine": 0.9999921902098269,
+      "response_norm_ratio": 0.8952232506903152
+    },
+    {
+      "repeat": 2,
+      "celltype": "Foregut",
+      "n_probe": 16,
+      "raw_false_gene_motion": 2.2618092747517506,
+      "debiased_false_gene_motion": 1.1541511340690689,
+      "response_cosine": 0.9999748832066642,
+      "response_norm_ratio": 0.9760720008688802
+    },
+    {
+      "repeat": 2,
+      "celltype": "IFT-CM",
+      "n_probe": 16,
+      "raw_false_gene_motion": 2.0915833664354,
+      "debiased_false_gene_motion": 1.225895790846856,
+      "response_cosine": 0.9999839937210631,
+      "response_norm_ratio": 0.9540221938907719
+    },
+    {
+      "repeat": 2,
+      "celltype": "NCC",
+      "n_probe": 11,
+      "raw_false_gene_motion": 1.7481117786426055,
+      "debiased_false_gene_motion": 1.6541308070174496,
+      "response_cosine": 0.9999784622035329,
+      "response_norm_ratio": 0.7981487099994337
+    },
+    {
+      "repeat": 2,
+      "celltype": "OFT/RV-CM",
+      "n_probe": 16,
+      "raw_false_gene_motion": 2.327282172398192,
+      "debiased_false_gene_motion": 1.2790542679216652,
+      "response_cosine": 0.9999877213401105,
+      "response_norm_ratio": 0.9523537632521126
+    },
+    {
+      "repeat": 2,
+      "celltype": "Pericardium",
+      "n_probe": 16,
+      "raw_false_gene_motion": 2.389625099172691,
+      "debiased_false_gene_motion": 1.0150536730998765,
+      "response_cosine": 0.9999815872130771,
+      "response_norm_ratio": 0.9653572323946708
+    },
+    {
+      "repeat": 2,
+      "celltype": "SV-CM",
+      "n_probe": 16,
+      "raw_false_gene_motion": 2.6797491207424358,
+      "debiased_false_gene_motion": 1.4738867274552891,
+      "response_cosine": 0.9999833383362092,
+      "response_norm_ratio": 0.9487452597942345
+    },
+    {
+      "repeat": 2,
+      "celltype": "Surface Ectoderm",
+      "n_probe": 16,
+      "raw_false_gene_motion": 2.5213277273567534,
+      "debiased_false_gene_motion": 1.5738317838820235,
+      "response_cosine": 0.999998230685762,
+      "response_norm_ratio": 0.9556918404280499
+    },
+    {
+      "repeat": 2,
+      "celltype": "aSHF",
+      "n_probe": 16,
+      "raw_false_gene_motion": 2.7370351909369592,
+      "debiased_false_gene_motion": 1.393727724828303,
+      "response_cosine": 0.9999925306564907,
+      "response_norm_ratio": 0.9595982619122272
+    },
+    {
+      "repeat": 2,
+      "celltype": "pSHF",
+      "n_probe": 16,
+      "raw_false_gene_motion": 2.6262013791193035,
+      "debiased_false_gene_motion": 1.4767208924254511,
+      "response_cosine": 0.9999878337847204,
+      "response_norm_ratio": 0.9443183642687742
+    }
+  ],
+  "by_type": [
+    {
+      "celltype": "AVC-CM",
+      "raw_false_gene_motion": 1.6073511052268357,
+      "debiased_false_gene_motion": 1.153502177882859,
+      "response_cosine": 0.9999797824432809,
+      "response_norm_ratio": 0.9347190225812412
+    },
+    {
+      "celltype": "Blood",
+      "raw_false_gene_motion": 1.5629425349888624,
+      "debiased_false_gene_motion": 1.2868223635424614,
+      "response_cosine": 0.9999490079269888,
+      "response_norm_ratio": 0.8703166173022682
+    },
+    {
+      "celltype": "Foregut",
+      "raw_false_gene_motion": 2.396489863937655,
+      "debiased_false_gene_motion": 1.325963284682431,
+      "response_cosine": 0.9999860989392532,
+      "response_norm_ratio": 0.9603894026932638
+    },
+    {
+      "celltype": "IFT-CM",
+      "raw_false_gene_motion": 2.0555101357472743,
+      "debiased_false_gene_motion": 1.2395510342759302,
+      "response_cosine": 0.9999867363671985,
+      "response_norm_ratio": 0.9556561179833145
+    },
+    {
+      "celltype": "NCC",
+      "raw_false_gene_motion": 2.13963221740677,
+      "debiased_false_gene_motion": 2.0673416897890773,
+      "response_cosine": 0.9999671058690233,
+      "response_norm_ratio": 0.8062505031569461
+    },
+    {
+      "celltype": "OFT/RV-CM",
+      "raw_false_gene_motion": 2.2283401133142062,
+      "debiased_false_gene_motion": 1.177970569690595,
+      "response_cosine": 0.9999914987261646,
+      "response_norm_ratio": 0.9466173858550646
+    },
+    {
+      "celltype": "Pericardium",
+      "raw_false_gene_motion": 2.531510590289795,
+      "debiased_false_gene_motion": 1.2727590462168799,
+      "response_cosine": 0.9999844077335416,
+      "response_norm_ratio": 0.9659684123458873
+    },
+    {
+      "celltype": "SV-CM",
+      "raw_false_gene_motion": 2.6706001974901192,
+      "debiased_false_gene_motion": 1.4078345311410814,
+      "response_cosine": 0.9999840983693686,
+      "response_norm_ratio": 0.9562640271146773
+    },
+    {
+      "celltype": "Surface Ectoderm",
+      "raw_false_gene_motion": 2.3708695342295045,
+      "debiased_false_gene_motion": 1.4606096939845443,
+      "response_cosine": 0.9999963798030622,
+      "response_norm_ratio": 0.9579465707104126
+    },
+    {
+      "celltype": "aSHF",
+      "raw_false_gene_motion": 2.689260402305655,
+      "debiased_false_gene_motion": 1.3293464605975533,
+      "response_cosine": 0.9999905058619291,
+      "response_norm_ratio": 0.9633258214666621
+    },
+    {
+      "celltype": "pSHF",
+      "raw_false_gene_motion": 2.584273493967333,
+      "debiased_false_gene_motion": 1.4658608863968496,
+      "response_cosine": 0.9999902385886205,
+      "response_norm_ratio": 0.947580175388331
+    }
+  ],
+  "same_cloud_max_velocity": 0,
+  "null_relative": 0.6114947921061605,
+  "null_type_wins": 11,
+  "gates": {
+    "same_cloud_identity": true,
+    "null_macro": true,
+    "null_types": true,
+    "signal_mean": true,
+    "signal_types": true,
+    "signal_magnitudes": true
+  },
+  "gate_passed": true,
+  "solver_retries": [
+    {
+      "initial_error": "1.1083488647232326e-06",
+      "cross_error": 9.884723926531502e-09,
+      "self_error": 9.99725956705999e-09,
+      "cross_iterations": 11101,
+      "self_iterations": 11451,
+      "n_early": 85,
+      "n_late": 85
+    }
+  ],
+  "script_sha256": "908905404c4bd9139115e7ccc210eb5e0aa11c3fe5397235a030595960efc811"
+}

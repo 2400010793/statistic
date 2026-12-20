@@ -1,0 +1,18 @@
+{
+  "task": "T1",
+  "phase": "p2",
+  "split": "val",
+  "model": "Course T1 copy_last seed20261115",
+  "status": "scored",
+  "scored_at": "2026-11-15T10:33:54+00:00",
+  "filename": "copy_last_E10.5.h5ad",
+  "bytes": 26280159,
+  "sha256": "5d509d7d2b281207931e2314a905d41f02fc750173dbf250fd7e7913e04b4e4d",
+  "headline": 46.7599,
+  "metrics": {
+    "de_score": 38.2398,
+    "de_direction": 51.6371,
+    "mmd_u": 48.7436,
+    "variogram": 48.3381
+  }
+}

@@ -1,0 +1,187 @@
+{
+  "scope": "Second local candidate, with a substantively different full-gene mean component; no official API.",
+  "architecture": "Frozen noise-guarded MMD20D targets plus a type-specific empirical-Bayes and complementary-half-reliability-shrunk residual gene direction orthogonal to PCA; joint21D constrained decoding.",
+  "fixed": [
+    "Same2000 source indices and original composition",
+    "Original1044 shared-type outputs;956 nonshared outputs frozen",
+    "Same legacy neural expression anchors",
+    "Original20D guarded-map forecast exactly preserved as a target",
+    "Added gene coordinate source@axis+.5*length",
+    "Same normalization, positive support, gain bounds and decoder regularization"
+  ],
+  "limits": [
+    "No E10.5 truth or embryo-level validation",
+    "Repeated cell splits are exploratory",
+    "Added axis transfers historical mean change into the future; direction may turn",
+    "Same support excludes activation of previously zero genes",
+    "Noise and sensitivity checks do not establish official-score gains"
+  ],
+  "models": {
+    "guarded_gene_axis_mmd": {
+      "architecture": "Frozen noise-guarded MMD20D targets plus a type-specific empirical-Bayes and complementary-half-reliability-shrunk residual gene direction orthogonal to PCA; joint21D constrained decoding."
+    }
+  },
+  "files": {
+    "guarded_gene_axis_mmd": {
+      "path": "analysis/results/shared_gene_axis_round34/guarded_gene_axis_mmd_E10.5.h5ad",
+      "bytes": 37194594,
+      "sha256": "f2972743028655d1df213bc4d22e6ac77db7848b2c7e06e6130ce89a9da9abd0"
+    }
+  },
+  "diagnostics": {
+    "shape": [
+      2000,
+      32285
+    ],
+    "baseline_replay_max_error": 0.0,
+    "n_unique_optimized": 979,
+    "converged": 979,
+    "accepted": 979,
+    "changed_rows_vs_best": 1044,
+    "frozen_nonshared_rows": 956,
+    "row_sum_range": [
+      9999.999324727134,
+      10000.000428975809
+    ],
+    "relative_full_gene_difference_vs_guarded_motion": 0.059477937381997935
+  },
+  "by_type": [
+    {
+      "celltype": "AVC-CM",
+      "n_output": 44,
+      "axis_length": 4.17434122050096,
+      "prior_variance": 0.002349142960965153,
+      "mean_reliability": 0.3563956675309723,
+      "max_PCA_overlap": 1.1449174941446927e-16,
+      "relative_difference_vs_guarded_motion": 0.06393607894463514,
+      "mean_shift_norm_before": 6.295662225374364,
+      "mean_shift_norm_after": 6.594144198010741
+    },
+    {
+      "celltype": "Blood",
+      "n_output": 36,
+      "axis_length": 3.7953195974378597,
+      "prior_variance": 0.0034024222682107405,
+      "mean_reliability": 0.36765018231029845,
+      "max_PCA_overlap": 9.18232266617846e-17,
+      "relative_difference_vs_guarded_motion": 0.030799577176439216,
+      "mean_shift_norm_before": 12.600595143088299,
+      "mean_shift_norm_after": 12.696504428329083
+    },
+    {
+      "celltype": "Foregut",
+      "n_output": 81,
+      "axis_length": 4.092677403332894,
+      "prior_variance": 0.0015487082394048148,
+      "mean_reliability": 0.3594389384718872,
+      "max_PCA_overlap": 6.071532165918825e-17,
+      "relative_difference_vs_guarded_motion": 0.0516145391165957,
+      "mean_shift_norm_before": 6.159749218870697,
+      "mean_shift_norm_after": 6.445151966722863
+    },
+    {
+      "celltype": "IFT-CM",
+      "n_output": 100,
+      "axis_length": 4.320353425031906,
+      "prior_variance": 0.0031920931955204523,
+      "mean_reliability": 0.36536043858933864,
+      "max_PCA_overlap": 1.156381441387398e-16,
+      "relative_difference_vs_guarded_motion": 0.06132134577282311,
+      "mean_shift_norm_before": 5.707369414395644,
+      "mean_shift_norm_after": 6.058267448651318
+    },
+    {
+      "celltype": "NCC",
+      "n_output": 11,
+      "axis_length": 6.081253921381059,
+      "prior_variance": 0.006289736981913054,
+      "mean_reliability": 0.35224436547355853,
+      "max_PCA_overlap": 7.76034053535072e-17,
+      "relative_difference_vs_guarded_motion": 0.07568888601731137,
+      "mean_shift_norm_before": 16.24628350900596,
+      "mean_shift_norm_after": 16.44518657370359
+    },
+    {
+      "celltype": "OFT/RV-CM",
+      "n_output": 208,
+      "axis_length": 4.814509342651978,
+      "prior_variance": 0.0027900878520044285,
+      "mean_reliability": 0.4059607331719367,
+      "max_PCA_overlap": 6.245004513516506e-17,
+      "relative_difference_vs_guarded_motion": 0.0598476841551271,
+      "mean_shift_norm_before": 4.929825962856081,
+      "mean_shift_norm_after": 5.411443844682593
+    },
+    {
+      "celltype": "Pericardium",
+      "n_output": 92,
+      "axis_length": 4.776034379628466,
+      "prior_variance": 0.003979883241560866,
+      "mean_reliability": 0.3751617337124973,
+      "max_PCA_overlap": 7.806255641895632e-17,
+      "relative_difference_vs_guarded_motion": 0.051228754964644733,
+      "mean_shift_norm_before": 7.454391053634223,
+      "mean_shift_norm_after": 7.725522639294922
+    },
+    {
+      "celltype": "SV-CM",
+      "n_output": 152,
+      "axis_length": 5.362878558714798,
+      "prior_variance": 0.006015550883817419,
+      "mean_reliability": 0.35726489543850265,
+      "max_PCA_overlap": 9.020562075079397e-17,
+      "relative_difference_vs_guarded_motion": 0.0704964513058057,
+      "mean_shift_norm_before": 7.3961204407660945,
+      "mean_shift_norm_after": 7.79098902222689
+    },
+    {
+      "celltype": "Surface Ectoderm",
+      "n_output": 74,
+      "axis_length": 3.2662161411653203,
+      "prior_variance": 0.0018194825211934095,
+      "mean_reliability": 0.3270638338632851,
+      "max_PCA_overlap": 9.965722771130096e-17,
+      "relative_difference_vs_guarded_motion": 0.04676931519027852,
+      "mean_shift_norm_before": 6.753837315868443,
+      "mean_shift_norm_after": 6.9325129437747695
+    },
+    {
+      "celltype": "aSHF",
+      "n_output": 120,
+      "axis_length": 5.0117859384605055,
+      "prior_variance": 0.0037958049100937567,
+      "mean_reliability": 0.3695475978460168,
+      "max_PCA_overlap": 9.538424639109271e-17,
+      "relative_difference_vs_guarded_motion": 0.07126550484490761,
+      "mean_shift_norm_before": 6.634084449232957,
+      "mean_shift_norm_after": 7.054540483095561
+    },
+    {
+      "celltype": "pSHF",
+      "n_output": 126,
+      "axis_length": 4.365297731869046,
+      "prior_variance": 0.0030226240682378965,
+      "mean_reliability": 0.38121812985375,
+      "max_PCA_overlap": 1.1796119636642288e-16,
+      "relative_difference_vs_guarded_motion": 0.05453119785193883,
+      "mean_shift_norm_before": 6.123270375216189,
+      "mean_shift_norm_after": 6.4093605634048
+    }
+  ],
+  "script_sha256": "95d6dcec397759394dd46b8ec7c99275ab3020b620c8bc7094ef3a393decc321",
+  "input_sha256": {
+    "analysis/results/guarded_distribution_round33/run_manifest.json": "b720675441f1abece471d43265d7d026841e42a9a53a776f4e1c8da065053fd1",
+    "analysis/results/guarded_distribution_round33/forecast_parameters.npz": "e4837f5311250aabe9de9a5fed537e848729771ecaa72c409d7e7230df7d1dd8",
+    "analysis/results/guarded_distribution_round33/noise_guarded_mmd_E10.5.h5ad": "92810111cb4950f6ca2988497654fb17e8700db7dc4ec9c4f22fb48a44a26418",
+    "analysis/results/architecture_round4/fitted_neural_flow.joblib": "f05d3e8177f71216243b9600a3a3740179197bc69c5aca0e1e6e2baa563cf468",
+    "analysis/results/architecture_round4/neural_ot_E10.5.h5ad": "a24520a91bbc601ed9601bf0f6d8f8e140c76eb2165ed177ce116f04b22642bb",
+    "analysis/scripts/shared_gene_axis_core.py": "4c3c07d882da0d3d13af70fb4ca0eddff533042cf547fd10ab5248911f9ad873",
+    "analysis/scripts/consensus_residual_axis_core.py": "95c0c390b8f5465e043145fc58ce7738ba5618c4d6191b1451e2b48a5fb8056b",
+    "analysis/scripts/residual_axis_core.py": "19f9724d4938a87d1bd958d285593e22a5756fc5aa72b69fa578a29e47c2d8e9",
+    "data/raw/T1/E8.5_RNA.h5ad": "8eab2d0ccaa89f92861b09816b76b6a731b8ed6b5995e4af196d9ed8ff76e504",
+    "data/raw/T1/E9.5_RNA.h5ad": "0296e0043842f944a663f3c11ac1542d1bbee733c1cd657bd56f75af65958361"
+  },
+  "official_evaluation": "scored_once",
+  "official_submission_id": "[submission-id-removed]",
+  "official_score_file": "score_[submission-id-removed].json"
+}

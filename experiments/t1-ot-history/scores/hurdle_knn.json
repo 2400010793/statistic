@@ -1,0 +1,18 @@
+{
+  "task": "T1",
+  "phase": "p2",
+  "split": "val",
+  "model": "Course T1 hurdle_knn seed20261115",
+  "status": "scored",
+  "scored_at": "2026-11-15T13:44:58+00:00",
+  "filename": "hurdle_knn_E10.5.h5ad",
+  "bytes": 37474455,
+  "sha256": "aa00ddea4e6739a0810a67982262b21c2e60c05ff2d4a8330ed285d7b2a3d219",
+  "headline": 48.8307,
+  "metrics": {
+    "de_score": 40.5015,
+    "de_direction": 53.8986,
+    "mmd_u": 51.2172,
+    "variogram": 49.3275
+  }
+}

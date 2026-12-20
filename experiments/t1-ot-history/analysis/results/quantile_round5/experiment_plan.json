@@ -1,0 +1,33 @@
+{
+  "seed": 20261115,
+  "round": 5,
+  "target": "E10.5",
+  "models": {
+    "hurdle_quantile": {
+      "architecture": "Paired hurdle B support and mean; shrunken monotone positive quantile shape extrapolation; same source cells and composition"
+    }
+  },
+  "quantile_grid": [
+    0.05,
+    0.1,
+    0.25,
+    0.5,
+    0.75,
+    0.9,
+    0.95
+  ],
+  "min_positive_per_stage": 50,
+  "quantile_estimator": "inverted_cdf: empirical pinball minimizer",
+  "quantile_loss": "Empirical pinball per stage; ridge on log-quantile drift with B gene lambda; isotonic projection of future log quantiles",
+  "shape_mapping": "Monotone piecewise linear map in log positive expression; boundary ratios; equal source knots pooled by mean future log quantile",
+  "isolation": "Reproduce B bitwise first. Same raw positive values including neighbor activations, zeros, target positive mean, cells, composition and row normalization. Only positive distribution shape differs. Recenter mapped positives to B target positive mean before row normalization.",
+  "fallback": "Either training stage fewer than 50 positives, zero lambda, identical stage quantiles, or no output positives: exact B positive branch.",
+  "scope": "Exploratory candidate following 8 P2 scores, fixed before its own evaluation. No E10.5 access. Same original seed, not a seed replication.",
+  "limitations": [
+    "Positive mean is matched before row normalization only.",
+    "Recentring and cell normalization do not preserve exact forecast quantiles.",
+    "Final row normalization can alter correlations and positive ranks.",
+    "Cell observations are not independent embryos.",
+    "Two observed times cannot identify whether quantile trends continue."
+  ]
+}

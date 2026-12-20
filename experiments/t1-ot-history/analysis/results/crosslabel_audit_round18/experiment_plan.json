@@ -1,0 +1,27 @@
+{
+  "seed": 20261125,
+  "scope": "Mechanism negative-control audit and self-transport-corrected prototype; no API or future truth.",
+  "question": "Does entropy OT assign nonzero local velocity even if early and late clouds are identical?",
+  "correction": "For each late anchor b, raw velocity=b-cross_ancestor. Self-correction velocity=self_ancestor-cross_ancestor, with self transport L->L at the SAME epsilon as the cross-stage map.",
+  "fixed": [
+    "all original cross-label compatible pools and anchors",
+    "PCA20",
+    "kernel bandwidth, ridge and support gate",
+    "original raw speed cap",
+    "horizon .25 and4steps",
+    "selected362 outputs and source sample",
+    "source anchors, constrained decoder and all other outputs"
+  ],
+  "negative_control": "Use the exact same late cloud on both sides. Original labels are b-self_ancestor; corrected labels are identically zero. This is a mechanistic identity test, not future validation.",
+  "limits": [
+    "Self-debiasing cannot identify real ancestry or extrapolation persistence.",
+    "Exact same-cloud identity is an algebraic property, not a measured forecast win.",
+    "A smaller movement after correction is not automatically more accurate.",
+    "Original candidate preserved; no coefficient search."
+  ],
+  "source": {
+    "title": "Feydy et al., AISTATS2019, Interpolating between Optimal Transport and MMD using Sinkhorn Divergences",
+    "url": "https://proceedings.mlr.press/v89/feydy19a.html",
+    "relation": "Self-cost debiasing motivation. Our application is a custom self-barycenter velocity correction, not a claim of reproducing the paper training algorithm."
+  }
+}

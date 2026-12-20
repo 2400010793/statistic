@@ -1,0 +1,21 @@
+{
+  "model_parameter_count": 7508,
+  "packages": {
+    "numpy": "2.4.6",
+    "scipy": "1.18.0",
+    "scikit-learn": "1.9.0",
+    "anndata": "0.13.4",
+    "joblib": "1.5.3"
+  },
+  "checks": [
+    "Source script hash matches fit manifest",
+    "Both output SHA256 values match fit manifest",
+    "H5AD roundtrip, nonnegative finite values and gene order checked during generation",
+    "11 Sinkhorn marginal errors < 1e-6"
+  ],
+  "fitted_artifact_sha256": {
+    "fitted_neural_flow.joblib": "f05d3e8177f71216243b9600a3a3740179197bc69c5aca0e1e6e2baa563cf468",
+    "stage_classifiers.joblib": "3d1cef1cc7c7fa3aa6fff69aba3f7ad1201bcea9ae27ff51b9131eed24fd2ccd",
+    "generation_parameters.npz": "fbd44c9d0ae2f406f56fec041da1d809563c840f44fa698e8473cbeb82bf9865"
+  }
+}

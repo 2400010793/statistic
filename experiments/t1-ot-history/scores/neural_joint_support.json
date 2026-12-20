@@ -1,0 +1,18 @@
+{
+  "task": "T1",
+  "phase": "p2",
+  "split": "val",
+  "model": "Course T1 neural_joint_support seed20261116",
+  "status": "scored",
+  "scored_at": "2026-11-16T03:22:27+00:00",
+  "filename": "neural_joint_support_E10.5.h5ad",
+  "bytes": 37236252,
+  "sha256": "bdeb18851553877b646ae1400b5041a6dfaf8f89872c02b959875c75f1ba8e11",
+  "headline": 50.7881,
+  "metrics": {
+    "de_score": 42.8839,
+    "de_direction": 54.3323,
+    "mmd_u": 53.9113,
+    "variogram": 51.5534
+  }
+}

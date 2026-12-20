@@ -1,0 +1,133 @@
+{
+  "seed": 20261205,
+  "scope": "Local prototype addressing the observed annotation-coarsening failure; no API or future labels.",
+  "families": {
+    "Endothelium": [
+      "BEC",
+      "Endocardium"
+    ],
+    "Foregut": [
+      "Epithelium",
+      "Hepatocyte",
+      "Foregut"
+    ]
+  },
+  "architecture": "For each hypothesized family transport the expression-compatible portion of the early parent pool jointly to the compatible portion of all late branches. Weight each early cell by its fraction of30 neighbors in the late family among ALL late cells; weight each late cell by its fraction of30 neighbors in the early parent among ALL early cells. Zero-supported cells excluded, positive weights normalized; no new hard threshold. Use a self-transport reference over the same late family and same marginal weights. Fit branch RBF heads on the corrected joint velocity. Replace only the previously selected362 output rows using the existing20D decoder.",
+  "fixed": [
+    "source sample2000 and composition",
+    "previous four-type and per-cell selection gates",
+    "original-best1638 unselected rows",
+    "PCA20",
+    "horizon.25 and4steps",
+    "RBF ridge.1",
+    "speed cap95percentile",
+    "decoder.1 and log-gain boundln2",
+    "source positive support"
+  ],
+  "sampling": "Sample at most512 early and256 late per branch among positive-support cells, then reweight by compatibility, preserving estimated compatible late branch masses. Coupling epsilon=.1 median squared cross distance; cross and self use identical epsilon.",
+  "changes_from_scored": "Joint rather than independent branch couplings; full parent pool instead of branch-neighbor-resampled early pool; matched whole-family self reference and marginals. These form a single mapping redesign; no single-component causal attribution.",
+  "selection": "No hyperparameter grid. Full-gene residual axes from rounds19-22 are not combined with this prototype.",
+  "limits": [
+    "Family groupings are expression-based hypotheses, not proven lineage.",
+    "Compatibility weights estimate expression overlap, not real fate probabilities.",
+    "Boundary weighting addresses the closed-family assumption but changes the estimand to an overlapping subpopulation.",
+    "Relative branch population change from E8.5 toE9.5 is not a fate-tracing measurement.",
+    "Self-control improvement does not imply future accuracy.",
+    "PCA20 still misses full-gene changes and fixed support misses new activation.",
+    "Only two time points do not identify continuation or saturation."
+  ],
+  "models": {
+    "neural_joint_boundary": {
+      "architecture": "For each hypothesized family transport the expression-compatible portion of the early parent pool jointly to the compatible portion of all late branches. Weight each early cell by its fraction of30 neighbors in the late family among ALL late cells; weight each late cell by its fraction of30 neighbors in the early parent among ALL early cells. Zero-supported cells excluded, positive weights normalized; no new hard threshold. Use a self-transport reference over the same late family and same marginal weights. Fit branch RBF heads on the corrected joint velocity. Replace only the previously selected362 output rows using the existing20D decoder."
+    }
+  },
+  "files": {
+    "neural_joint_boundary": {
+      "path": "analysis/results/joint_boundary_round25/neural_joint_boundary_E10.5.h5ad",
+      "bytes": 40609046,
+      "sha256": "916d4d8d0af04d71c99634a237cd4148a751b60ac5085d499616dfb1ad693f9f"
+    }
+  },
+  "diagnostics": {
+    "control_replay_max_error": 0.0,
+    "n_unique_optimized": 337,
+    "converged": 337,
+    "accepted": 337,
+    "unselected_rows_unchanged": true
+  },
+  "by_type": [
+    {
+      "late_type": "BEC",
+      "n_output": 36,
+      "family": "Endothelium",
+      "early_anchor_n": 512,
+      "family_late_anchor_n": 512,
+      "head_late_anchor_n": 256,
+      "old_mean_cell_gene_motion": 1.4220437986487502,
+      "new_mean_cell_gene_motion": 1.502052069402056,
+      "old_mean_gene_motion": 0.9757442088207973,
+      "new_mean_gene_motion": 1.060530532705362,
+      "old_latent_variance_ratio": 1.1032381102169198,
+      "new_latent_variance_ratio": 1.0817791468193814,
+      "decoder_target_residual": 0.21755437084317683
+    },
+    {
+      "late_type": "Endocardium",
+      "n_output": 167,
+      "family": "Endothelium",
+      "early_anchor_n": 512,
+      "family_late_anchor_n": 512,
+      "head_late_anchor_n": 256,
+      "old_mean_cell_gene_motion": 1.4939171342087567,
+      "new_mean_cell_gene_motion": 1.6755046007886334,
+      "old_mean_gene_motion": 0.9548107951554732,
+      "new_mean_gene_motion": 1.1508715561126148,
+      "old_latent_variance_ratio": 1.1152405910317895,
+      "new_latent_variance_ratio": 1.1168108904921152,
+      "decoder_target_residual": 0.24455580397718998
+    },
+    {
+      "late_type": "Epithelium",
+      "n_output": 30,
+      "family": "Foregut",
+      "early_anchor_n": 512,
+      "family_late_anchor_n": 745,
+      "head_late_anchor_n": 233,
+      "old_mean_cell_gene_motion": 2.0409445251805,
+      "new_mean_cell_gene_motion": 1.7580739249917283,
+      "old_mean_gene_motion": 1.5968235483577327,
+      "new_mean_gene_motion": 1.3976987294804493,
+      "old_latent_variance_ratio": 1.0277584834041924,
+      "new_latent_variance_ratio": 1.0022004300710634,
+      "decoder_target_residual": 0.27333604097700515
+    },
+    {
+      "late_type": "Hepatocyte",
+      "n_output": 129,
+      "family": "Foregut",
+      "early_anchor_n": 512,
+      "family_late_anchor_n": 745,
+      "head_late_anchor_n": 256,
+      "old_mean_cell_gene_motion": 2.341482558195567,
+      "new_mean_cell_gene_motion": 2.645097775565305,
+      "old_mean_gene_motion": 1.9272363256211704,
+      "new_mean_gene_motion": 2.215505182179359,
+      "old_latent_variance_ratio": 1.0817622498235189,
+      "new_latent_variance_ratio": 1.047762412279197,
+      "decoder_target_residual": 0.3841974744164845
+    }
+  ],
+  "script_sha256": "ba4d5ef3bf587ce4366bd946ba3ff8bfe929e58ab5fb70eb8badb06fa9b19768",
+  "input_sha256": {
+    "analysis/results/crosslabel_audit_round18/forecast_parameters.npz": "454fff06ae4ea1fe6d4e29aef84d2df405da21bfd19d9fa70122564234db55b3",
+    "analysis/results/crosslabel_audit_round18/neural_crosslabel_debiased_E10.5.h5ad": "a88c268cc1838f322b8d9d199fc5fbeb2e2f0cc85ef9d485b1cf810d162b3e5f",
+    "analysis/results/architecture_round4/fitted_neural_flow.joblib": "f05d3e8177f71216243b9600a3a3740179197bc69c5aca0e1e6e2baa563cf468",
+    "analysis/results/decoder_round6/neural_ot_decode_E10.5.h5ad": "ebce2f71765a3f01479436a00ada57554992bf689ed8f6771bb3db06035149a5",
+    "analysis/scripts/boundary_family_core.py": "681440f208abfc65906738213749c065b52ffa49b9546c900b8e15788ce7b623",
+    "analysis/scripts/crosslabel_core.py": "36a5fafc26c1f5b35a1a660b6615d724e07e0f172279d94eab74c43070eff3e0",
+    "analysis/scripts/residual_axis_core.py": "19f9724d4938a87d1bd958d285593e22a5756fc5aa72b69fa578a29e47c2d8e9",
+    "data/raw/T1/E8.5_RNA.h5ad": "8eab2d0ccaa89f92861b09816b76b6a731b8ed6b5995e4af196d9ed8ff76e504",
+    "data/raw/T1/E9.5_RNA.h5ad": "0296e0043842f944a663f3c11ac1542d1bbee733c1cd657bd56f75af65958361"
+  },
+  "official_evaluation": "not_submitted; no API requests"
+}

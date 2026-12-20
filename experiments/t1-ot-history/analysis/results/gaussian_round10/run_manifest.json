@@ -1,0 +1,376 @@
+{
+  "seed": 20261116,
+  "round": 10,
+  "target": "E10.5",
+  "name": "adaptive_gaussian_decode",
+  "models": {
+    "adaptive_gaussian_decode": {
+      "architecture": "Type-conditional Ledoit-Wolf Gaussian OT affine extrapolation; nested-selected covariance strength; mean-preserving batch deformation; frozen donor support and constrained decoder"
+    }
+  },
+  "scope": "Offline candidate only. No submissions, format API calls, external data or E10.5 ground truth.",
+  "fixed": [
+    "original 2000 source indices and order",
+    "cell composition",
+    "PCA20",
+    "original neural donor indices and expression anchor",
+    "zero support",
+    "decoder objective and optimization"
+  ],
+  "covariance": "Separate Ledoit-Wolf covariance per type and observed stage; eigenvalue floor max(1e-8,1e-6*trace(cov)/20).",
+  "transport": "A=S0^(-1/2) (S0^(1/2) S1 S0^(1/2))^(1/2) S0^(-1/2); maps early Gaussian to late Gaussian.",
+  "forecast": "A_beta=I+beta*(A-I); z_future=sample_mean+0.5*(mu1-mu0)+B*(z_late-sample_mean), B=I+h_cov*(I-A_beta^(-1)); h_cov=0.5*n_min/(n_min+100). Clamp eigenvalues of B to [0.5,1.5].",
+  "mean_horizon": 0.5,
+  "covariance_horizon": "0.5*n_min/(n_min+100)",
+  "deformation_eigenvalue_bounds": [
+    0.5,
+    1.5
+  ],
+  "selection": "Type-specific shape strength beta chosen from [0,.25,.5,.75,1] on five inner observed-stage cell-half splits. Nested outer splits evaluate the selection rule. No official-score tuning.",
+  "decoder": "Identical .1 expression trust penalty and smooth pre-normalization count gains [0.5,2] as scored decoder; unchanged raw neural expression anchor, not repeated refinement.",
+  "local_validation": "Five outer observed-stage cell-half splits. Select beta using three inner splits of outer fitting cells only; then fit moments on outer fitting cells and evaluate on untouched outer checking cells. Center deformation on the available early checking batch mean, without using late checking cells. Full-data beta uses five inner splits. PCA is fixed from all released training stages, so this is conditional-on-representation moment generalization, NOT fully independent end-to-end or future validation.",
+  "limitations": [
+    "Gaussian approximation ignores branches within a type.",
+    "Covariance shrinkage and bounded extrapolation trade bias for stability.",
+    "Historical covariance changes need not continue.",
+    "Inherited donor choices and support were chosen using the old neural forecast; this isolates target changes but may constrain the Gaussian model.",
+    "PCA20 does not capture all transcriptomic variation.",
+    "Unmatched types remain unchanged.",
+    "Cell halves cannot assess embryo or batch variation."
+  ],
+  "files": {
+    "adaptive_gaussian_decode": {
+      "path": "analysis/results/gaussian_round10/adaptive_gaussian_decode_E10.5.h5ad",
+      "sha256": "4572e7caf41f61c39cfc96fd3f218edfaddcc672c044766de4e2aa91e47f13dd",
+      "bytes": 37181119
+    }
+  },
+  "diagnostics": {
+    "neural_decoder_to_neural_target": {
+      "n_shared_rows": 1044,
+      "decoder_error_norm": {
+        "mean": 1.2522894611898707,
+        "median": 1.1177412585560793,
+        "p10": 0.647456383817554,
+        "p90": 1.9793835207613164
+      },
+      "decoder_error_over_wanted_motion": {
+        "mean": 0.23013553307541756,
+        "median": 0.2047500199125467,
+        "p10": 0.1373216056764786,
+        "p90": 0.3539772023683417
+      },
+      "direction_cosine": {
+        "mean": 0.975379283991976,
+        "median": 0.984813928678919,
+        "p10": 0.9435395408505807,
+        "p90": 0.998915758011072
+      },
+      "opposite_motion_fraction": 0.0,
+      "fraction_closer_than_original": 1.0
+    },
+    "gaussian_decoder_to_gaussian_target": {
+      "n_shared_rows": 1044,
+      "decoder_error_norm": {
+        "mean": 0.9196072623750169,
+        "median": 0.8250234560878675,
+        "p10": 0.47241540973119334,
+        "p90": 1.4465776585464192
+      },
+      "decoder_error_over_wanted_motion": {
+        "mean": 0.20653641481165022,
+        "median": 0.17737617154342106,
+        "p10": 0.11985970928712121,
+        "p90": 0.32716185855174906
+      },
+      "direction_cosine": {
+        "mean": 0.9782854319278788,
+        "median": 0.9872066558221244,
+        "p10": 0.9476802773227878,
+        "p90": 0.9991531446831541
+      },
+      "opposite_motion_fraction": 0.0,
+      "fraction_closer_than_original": 1.0
+    },
+    "warning": "Target coordinates differ; lower residual does NOT mean better forecast.",
+    "mean_target_displacement_neural": 5.463860092692971,
+    "mean_target_displacement_gaussian": 4.540695446524155,
+    "mean_absolute_change_vs_scored": 0.00233236001804471,
+    "max_absolute_change_vs_scored": 1.2479660511016846,
+    "top200_correlation_relative_change": 0.03171620149256526,
+    "zero_fraction": 0.8797148830726343,
+    "zero_support_equal_scored": true,
+    "source_order_and_donors_unchanged": true,
+    "no_target_change_control_max_abs_difference": 0.0,
+    "inverse_log_sum_min_max": [
+      9999.999324727134,
+      10000.000428975809
+    ],
+    "n_unique_shared_cells": 979,
+    "converged": 979,
+    "accepted": 979
+  },
+  "type_parameters": [
+    {
+      "celltype": "AVC-CM",
+      "beta": 0.75,
+      "mean_preservation_error": 1.6150597162086148e-14,
+      "n_early": 598,
+      "n_late": 326,
+      "shrinkage_early": 0.015898646203297756,
+      "shrinkage_late": 0.02679629413301425,
+      "covariance_map_relative_error": 1.2185754373744203e-14,
+      "eigenvalues_raw_min_max": [
+        0.8238344251851281,
+        1.1324844387288167
+      ],
+      "eigenvalues_bounded_min_max": [
+        0.8238344251851281,
+        1.1324844387288167
+      ],
+      "clipped_directions": 0,
+      "future_to_late_variance_trace_ratio": 1.0796486015400655,
+      "mean_forecast_displacement": 3.0577530612406787,
+      "observed_early_to_late_variance_trace_ratio": 1.1643270833469068
+    },
+    {
+      "celltype": "Blood",
+      "beta": 0.25,
+      "mean_preservation_error": 8.351799827213243e-15,
+      "n_early": 266,
+      "n_late": 213,
+      "shrinkage_early": 0.028717843329559945,
+      "shrinkage_late": 0.06428158487560849,
+      "covariance_map_relative_error": 8.741603829603515e-15,
+      "eigenvalues_raw_min_max": [
+        0.9666350327260351,
+        1.0555787156178613
+      ],
+      "eigenvalues_bounded_min_max": [
+        0.9666350327260351,
+        1.0555787156178613
+      ],
+      "clipped_directions": 0,
+      "future_to_late_variance_trace_ratio": 1.0136204884301108,
+      "mean_forecast_displacement": 3.831981920991335,
+      "observed_early_to_late_variance_trace_ratio": 0.9862897940491366
+    },
+    {
+      "celltype": "Foregut",
+      "beta": 1.0,
+      "mean_preservation_error": 8.992463831507789e-15,
+      "n_early": 2405,
+      "n_late": 871,
+      "shrinkage_early": 0.002618378079432424,
+      "shrinkage_late": 0.007238811512717666,
+      "covariance_map_relative_error": 7.538957568459186e-15,
+      "eigenvalues_raw_min_max": [
+        0.5156792874460566,
+        1.1664521577702238
+      ],
+      "eigenvalues_bounded_min_max": [
+        0.5156792874460566,
+        1.1664521577702238
+      ],
+      "clipped_directions": 0,
+      "future_to_late_variance_trace_ratio": 1.045475401016031,
+      "mean_forecast_displacement": 2.2001360197268793,
+      "observed_early_to_late_variance_trace_ratio": 0.9753002787314762
+    },
+    {
+      "celltype": "IFT-CM",
+      "beta": 1.0,
+      "mean_preservation_error": 8.166414864692061e-15,
+      "n_early": 949,
+      "n_late": 690,
+      "shrinkage_early": 0.004450099400532182,
+      "shrinkage_late": 0.013144322019003146,
+      "covariance_map_relative_error": 1.7256509904406732e-14,
+      "eigenvalues_raw_min_max": [
+        0.438189265133066,
+        1.1961321705477514
+      ],
+      "eigenvalues_bounded_min_max": [
+        0.5,
+        1.1961321705477514
+      ],
+      "clipped_directions": 1,
+      "future_to_late_variance_trace_ratio": 0.9957696797856643,
+      "mean_forecast_displacement": 4.307310923997834,
+      "observed_early_to_late_variance_trace_ratio": 0.719434716955744
+    },
+    {
+      "celltype": "NCC",
+      "beta": 0.25,
+      "mean_preservation_error": 8.553942392087981e-15,
+      "n_early": 287,
+      "n_late": 47,
+      "shrinkage_early": 0.02414144617219858,
+      "shrinkage_late": 0.15773433079157814,
+      "covariance_map_relative_error": 1.398301861604646e-14,
+      "eigenvalues_raw_min_max": [
+        0.9811606040371725,
+        1.0515836701221004
+      ],
+      "eigenvalues_bounded_min_max": [
+        0.9811606040371725,
+        1.0515836701221004
+      ],
+      "clipped_directions": 0,
+      "future_to_late_variance_trace_ratio": 1.0206205329577653,
+      "mean_forecast_displacement": 4.274596887177279,
+      "observed_early_to_late_variance_trace_ratio": 1.147038816177403
+    },
+    {
+      "celltype": "OFT/RV-CM",
+      "beta": 1.0,
+      "mean_preservation_error": 1.5075653666433284e-14,
+      "n_early": 1176,
+      "n_late": 1830,
+      "shrinkage_early": 0.006240634555729651,
+      "shrinkage_late": 0.004812525275661545,
+      "covariance_map_relative_error": 1.0642193390366281e-14,
+      "eigenvalues_raw_min_max": [
+        0.6163757673188329,
+        1.170383661725671
+      ],
+      "eigenvalues_bounded_min_max": [
+        0.6163757673188329,
+        1.170383661725671
+      ],
+      "clipped_directions": 0,
+      "future_to_late_variance_trace_ratio": 1.0043533972047214,
+      "mean_forecast_displacement": 3.8444621629721856,
+      "observed_early_to_late_variance_trace_ratio": 0.888711434633126
+    },
+    {
+      "celltype": "Pericardium",
+      "beta": 1.0,
+      "mean_preservation_error": 2.612830341309654e-14,
+      "n_early": 745,
+      "n_late": 897,
+      "shrinkage_early": 0.011562044515838702,
+      "shrinkage_late": 0.004890416830890786,
+      "covariance_map_relative_error": 9.029528669503177e-15,
+      "eigenvalues_raw_min_max": [
+        0.22168952696956842,
+        1.2525111741176993
+      ],
+      "eigenvalues_bounded_min_max": [
+        0.5,
+        1.2525111741176993
+      ],
+      "clipped_directions": 1,
+      "future_to_late_variance_trace_ratio": 1.1810239316768283,
+      "mean_forecast_displacement": 4.815634685277323,
+      "observed_early_to_late_variance_trace_ratio": 1.1991057220514534
+    },
+    {
+      "celltype": "SV-CM",
+      "beta": 0.75,
+      "mean_preservation_error": 1.524276475495646e-14,
+      "n_early": 310,
+      "n_late": 1273,
+      "shrinkage_early": 0.027498440858226877,
+      "shrinkage_late": 0.005261532857093206,
+      "covariance_map_relative_error": 1.0657938367671574e-14,
+      "eigenvalues_raw_min_max": [
+        0.8054943078764168,
+        1.1788541293470374
+      ],
+      "eigenvalues_bounded_min_max": [
+        0.8054943078764168,
+        1.1788541293470374
+      ],
+      "clipped_directions": 0,
+      "future_to_late_variance_trace_ratio": 1.1655315295481048,
+      "mean_forecast_displacement": 6.171489951562608,
+      "observed_early_to_late_variance_trace_ratio": 1.5001761246465315
+    },
+    {
+      "celltype": "Surface Ectoderm",
+      "beta": 1.0,
+      "mean_preservation_error": 3.835535351942225e-14,
+      "n_early": 1423,
+      "n_late": 554,
+      "shrinkage_early": 0.0034789871313648264,
+      "shrinkage_late": 0.011739379394662722,
+      "covariance_map_relative_error": 2.0526736059243595e-14,
+      "eigenvalues_raw_min_max": [
+        0.5971645515971409,
+        1.1789151430530729
+      ],
+      "eigenvalues_bounded_min_max": [
+        0.5971645515971409,
+        1.1789151430530729
+      ],
+      "clipped_directions": 0,
+      "future_to_late_variance_trace_ratio": 1.0353161678703442,
+      "mean_forecast_displacement": 3.008645227271522,
+      "observed_early_to_late_variance_trace_ratio": 0.9245148623626531
+    },
+    {
+      "celltype": "aSHF",
+      "beta": 1.0,
+      "mean_preservation_error": 1.4633901867383714e-14,
+      "n_early": 822,
+      "n_late": 1050,
+      "shrinkage_early": 0.012612496794774296,
+      "shrinkage_late": 0.005381787769045012,
+      "covariance_map_relative_error": 1.2813764872309384e-14,
+      "eigenvalues_raw_min_max": [
+        0.6394463121868788,
+        1.2988258925614757
+      ],
+      "eigenvalues_bounded_min_max": [
+        0.6394463121868788,
+        1.2988258925614757
+      ],
+      "clipped_directions": 0,
+      "future_to_late_variance_trace_ratio": 1.2586690001663212,
+      "mean_forecast_displacement": 4.607741896656248,
+      "observed_early_to_late_variance_trace_ratio": 1.5323124690014742
+    },
+    {
+      "celltype": "pSHF",
+      "beta": 1.0,
+      "mean_preservation_error": 3.3510636488756135e-14,
+      "n_early": 2192,
+      "n_late": 1110,
+      "shrinkage_early": 0.0029573739556873722,
+      "shrinkage_late": 0.005703523815949151,
+      "covariance_map_relative_error": 9.469704037132682e-15,
+      "eigenvalues_raw_min_max": [
+        0.30820586688001483,
+        1.2180913302667462
+      ],
+      "eigenvalues_bounded_min_max": [
+        0.5,
+        1.2180913302667462
+      ],
+      "clipped_directions": 1,
+      "future_to_late_variance_trace_ratio": 1.1058268621990848,
+      "mean_forecast_displacement": 4.191797440955094,
+      "observed_early_to_late_variance_trace_ratio": 1.0578499016929936
+    }
+  ],
+  "script_sha256": "d34ce634f03edf82f3eaa1146cd44a02257b4d1736bbbd22413c45209f0a1693",
+  "input_sha256": {
+    "data/raw/T1/E8.5_RNA.h5ad": "8eab2d0ccaa89f92861b09816b76b6a731b8ed6b5995e4af196d9ed8ff76e504",
+    "data/raw/T1/E9.5_RNA.h5ad": "0296e0043842f944a663f3c11ac1542d1bbee733c1cd657bd56f75af65958361",
+    "analysis/results/architecture_round4/fitted_neural_flow.joblib": "f05d3e8177f71216243b9600a3a3740179197bc69c5aca0e1e6e2baa563cf468",
+    "analysis/results/architecture_round4/generation_parameters.npz": "fbd44c9d0ae2f406f56fec041da1d809563c840f44fa698e8473cbeb82bf9865",
+    "analysis/results/architecture_round4/neural_ot_E10.5.h5ad": "a24520a91bbc601ed9601bf0f6d8f8e140c76eb2165ed177ce116f04b22642bb",
+    "analysis/results/decoder_round6/neural_ot_decode_E10.5.h5ad": "ebce2f71765a3f01479436a00ada57554992bf689ed8f6771bb3db06035149a5",
+    "analysis/scripts/fit_decoder_t1.py": "f32636a77806eaede72ac4689546f70716d1c924eb0b8413b361fca510bc8e88"
+  },
+  "python": "3.14.6",
+  "packages": {
+    "numpy": "2.4.6",
+    "scipy": "1.18.0",
+    "scikit-learn": "1.9.0",
+    "anndata": "0.13.4",
+    "joblib": "1.5.3"
+  },
+  "official_evaluation": "not_submitted; no API requests"
+}

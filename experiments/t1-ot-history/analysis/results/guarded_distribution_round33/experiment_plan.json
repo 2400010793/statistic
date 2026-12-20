@@ -1,0 +1,25 @@
+{
+  "scope": "Two locally prepared candidates, never automatic official submission. Five existing train-only PCA known-stage splits, not pristine future holdouts.",
+  "architecture": {
+    "noise_guarded": "Forward MMD kernel map with training-only null-calibrated residual amplitude.",
+    "symmetric_guarded": "Pooled-stage kernel field jointly minimizes forward and reverse MMD, with the same inner-only amplitude selection."
+  },
+  "calibration": "Inner2/3 stage train,1/3 check. Select alpha from0,.125,.25,.5,1 by heldout forward MMD, requiring5% gain over mean shift. Both same-stage independent thirds nulls must have latent mean-cell motion <=1.05 times mean shift. Types with fewer than32 cells/stage use zero residual. No outer metric selection.",
+  "fixed": "Same outer training indices as round32, old donor and decoder anchors, checking cells, independent metric PCA and metrics.",
+  "gate_before_run": {
+    "MMD_vs_original_max": 0.9,
+    "DE_mean_variogram_vs_original_max": 1.01,
+    "direction_change_min": -0.01,
+    "type_MMD_wins_min": 9,
+    "fold_MMD_wins_min": 4,
+    "external_null_motion_ratio_max": 1.1,
+    "external_null_type_guard_min": 9
+  },
+  "limits": [
+    "Two-timepoint maps do not identify future trajectories.",
+    "Original decoder anchors retain neural/OT information.",
+    "Two models share a calibration rule but differ in one-sided vs two-sided dynamical constraints.",
+    "Existing outer splits have been reused, so this is exploratory evidence.",
+    "No artificial score guarantee or requirement to label failed models ready."
+  ]
+}

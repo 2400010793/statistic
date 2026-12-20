@@ -1,0 +1,579 @@
+{
+  "scope": "Post-hoc descriptive type-mean error on same local predictions. No type masks edited. Nonmatching types have no like-labelled comparison.",
+  "summary": [
+    {
+      "celltype": "AVC-CM",
+      "baseline_rmse": 0.05828646724242008,
+      "candidate_rmse": 0.05907045739805128,
+      "relative_change": 0.013450637733292359,
+      "small_sample_any": false
+    },
+    {
+      "celltype": "Blood",
+      "baseline_rmse": 0.0950392753454863,
+      "candidate_rmse": 0.09561009019267416,
+      "relative_change": 0.0060060942711614995,
+      "small_sample_any": false
+    },
+    {
+      "celltype": "Foregut",
+      "baseline_rmse": 0.04682345736603024,
+      "candidate_rmse": 0.047122599795615824,
+      "relative_change": 0.0063887300599594354,
+      "small_sample_any": false
+    },
+    {
+      "celltype": "IFT-CM",
+      "baseline_rmse": 0.05281214881170511,
+      "candidate_rmse": 0.05272062590383279,
+      "relative_change": -0.0017329896611218976,
+      "small_sample_any": false
+    },
+    {
+      "celltype": "NCC",
+      "baseline_rmse": 0.1444062311046004,
+      "candidate_rmse": 0.1450008971454722,
+      "relative_change": 0.004118008179585075,
+      "small_sample_any": true
+    },
+    {
+      "celltype": "OFT/RV-CM",
+      "baseline_rmse": 0.046883193881794835,
+      "candidate_rmse": 0.0470120574143276,
+      "relative_change": 0.0027486082295857805,
+      "small_sample_any": false
+    },
+    {
+      "celltype": "Pericardium",
+      "baseline_rmse": 0.05823420052151233,
+      "candidate_rmse": 0.05821402636546463,
+      "relative_change": -0.00034643140743806367,
+      "small_sample_any": false
+    },
+    {
+      "celltype": "SV-CM",
+      "baseline_rmse": 0.07081644772191431,
+      "candidate_rmse": 0.07110522715202394,
+      "relative_change": 0.004077858172774063,
+      "small_sample_any": false
+    },
+    {
+      "celltype": "Surface Ectoderm",
+      "baseline_rmse": 0.0526987479877982,
+      "candidate_rmse": 0.05283437344645635,
+      "relative_change": 0.002573599256846748,
+      "small_sample_any": false
+    },
+    {
+      "celltype": "aSHF",
+      "baseline_rmse": 0.056116897815796,
+      "candidate_rmse": 0.056137459060577724,
+      "relative_change": 0.000366400239179665,
+      "small_sample_any": false
+    },
+    {
+      "celltype": "pSHF",
+      "baseline_rmse": 0.048138144396217684,
+      "candidate_rmse": 0.048401289806748224,
+      "relative_change": 0.005466463525569898,
+      "small_sample_any": false
+    }
+  ],
+  "rows": [
+    {
+      "fold": 0,
+      "celltype": "AVC-CM",
+      "n_source": 36,
+      "n_target": 29,
+      "baseline_rmse": 0.056073989312980785,
+      "candidate_rmse": 0.0566244809334742,
+      "small_sample": false
+    },
+    {
+      "fold": 0,
+      "celltype": "Blood",
+      "n_source": 16,
+      "n_target": 19,
+      "baseline_rmse": 0.09063834762448057,
+      "candidate_rmse": 0.09133283190939777,
+      "small_sample": false
+    },
+    {
+      "fold": 0,
+      "celltype": "Foregut",
+      "n_source": 147,
+      "n_target": 78,
+      "baseline_rmse": 0.04847056021174837,
+      "candidate_rmse": 0.048588906012554174,
+      "small_sample": false
+    },
+    {
+      "fold": 0,
+      "celltype": "IFT-CM",
+      "n_source": 58,
+      "n_target": 62,
+      "baseline_rmse": 0.05302195353993779,
+      "candidate_rmse": 0.05328719382159792,
+      "small_sample": false
+    },
+    {
+      "fold": 0,
+      "celltype": "NCC",
+      "n_source": 18,
+      "n_target": 4,
+      "baseline_rmse": 0.14419728772423482,
+      "candidate_rmse": 0.14486450502794965,
+      "small_sample": true
+    },
+    {
+      "fold": 0,
+      "celltype": "OFT/RV-CM",
+      "n_source": 72,
+      "n_target": 165,
+      "baseline_rmse": 0.04553609243715756,
+      "candidate_rmse": 0.04519494724386067,
+      "small_sample": false
+    },
+    {
+      "fold": 0,
+      "celltype": "Pericardium",
+      "n_source": 45,
+      "n_target": 81,
+      "baseline_rmse": 0.05661613463081102,
+      "candidate_rmse": 0.056363120397290516,
+      "small_sample": false
+    },
+    {
+      "fold": 0,
+      "celltype": "SV-CM",
+      "n_source": 19,
+      "n_target": 115,
+      "baseline_rmse": 0.07002712577055377,
+      "candidate_rmse": 0.07043915510438416,
+      "small_sample": false
+    },
+    {
+      "fold": 0,
+      "celltype": "Surface Ectoderm",
+      "n_source": 87,
+      "n_target": 50,
+      "baseline_rmse": 0.051796523594959114,
+      "candidate_rmse": 0.051992490584130954,
+      "small_sample": false
+    },
+    {
+      "fold": 0,
+      "celltype": "aSHF",
+      "n_source": 50,
+      "n_target": 95,
+      "baseline_rmse": 0.055950941281739566,
+      "candidate_rmse": 0.055782835797053405,
+      "small_sample": false
+    },
+    {
+      "fold": 0,
+      "celltype": "pSHF",
+      "n_source": 134,
+      "n_target": 100,
+      "baseline_rmse": 0.04728955448374818,
+      "candidate_rmse": 0.04713630043042795,
+      "small_sample": false
+    },
+    {
+      "fold": 1,
+      "celltype": "AVC-CM",
+      "n_source": 36,
+      "n_target": 29,
+      "baseline_rmse": 0.05955276334089662,
+      "candidate_rmse": 0.05934463892035391,
+      "small_sample": false
+    },
+    {
+      "fold": 1,
+      "celltype": "Blood",
+      "n_source": 16,
+      "n_target": 19,
+      "baseline_rmse": 0.09066719904080335,
+      "candidate_rmse": 0.09153092736120885,
+      "small_sample": false
+    },
+    {
+      "fold": 1,
+      "celltype": "Foregut",
+      "n_source": 147,
+      "n_target": 78,
+      "baseline_rmse": 0.04586515088059123,
+      "candidate_rmse": 0.046670694382213454,
+      "small_sample": false
+    },
+    {
+      "fold": 1,
+      "celltype": "IFT-CM",
+      "n_source": 58,
+      "n_target": 62,
+      "baseline_rmse": 0.0531958944237431,
+      "candidate_rmse": 0.0526730283340668,
+      "small_sample": false
+    },
+    {
+      "fold": 1,
+      "celltype": "NCC",
+      "n_source": 18,
+      "n_target": 4,
+      "baseline_rmse": 0.14117487796566996,
+      "candidate_rmse": 0.14199716593280534,
+      "small_sample": true
+    },
+    {
+      "fold": 1,
+      "celltype": "OFT/RV-CM",
+      "n_source": 72,
+      "n_target": 165,
+      "baseline_rmse": 0.04866653906820298,
+      "candidate_rmse": 0.048016319842483994,
+      "small_sample": false
+    },
+    {
+      "fold": 1,
+      "celltype": "Pericardium",
+      "n_source": 45,
+      "n_target": 81,
+      "baseline_rmse": 0.057833241725517105,
+      "candidate_rmse": 0.058113606179119745,
+      "small_sample": false
+    },
+    {
+      "fold": 1,
+      "celltype": "SV-CM",
+      "n_source": 19,
+      "n_target": 115,
+      "baseline_rmse": 0.06966934542123508,
+      "candidate_rmse": 0.06984919648666967,
+      "small_sample": false
+    },
+    {
+      "fold": 1,
+      "celltype": "Surface Ectoderm",
+      "n_source": 87,
+      "n_target": 50,
+      "baseline_rmse": 0.05003590493608519,
+      "candidate_rmse": 0.05024567930441129,
+      "small_sample": false
+    },
+    {
+      "fold": 1,
+      "celltype": "aSHF",
+      "n_source": 50,
+      "n_target": 95,
+      "baseline_rmse": 0.05730175622517662,
+      "candidate_rmse": 0.05772625973424694,
+      "small_sample": false
+    },
+    {
+      "fold": 1,
+      "celltype": "pSHF",
+      "n_source": 134,
+      "n_target": 100,
+      "baseline_rmse": 0.045212813448044765,
+      "candidate_rmse": 0.04543510016644449,
+      "small_sample": false
+    },
+    {
+      "fold": 2,
+      "celltype": "AVC-CM",
+      "n_source": 36,
+      "n_target": 29,
+      "baseline_rmse": 0.057453699944724254,
+      "candidate_rmse": 0.05862098439165618,
+      "small_sample": false
+    },
+    {
+      "fold": 2,
+      "celltype": "Blood",
+      "n_source": 16,
+      "n_target": 19,
+      "baseline_rmse": 0.0971917687005738,
+      "candidate_rmse": 0.09760183750657606,
+      "small_sample": false
+    },
+    {
+      "fold": 2,
+      "celltype": "Foregut",
+      "n_source": 147,
+      "n_target": 78,
+      "baseline_rmse": 0.049284273566465184,
+      "candidate_rmse": 0.04965244986126643,
+      "small_sample": false
+    },
+    {
+      "fold": 2,
+      "celltype": "IFT-CM",
+      "n_source": 58,
+      "n_target": 62,
+      "baseline_rmse": 0.05204664311754879,
+      "candidate_rmse": 0.05193094120256907,
+      "small_sample": false
+    },
+    {
+      "fold": 2,
+      "celltype": "NCC",
+      "n_source": 18,
+      "n_target": 4,
+      "baseline_rmse": 0.1448592900123724,
+      "candidate_rmse": 0.14527154196106373,
+      "small_sample": true
+    },
+    {
+      "fold": 2,
+      "celltype": "OFT/RV-CM",
+      "n_source": 72,
+      "n_target": 165,
+      "baseline_rmse": 0.046660858755918765,
+      "candidate_rmse": 0.04695975542963518,
+      "small_sample": false
+    },
+    {
+      "fold": 2,
+      "celltype": "Pericardium",
+      "n_source": 45,
+      "n_target": 81,
+      "baseline_rmse": 0.05883079189206121,
+      "candidate_rmse": 0.05893187220778009,
+      "small_sample": false
+    },
+    {
+      "fold": 2,
+      "celltype": "SV-CM",
+      "n_source": 19,
+      "n_target": 115,
+      "baseline_rmse": 0.07594145779058524,
+      "candidate_rmse": 0.07552084803864031,
+      "small_sample": false
+    },
+    {
+      "fold": 2,
+      "celltype": "Surface Ectoderm",
+      "n_source": 87,
+      "n_target": 50,
+      "baseline_rmse": 0.05278336455456914,
+      "candidate_rmse": 0.05299559504525236,
+      "small_sample": false
+    },
+    {
+      "fold": 2,
+      "celltype": "aSHF",
+      "n_source": 50,
+      "n_target": 95,
+      "baseline_rmse": 0.059053939570736555,
+      "candidate_rmse": 0.058629856370236745,
+      "small_sample": false
+    },
+    {
+      "fold": 2,
+      "celltype": "pSHF",
+      "n_source": 134,
+      "n_target": 100,
+      "baseline_rmse": 0.05067286183793452,
+      "candidate_rmse": 0.05104472177883669,
+      "small_sample": false
+    },
+    {
+      "fold": 3,
+      "celltype": "AVC-CM",
+      "n_source": 36,
+      "n_target": 29,
+      "baseline_rmse": 0.06152551129575092,
+      "candidate_rmse": 0.06294984522340842,
+      "small_sample": false
+    },
+    {
+      "fold": 3,
+      "celltype": "Blood",
+      "n_source": 16,
+      "n_target": 19,
+      "baseline_rmse": 0.0994895839754092,
+      "candidate_rmse": 0.09987533201053693,
+      "small_sample": false
+    },
+    {
+      "fold": 3,
+      "celltype": "Foregut",
+      "n_source": 147,
+      "n_target": 78,
+      "baseline_rmse": 0.04454158066818409,
+      "candidate_rmse": 0.04451097812858516,
+      "small_sample": false
+    },
+    {
+      "fold": 3,
+      "celltype": "IFT-CM",
+      "n_source": 58,
+      "n_target": 62,
+      "baseline_rmse": 0.05082685882925149,
+      "candidate_rmse": 0.050544865950917346,
+      "small_sample": false
+    },
+    {
+      "fold": 3,
+      "celltype": "NCC",
+      "n_source": 18,
+      "n_target": 4,
+      "baseline_rmse": 0.1549517554126235,
+      "candidate_rmse": 0.1550264829166549,
+      "small_sample": true
+    },
+    {
+      "fold": 3,
+      "celltype": "OFT/RV-CM",
+      "n_source": 72,
+      "n_target": 165,
+      "baseline_rmse": 0.04645825147384823,
+      "candidate_rmse": 0.04680360950171464,
+      "small_sample": false
+    },
+    {
+      "fold": 3,
+      "celltype": "Pericardium",
+      "n_source": 45,
+      "n_target": 81,
+      "baseline_rmse": 0.06236896418822863,
+      "candidate_rmse": 0.062168247065850196,
+      "small_sample": false
+    },
+    {
+      "fold": 3,
+      "celltype": "SV-CM",
+      "n_source": 19,
+      "n_target": 115,
+      "baseline_rmse": 0.07296232892699624,
+      "candidate_rmse": 0.07351419566105848,
+      "small_sample": false
+    },
+    {
+      "fold": 3,
+      "celltype": "Surface Ectoderm",
+      "n_source": 87,
+      "n_target": 50,
+      "baseline_rmse": 0.05176249289840573,
+      "candidate_rmse": 0.0519056622212718,
+      "small_sample": false
+    },
+    {
+      "fold": 3,
+      "celltype": "aSHF",
+      "n_source": 50,
+      "n_target": 95,
+      "baseline_rmse": 0.05385424706802015,
+      "candidate_rmse": 0.053509018749739054,
+      "small_sample": false
+    },
+    {
+      "fold": 3,
+      "celltype": "pSHF",
+      "n_source": 134,
+      "n_target": 100,
+      "baseline_rmse": 0.04839271351642139,
+      "candidate_rmse": 0.04865983237868362,
+      "small_sample": false
+    },
+    {
+      "fold": 4,
+      "celltype": "AVC-CM",
+      "n_source": 36,
+      "n_target": 29,
+      "baseline_rmse": 0.056826372317747814,
+      "candidate_rmse": 0.057812337521363714,
+      "small_sample": false
+    },
+    {
+      "fold": 4,
+      "celltype": "Blood",
+      "n_source": 16,
+      "n_target": 19,
+      "baseline_rmse": 0.09720947738616453,
+      "candidate_rmse": 0.09770952217565125,
+      "small_sample": false
+    },
+    {
+      "fold": 4,
+      "celltype": "Foregut",
+      "n_source": 147,
+      "n_target": 78,
+      "baseline_rmse": 0.045955721503162364,
+      "candidate_rmse": 0.04618997059345988,
+      "small_sample": false
+    },
+    {
+      "fold": 4,
+      "celltype": "IFT-CM",
+      "n_source": 58,
+      "n_target": 62,
+      "baseline_rmse": 0.05496939414804438,
+      "candidate_rmse": 0.055167100210012865,
+      "small_sample": false
+    },
+    {
+      "fold": 4,
+      "celltype": "NCC",
+      "n_source": 18,
+      "n_target": 4,
+      "baseline_rmse": 0.1368479444081013,
+      "candidate_rmse": 0.13784478988888738,
+      "small_sample": true
+    },
+    {
+      "fold": 4,
+      "celltype": "OFT/RV-CM",
+      "n_source": 72,
+      "n_target": 165,
+      "baseline_rmse": 0.047094227673846634,
+      "candidate_rmse": 0.04808565505394353,
+      "small_sample": false
+    },
+    {
+      "fold": 4,
+      "celltype": "Pericardium",
+      "n_source": 45,
+      "n_target": 81,
+      "baseline_rmse": 0.055521870170943725,
+      "candidate_rmse": 0.05549328597728264,
+      "small_sample": false
+    },
+    {
+      "fold": 4,
+      "celltype": "SV-CM",
+      "n_source": 19,
+      "n_target": 115,
+      "baseline_rmse": 0.06548198070020124,
+      "candidate_rmse": 0.06620274046936707,
+      "small_sample": false
+    },
+    {
+      "fold": 4,
+      "celltype": "Surface Ectoderm",
+      "n_source": 87,
+      "n_target": 50,
+      "baseline_rmse": 0.05711545395497185,
+      "candidate_rmse": 0.05703244007721535,
+      "small_sample": false
+    },
+    {
+      "fold": 4,
+      "celltype": "aSHF",
+      "n_source": 50,
+      "n_target": 95,
+      "baseline_rmse": 0.05442360493330705,
+      "candidate_rmse": 0.055039324651612466,
+      "small_sample": false
+    },
+    {
+      "fold": 4,
+      "celltype": "pSHF",
+      "n_source": 134,
+      "n_target": 100,
+      "baseline_rmse": 0.049122778694939584,
+      "candidate_rmse": 0.049730494279348364,
+      "small_sample": false
+    }
+  ]
+}

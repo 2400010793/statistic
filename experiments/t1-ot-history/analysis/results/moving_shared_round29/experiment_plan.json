@@ -1,0 +1,22 @@
+{
+  "scope": "Development comparison against the full original best-model recipe on five cached train-only-PCA, known-stage cell splits. Not future validation.",
+  "architecture": "Replace MLP velocity regression with a time-dependent RBF field on moving OT reference paths. Raw OT arm isolates regression; debiased arm additionally subtracts same-epsilon late self-transport bias. Debiased arm is the prespecified candidate; raw arm is an ablation.",
+  "fixed": "Reuse exact original neural OT anchors, source/check cells, PCA, type speed caps, five-neighbor donors and legacy pre-corrected decoder anchor. RBF bandwidth median late squared distance, ridge.1. Integration16 steps horizon1 in validation,8 steps horizon.5 for future, matching best-model step size.",
+  "self_correction": "v = self_barycenter(late,epsilon)-original_cross_barycenter; raw v=late-cross. Same epsilon computed from original early/late anchors.",
+  "gate_before_run": {
+    "mmd_relative_max": 0.9,
+    "de500_relative_max": 0.98,
+    "mean_relative_max": 1.0,
+    "variogram_relative_max": 1.01,
+    "direction_min_change": -0.01,
+    "mmd_type_wins_min": 9,
+    "mmd_fold_wins_min": 4
+  },
+  "limits": [
+    "All released data already explored; no statistical significance claim.",
+    "Changing known-stage regression does not validate future continuation.",
+    "Frozen original donor anchors privilege the original neural targets; this isolates field change but is not an independently optimized generator.",
+    "No hyperparameter tuning or cell-type exclusion.",
+    "The prior residual-shrink model also passed local checks and failed official evaluation; local gain is not a score forecast."
+  ]
+}

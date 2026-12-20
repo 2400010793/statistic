@@ -1,0 +1,90 @@
+[
+  {
+    "type": "AVC-CM",
+    "mmd_change": -0.49614353704356995,
+    "de_change": -0.02260705680582209,
+    "mean_change": -0.020240457665958278,
+    "direction_change": 0.002305666358305647,
+    "vario_change": -0.008262851032062923
+  },
+  {
+    "type": "Blood",
+    "mmd_change": -0.16405983666362667,
+    "de_change": 0.013843878654915764,
+    "mean_change": 0.004583975244032201,
+    "direction_change": -0.002898766659769181,
+    "vario_change": 0.026544856506175885
+  },
+  {
+    "type": "Foregut",
+    "mmd_change": -0.497638787776276,
+    "de_change": -0.04743321900406161,
+    "mean_change": -0.02672332171815206,
+    "direction_change": 0.010197007440699013,
+    "vario_change": -0.00020242773550482873
+  },
+  {
+    "type": "IFT-CM",
+    "mmd_change": -0.7042214920058891,
+    "de_change": -0.0697594170588346,
+    "mean_change": -0.06175464871050429,
+    "direction_change": 0.016639768837164504,
+    "vario_change": -0.07191400935300207
+  },
+  {
+    "type": "NCC",
+    "mmd_change": -0.32500421490923337,
+    "de_change": -0.0007847043390983854,
+    "mean_change": -0.0033062910058128114,
+    "direction_change": -0.0014089755893507694,
+    "vario_change": 0.0041281039869263125
+  },
+  {
+    "type": "OFT/RV-CM",
+    "mmd_change": -0.662629483501366,
+    "de_change": -0.07291243179033724,
+    "mean_change": -0.05439256352353483,
+    "direction_change": 0.010036741929541182,
+    "vario_change": -0.03819848003434434
+  },
+  {
+    "type": "Pericardium",
+    "mmd_change": -0.5073968991138065,
+    "de_change": -0.0704698758356811,
+    "mean_change": -0.03453804494643187,
+    "direction_change": 0.016160030174380835,
+    "vario_change": -0.016283843955833266
+  },
+  {
+    "type": "SV-CM",
+    "mmd_change": -0.35736861917746066,
+    "de_change": -0.0472076372540956,
+    "mean_change": -0.007783366757770027,
+    "direction_change": 0.016145998454233146,
+    "vario_change": -0.004754769048616936
+  },
+  {
+    "type": "Surface Ectoderm",
+    "mmd_change": -0.6638488516262191,
+    "de_change": -0.05164458675249406,
+    "mean_change": -0.04042453290242276,
+    "direction_change": 0.013255651241249555,
+    "vario_change": -0.006114735476181354
+  },
+  {
+    "type": "aSHF",
+    "mmd_change": -0.5104316593701477,
+    "de_change": -0.08004057457913816,
+    "mean_change": -0.05121753094902115,
+    "direction_change": 0.021422269752949752,
+    "vario_change": -0.035166456439385985
+  },
+  {
+    "type": "pSHF",
+    "mmd_change": -0.5084775394239434,
+    "de_change": -0.06442746091710316,
+    "mean_change": -0.048604382335892704,
+    "direction_change": 0.0178059376418922,
+    "vario_change": -0.05172605412213305
+  }
+]

@@ -1,0 +1,238 @@
+{
+  "seed": 20261115,
+  "round": 6,
+  "target": "E10.5",
+  "models": {
+    "neural_ot_decode": {
+      "architecture": "Frozen neural OT forecast and donor support; PCA20 log-count tilt decoder with smooth bounded gains, expression trust penalty and exact row normalization"
+    }
+  },
+  "paired_comparator": "architecture_round4/neural_ot_E10.5.h5ad",
+  "fixed_components": [
+    "neural weights",
+    "PCA20 representation",
+    "future latent states",
+    "source cell indices and order",
+    "cell composition",
+    "donor indices",
+    "zero support"
+  ],
+  "objective": "0.5*||V*x(theta)-z_future||^2 + 0.5*0.1*||x(theta)-x_old||^2",
+  "parameterization": "On old positive support: u=log(2)*tanh(V_positive.T@theta/log(2)); c=10000*softmax(log(expm1(x_old))+u); x=log1p(c). Zeros remain exactly zero.",
+  "regularization": 0.1,
+  "pre_normalization_gain_bounds": [
+    0.5,
+    2.0
+  ],
+  "post_normalization_gain_bounds_relative_normalized_old": [
+    0.25,
+    4.0
+  ],
+  "optimizer": {
+    "method": "L-BFGS-B",
+    "maxiter": 100,
+    "ftol": 1e-10,
+    "gtol": 1e-06,
+    "maxls": 30
+  },
+  "initialization": "theta=0; explicit no-motion identity branch; keep old expression if float32 candidate fails objective improvement or target-distance improvement",
+  "selection": "One parameter setting fixed before computation. No hyperparameter sweep and no new scored submission.",
+  "scope": "Internal decoder consistency, not E10.5 forecast accuracy. No validation ground truth accessed.",
+  "limitations": [
+    "The neural future target can be wrong even if decoding is accurate.",
+    "Fixed positive support cannot express newly activated genes.",
+    "Only same-name shared types are changed; other types remain unchanged.",
+    "Global PCA20 does not capture all biological variation.",
+    "Nonconvex optimization can stop before convergence; accepted solutions are checked against their starting objective.",
+    "Joint gene dependence can change although zero support is fixed."
+  ],
+  "files": {
+    "neural_ot_decode": {
+      "path": "analysis/results/decoder_round6/neural_ot_decode_E10.5.h5ad",
+      "sha256": "ebce2f71765a3f01479436a00ada57554992bf689ed8f6771bb3db06035149a5",
+      "bytes": 37256128
+    }
+  },
+  "diagnostics": {
+    "gradient_finite_difference_max_absolute_error": 3.059924737203179e-09,
+    "normalization_identity_max_absolute_error": 3.625559408249046e-09,
+    "exact_identity_branch_implemented": true,
+    "zero_support_bitwise_equal": true,
+    "unshared_cells_bitwise_equal": true,
+    "source_cell_order_fixed": true,
+    "inverse_log_sum_min_max": [
+      9999.999324727134,
+      10000.000428975809
+    ],
+    "positive_inverse_log_ratio_min_max": [
+      0.3410394614527671,
+      2.1596652217807106
+    ],
+    "mean_absolute_expression_change_vs_old": 0.004613775759935379,
+    "max_absolute_expression_change_vs_old": 1.0444450378417969,
+    "top200_correlation_relative_change_vs_old": 0.044881808476642096,
+    "n_unique_shared_cells": 979,
+    "accepted_unique_cells": 979,
+    "converged_unique_cells": 979,
+    "zero_fraction": 0.8797148830726343
+  },
+  "geometry": {
+    "scope": "Internal consistency in training PCA20, not E10.5 accuracy. Same 2000 sampled cells.",
+    "before": {
+      "n_shared_rows": 1044,
+      "decoder_error_norm": {
+        "mean": 5.702714027923779,
+        "median": 5.533803938651911,
+        "p10": 3.603766249658718,
+        "p90": 7.887648358305926
+      },
+      "decoder_error_over_wanted_motion": {
+        "mean": 1.0616484283317662,
+        "median": 1.02979761265697,
+        "p10": 0.7461786101948822,
+        "p90": 1.451804123662343
+      },
+      "direction_cosine": {
+        "mean": 0.4975836474977725,
+        "median": 0.46540652483049877,
+        "p10": 0.021114150171423464,
+        "p90": 0.9773142757504105
+      },
+      "opposite_motion_fraction": 0.09195402298850575,
+      "fraction_closer_than_original": 0.46839080459770116
+    },
+    "after": {
+      "n_shared_rows": 1044,
+      "decoder_error_norm": {
+        "mean": 1.2522894611898707,
+        "median": 1.1177412585560793,
+        "p10": 0.647456383817554,
+        "p90": 1.9793835207613164
+      },
+      "decoder_error_over_wanted_motion": {
+        "mean": 0.23013553307541756,
+        "median": 0.2047500199125467,
+        "p10": 0.1373216056764786,
+        "p90": 0.3539772023683417
+      },
+      "direction_cosine": {
+        "mean": 0.975379283991976,
+        "median": 0.984813928678919,
+        "p10": 0.9435395408505807,
+        "p90": 0.998915758011072
+      },
+      "opposite_motion_fraction": 0.0,
+      "fraction_closer_than_original": 1.0
+    },
+    "by_type": [
+      {
+        "celltype": "AVC-CM",
+        "n": 44,
+        "before_error_mean": 4.236417543510098,
+        "after_error_mean": 0.7302860594732242,
+        "before_cosine_median": 0.3986328867549196,
+        "after_cosine_median": 0.9888408141306978
+      },
+      {
+        "celltype": "Blood",
+        "n": 36,
+        "before_error_mean": 5.167749247695848,
+        "after_error_mean": 1.5828139172789084,
+        "before_cosine_median": 0.4132940012216241,
+        "after_cosine_median": 0.950590804319025
+      },
+      {
+        "celltype": "Foregut",
+        "n": 81,
+        "before_error_mean": 5.079488594198228,
+        "after_error_mean": 1.1151382860965555,
+        "before_cosine_median": 0.2690556331591012,
+        "after_cosine_median": 0.9710950711258878
+      },
+      {
+        "celltype": "IFT-CM",
+        "n": 100,
+        "before_error_mean": 5.089171481409213,
+        "after_error_mean": 1.0967634073083279,
+        "before_cosine_median": 0.49605405651311274,
+        "after_cosine_median": 0.9867075780110715
+      },
+      {
+        "celltype": "NCC",
+        "n": 11,
+        "before_error_mean": 5.746560233253995,
+        "after_error_mean": 1.1002866799526638,
+        "before_cosine_median": 0.4774824038589968,
+        "after_cosine_median": 0.9841099994015317
+      },
+      {
+        "celltype": "OFT/RV-CM",
+        "n": 208,
+        "before_error_mean": 4.884869575815132,
+        "after_error_mean": 0.9415766577379909,
+        "before_cosine_median": 0.4660721944511763,
+        "after_cosine_median": 0.9856507063916587
+      },
+      {
+        "celltype": "Pericardium",
+        "n": 92,
+        "before_error_mean": 6.640382655011775,
+        "after_error_mean": 1.6012294223045986,
+        "before_cosine_median": 0.41963584445550606,
+        "after_cosine_median": 0.9807111302918097
+      },
+      {
+        "celltype": "SV-CM",
+        "n": 152,
+        "before_error_mean": 6.864077260151075,
+        "after_error_mean": 1.5689546670017747,
+        "before_cosine_median": 0.5833590694968265,
+        "after_cosine_median": 0.9882040489501509
+      },
+      {
+        "celltype": "Surface Ectoderm",
+        "n": 74,
+        "before_error_mean": 5.5965892211031365,
+        "after_error_mean": 1.252419813489872,
+        "before_cosine_median": 0.31357120597058513,
+        "after_cosine_median": 0.9707657110296168
+      },
+      {
+        "celltype": "aSHF",
+        "n": 120,
+        "before_error_mean": 6.367166665292461,
+        "after_error_mean": 1.4439762761105002,
+        "before_cosine_median": 0.471804925803298,
+        "after_cosine_median": 0.9870497507701623
+      },
+      {
+        "celltype": "pSHF",
+        "n": 126,
+        "before_error_mean": 5.9453078707447355,
+        "after_error_mean": 1.2585097943009826,
+        "before_cosine_median": 0.4327498742545287,
+        "after_cosine_median": 0.9863167170300793
+      }
+    ]
+  },
+  "elapsed_seconds": 6.995673791971058,
+  "script_sha256": "f32636a77806eaede72ac4689546f70716d1c924eb0b8413b361fca510bc8e88",
+  "input_sha256": {
+    "analysis/results/architecture_round4/fitted_neural_flow.joblib": "f05d3e8177f71216243b9600a3a3740179197bc69c5aca0e1e6e2baa563cf468",
+    "analysis/results/architecture_round4/generation_parameters.npz": "fbd44c9d0ae2f406f56fec041da1d809563c840f44fa698e8473cbeb82bf9865",
+    "analysis/results/architecture_round4/neural_ot_E10.5.h5ad": "a24520a91bbc601ed9601bf0f6d8f8e140c76eb2165ed177ce116f04b22642bb",
+    "data/raw/T1/E9.5_RNA.h5ad": "0296e0043842f944a663f3c11ac1542d1bbee733c1cd657bd56f75af65958361"
+  },
+  "python": "3.14.6",
+  "packages": {
+    "numpy": "2.4.6",
+    "scipy": "1.18.0",
+    "scikit-learn": "1.9.0",
+    "anndata": "0.13.4",
+    "h5py": "3.16.0",
+    "joblib": "1.5.3"
+  },
+  "official_evaluation": "scored",
+  "official_submission_id": "[submission-id-removed]",
+  "official_score_file": "score_[submission-id-removed].json"
+}

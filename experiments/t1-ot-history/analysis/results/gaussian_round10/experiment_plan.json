@@ -1,0 +1,41 @@
+{
+  "seed": 20261116,
+  "round": 10,
+  "target": "E10.5",
+  "name": "adaptive_gaussian_decode",
+  "models": {
+    "adaptive_gaussian_decode": {
+      "architecture": "Type-conditional Ledoit-Wolf Gaussian OT affine extrapolation; nested-selected covariance strength; mean-preserving batch deformation; frozen donor support and constrained decoder"
+    }
+  },
+  "scope": "Offline candidate only. No submissions, format API calls, external data or E10.5 ground truth.",
+  "fixed": [
+    "original 2000 source indices and order",
+    "cell composition",
+    "PCA20",
+    "original neural donor indices and expression anchor",
+    "zero support",
+    "decoder objective and optimization"
+  ],
+  "covariance": "Separate Ledoit-Wolf covariance per type and observed stage; eigenvalue floor max(1e-8,1e-6*trace(cov)/20).",
+  "transport": "A=S0^(-1/2) (S0^(1/2) S1 S0^(1/2))^(1/2) S0^(-1/2); maps early Gaussian to late Gaussian.",
+  "forecast": "A_beta=I+beta*(A-I); z_future=sample_mean+0.5*(mu1-mu0)+B*(z_late-sample_mean), B=I+h_cov*(I-A_beta^(-1)); h_cov=0.5*n_min/(n_min+100). Clamp eigenvalues of B to [0.5,1.5].",
+  "mean_horizon": 0.5,
+  "covariance_horizon": "0.5*n_min/(n_min+100)",
+  "deformation_eigenvalue_bounds": [
+    0.5,
+    1.5
+  ],
+  "selection": "Type-specific shape strength beta chosen from [0,.25,.5,.75,1] on five inner observed-stage cell-half splits. Nested outer splits evaluate the selection rule. No official-score tuning.",
+  "decoder": "Identical .1 expression trust penalty and smooth pre-normalization count gains [0.5,2] as scored decoder; unchanged raw neural expression anchor, not repeated refinement.",
+  "local_validation": "Five outer observed-stage cell-half splits. Select beta using three inner splits of outer fitting cells only; then fit moments on outer fitting cells and evaluate on untouched outer checking cells. Center deformation on the available early checking batch mean, without using late checking cells. Full-data beta uses five inner splits. PCA is fixed from all released training stages, so this is conditional-on-representation moment generalization, NOT fully independent end-to-end or future validation.",
+  "limitations": [
+    "Gaussian approximation ignores branches within a type.",
+    "Covariance shrinkage and bounded extrapolation trade bias for stability.",
+    "Historical covariance changes need not continue.",
+    "Inherited donor choices and support were chosen using the old neural forecast; this isolates target changes but may constrain the Gaussian model.",
+    "PCA20 does not capture all transcriptomic variation.",
+    "Unmatched types remain unchanged.",
+    "Cell halves cannot assess embryo or batch variation."
+  ]
+}

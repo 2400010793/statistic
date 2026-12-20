@@ -1,0 +1,18 @@
+{
+  "task": "T1",
+  "phase": "p2",
+  "split": "val",
+  "model": "Course T1 neural_ot_growth seed20261115",
+  "status": "scored",
+  "scored_at": "2026-11-15T14:34:02+00:00",
+  "filename": "neural_ot_growth_E10.5.h5ad",
+  "bytes": 37193703,
+  "sha256": "0636d0b8850b74b360465e6c8869675e9c26d1d3fbe2e9976c691d4f9c14bd5b",
+  "headline": 47.2643,
+  "metrics": {
+    "de_score": 38.7652,
+    "de_direction": 51.4288,
+    "mmd_u": 49.9623,
+    "variogram": 48.6354
+  }
+}

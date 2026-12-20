@@ -1,0 +1,326 @@
+[
+  {
+    "name": "copy_last",
+    "round": "initial_model",
+    "script": "analysis/scripts/fit_initial_t1.py",
+    "artifact": "analysis/results/initial_model/copy_last_E10.5.h5ad",
+    "sha256": "5d509d7d2b281207931e2314a905d41f02fc750173dbf250fd7e7913e04b4e4d",
+    "status": "officially_scored",
+    "headline": 46.7599
+  },
+  {
+    "name": "ridge_type_shift",
+    "round": "initial_model",
+    "script": "analysis/scripts/fit_initial_t1.py",
+    "artifact": "analysis/results/initial_model/ridge_type_shift_E10.5.h5ad",
+    "sha256": "d4aefd4f4aab81bb4ec97465f987f8fa9551978d2b4e700dfc5a6c935f438f51",
+    "status": "officially_scored",
+    "headline": 47.1511
+  },
+  {
+    "name": "ridge_quarter",
+    "round": "update_round2",
+    "script": "analysis/scripts/fit_updated_t1.py",
+    "artifact": "analysis/results/update_round2/ridge_quarter_E10.5.h5ad",
+    "sha256": "f4c367749280aee78cfd81623d07f70cfd96f118d8d250100e16581d2743a251",
+    "status": "officially_scored",
+    "headline": 46.5668
+  },
+  {
+    "name": "pca20_half",
+    "round": "update_round2",
+    "script": "analysis/scripts/fit_updated_t1.py",
+    "artifact": "analysis/results/update_round2/pca20_half_E10.5.h5ad",
+    "sha256": "32fd446723651224ef1cd7bd69504a30993d98fe73e866c527d38c6e86cdbfde",
+    "status": "officially_scored",
+    "headline": 46.9898
+  },
+  {
+    "name": "positive_ridge",
+    "round": "hurdle_round3",
+    "script": "analysis/scripts/fit_hurdle_t1.py",
+    "artifact": "analysis/results/hurdle_round3/positive_ridge_E10.5.h5ad",
+    "sha256": "9fcdef10447236d6f04d925aebd9dd9900611893822a451de527b73d856b994d",
+    "status": "officially_scored",
+    "headline": 47.5588
+  },
+  {
+    "name": "hurdle_knn",
+    "round": "hurdle_round3",
+    "script": "analysis/scripts/fit_hurdle_t1.py",
+    "artifact": "analysis/results/hurdle_round3/hurdle_knn_E10.5.h5ad",
+    "sha256": "aa00ddea4e6739a0810a67982262b21c2e60c05ff2d4a8330ed285d7b2a3d219",
+    "status": "officially_scored",
+    "headline": 48.8307
+  },
+  {
+    "name": "neural_ot",
+    "round": "architecture_round4",
+    "script": "analysis/scripts/fit_neural_transport_t1.py",
+    "artifact": "analysis/results/architecture_round4/neural_ot_E10.5.h5ad",
+    "sha256": "a24520a91bbc601ed9601bf0f6d8f8e140c76eb2165ed177ce116f04b22642bb",
+    "status": "officially_scored",
+    "headline": 48.9065
+  },
+  {
+    "name": "neural_ot_growth",
+    "round": "architecture_round4",
+    "script": "analysis/scripts/fit_neural_transport_t1.py",
+    "artifact": "analysis/results/architecture_round4/neural_ot_growth_E10.5.h5ad",
+    "sha256": "0636d0b8850b74b360465e6c8869675e9c26d1d3fbe2e9976c691d4f9c14bd5b",
+    "status": "officially_scored",
+    "headline": 47.2643
+  },
+  {
+    "name": "hurdle_quantile",
+    "round": "quantile_round5",
+    "script": "analysis/scripts/fit_quantile_t1.py",
+    "artifact": "analysis/results/quantile_round5/hurdle_quantile_E10.5.h5ad",
+    "sha256": "1266b81feace6fc0fbe0fb120ce1ab7bf3cdbce5519cd2cd5e891b9cc7d778a8",
+    "status": "local_candidate_unscored",
+    "headline": null
+  },
+  {
+    "name": "neural_ot_decode",
+    "round": "decoder_round6",
+    "script": "analysis/scripts/fit_decoder_t1.py",
+    "artifact": "analysis/results/decoder_round6/neural_ot_decode_E10.5.h5ad",
+    "sha256": "ebce2f71765a3f01479436a00ada57554992bf689ed8f6771bb3db06035149a5",
+    "status": "officially_scored",
+    "headline": 50.7919
+  },
+  {
+    "name": "neural_stable_support",
+    "round": "support_round7",
+    "script": "analysis/scripts/fit_support_decoder_t1.py",
+    "artifact": "analysis/results/support_round7/neural_stable_support_E10.5.h5ad",
+    "sha256": "95f1df02045c64ded48ffb8187a88db94a5946d4969e711704f6e82f86bbf589",
+    "status": "local_candidate_unscored",
+    "headline": null
+  },
+  {
+    "name": "neural_joint_support",
+    "round": "support_round8",
+    "script": "analysis/scripts/fit_joint_support_t1.py",
+    "artifact": "analysis/results/support_round8/neural_joint_support_E10.5.h5ad",
+    "sha256": "bdeb18851553877b646ae1400b5041a6dfaf8f89872c02b959875c75f1ba8e11",
+    "status": "officially_scored",
+    "headline": 50.7881
+  },
+  {
+    "name": "gaussian_ot_decode",
+    "round": "gaussian_round9",
+    "script": "analysis/scripts/fit_gaussian_transport_t1.py",
+    "artifact": "analysis/results/gaussian_round9/gaussian_ot_decode_E10.5.h5ad",
+    "sha256": "88f9b07f5dc2cfeae2e68c0124c336bbba983e866e857eb3d44a0d1401d9cf3b",
+    "status": "local_candidate_unscored",
+    "headline": null
+  },
+  {
+    "name": "adaptive_gaussian_decode",
+    "round": "gaussian_round10",
+    "script": "analysis/scripts/fit_adaptive_gaussian_t1.py",
+    "artifact": "analysis/results/gaussian_round10/adaptive_gaussian_decode_E10.5.h5ad",
+    "sha256": "4572e7caf41f61c39cfc96fd3f218edfaddcc672c044766de4e2aa91e47f13dd",
+    "status": "local_candidate_unscored",
+    "headline": null
+  },
+  {
+    "name": "gaussian_fixed_donor",
+    "round": "anchor_round12",
+    "script": "analysis/scripts/audit_decoder_anchors.py",
+    "artifact": "analysis/results/anchor_round12/gaussian_fixed_donor_E10.5.h5ad",
+    "sha256": "dca014f4f3d1ece91f0ebcf10c999e062e8c26efcec48e1570b42f88af39d166",
+    "status": "local_candidate_unscored",
+    "headline": null
+  },
+  {
+    "name": "gaussian_fixed_source",
+    "round": "anchor_round12",
+    "script": "analysis/scripts/audit_decoder_anchors.py",
+    "artifact": "analysis/results/anchor_round12/gaussian_fixed_source_E10.5.h5ad",
+    "sha256": "c6c665a3ba03026b218c5842acae78f82ecb066c684ab966f4edecafba1d01c1",
+    "status": "officially_scored",
+    "headline": 49.8177
+  },
+  {
+    "name": "gaussian_adaptive_donor",
+    "round": "anchor_round12",
+    "script": "analysis/scripts/audit_decoder_anchors.py",
+    "artifact": "analysis/results/anchor_round12/gaussian_adaptive_donor_E10.5.h5ad",
+    "sha256": "3d0ea48a1374dca6973a8c80008ea7be13a49efa4039db61e0298a9cef6156ef",
+    "status": "local_candidate_unscored",
+    "headline": null
+  },
+  {
+    "name": "gaussian_adaptive_source",
+    "round": "anchor_round12",
+    "script": "analysis/scripts/audit_decoder_anchors.py",
+    "artifact": "analysis/results/anchor_round12/gaussian_adaptive_source_E10.5.h5ad",
+    "sha256": "79baa69155a75fd33fa9ec7c07b3489ed9e2bb6e42756393d48b268330e6179b",
+    "status": "local_candidate_unscored",
+    "headline": null
+  },
+  {
+    "name": "neural_residual_half",
+    "round": "neural_shrink_round15",
+    "script": "analysis/scripts/fit_neural_residual_shrink.py",
+    "artifact": "analysis/results/neural_shrink_round15/neural_residual_half_E10.5.h5ad",
+    "sha256": "aef52ddb9199c50fe959f0bacab8c808e6a601ec014d5cdb433658f97c650760",
+    "status": "officially_scored",
+    "headline": 50.3722
+  },
+  {
+    "name": "neural_crosslabel_experts",
+    "round": "crosslabel_round17",
+    "script": "analysis/scripts/fit_crosslabel_experts.py",
+    "artifact": "analysis/results/crosslabel_round17/neural_crosslabel_experts_E10.5.h5ad",
+    "sha256": "fc095d6dee0cb72e8d51e91d28e822b55d015c8806c600e7a1a9d8d65f3c508d",
+    "status": "local_candidate_unscored",
+    "headline": null
+  },
+  {
+    "name": "neural_crosslabel_debiased",
+    "round": "crosslabel_audit_round18",
+    "script": "analysis/scripts/audit_crosslabel_self_transport.py",
+    "artifact": "analysis/results/crosslabel_audit_round18/neural_crosslabel_debiased_E10.5.h5ad",
+    "sha256": "a88c268cc1838f322b8d9d199fc5fbeb2e2f0cc85ef9d485b1cf810d162b3e5f",
+    "status": "officially_scored",
+    "headline": 50.7588
+  },
+  {
+    "name": "neural_crosslabel_residual_axis",
+    "round": "crosslabel_gene_round19",
+    "script": "analysis/scripts/fit_crosslabel_residual_axis.py",
+    "artifact": "analysis/results/crosslabel_gene_round19/neural_crosslabel_residual_axis_E10.5.h5ad",
+    "sha256": "e16d875e7e076302f2ec134895c9001698fe1a0f6fa4e3e3749d81f331d5cdfb",
+    "status": "local_candidate_unscored",
+    "headline": null
+  },
+  {
+    "name": "neural_crosslabel_pooled_axis",
+    "round": "crosslabel_pool_round20",
+    "script": "analysis/scripts/fit_crosslabel_pooled_axis.py",
+    "artifact": "analysis/results/crosslabel_pool_round20/neural_crosslabel_pooled_axis_E10.5.h5ad",
+    "sha256": "83396234425126339d02ae903be605f9ac30c2691b6faa297b565e2a831b727f",
+    "status": "local_candidate_unscored",
+    "headline": null
+  },
+  {
+    "name": "neural_crosslabel_consensus_axis",
+    "round": "crosslabel_consensus_round21",
+    "script": "analysis/scripts/fit_crosslabel_consensus_axis.py",
+    "artifact": "analysis/results/crosslabel_consensus_round21/neural_crosslabel_consensus_axis_E10.5.h5ad",
+    "sha256": "c5737e07416d46129b688eabfd036d3519a6d00b913c9851e255da3634723e4c",
+    "status": "local_candidate_unscored",
+    "headline": null
+  },
+  {
+    "name": "neural_crosslabel_guarded_axis",
+    "round": "crosslabel_guarded_round22",
+    "script": "analysis/scripts/fit_crosslabel_guarded_axis.py",
+    "artifact": "analysis/results/crosslabel_guarded_round22/neural_crosslabel_guarded_axis_E10.5.h5ad",
+    "sha256": "10e9144a94b93ad28b7517724d233d8457016b6668e7ba9d7fe8d8b5cab097a6",
+    "status": "local_candidate_unscored",
+    "headline": null
+  },
+  {
+    "name": "neural_joint_family",
+    "round": "joint_family_round24",
+    "script": "analysis/scripts/fit_joint_family_candidate.py",
+    "artifact": "analysis/results/joint_family_round24/neural_joint_family_E10.5.h5ad",
+    "sha256": "cc2efb9cf7161f2a0f808bddbc7863a508fee001d6902e9e2c9f9049ef32eb52",
+    "status": "local_candidate_unscored",
+    "headline": null
+  },
+  {
+    "name": "neural_joint_boundary",
+    "round": "joint_boundary_round25",
+    "script": "analysis/scripts/fit_joint_boundary_candidate.py",
+    "artifact": "analysis/results/joint_boundary_round25/neural_joint_boundary_E10.5.h5ad",
+    "sha256": "916d4d8d0af04d71c99634a237cd4148a751b60ac5085d499616dfb1ad693f9f",
+    "status": "local_candidate_unscored",
+    "headline": null
+  },
+  {
+    "name": "moving_ot_debiased",
+    "round": "moving_shared_round29",
+    "script": "analysis/scripts/fit_moving_shared_candidate.py",
+    "artifact": "analysis/results/moving_shared_round29/moving_ot_debiased_E10.5.h5ad",
+    "sha256": "9590f1e6927f02f7df74e46d814afea03a1195c6f4e3a7e7a662fe10427d3665",
+    "status": "officially_scored",
+    "headline": 50.1206
+  },
+  {
+    "name": "noise_guarded_mmd",
+    "round": "guarded_distribution_round33",
+    "script": "analysis/scripts/fit_guarded_distribution_candidates.py",
+    "artifact": "analysis/results/guarded_distribution_round33/noise_guarded_mmd_E10.5.h5ad",
+    "sha256": "92810111cb4950f6ca2988497654fb17e8700db7dc4ec9c4f22fb48a44a26418",
+    "status": "local_candidate_unscored",
+    "headline": null
+  },
+  {
+    "name": "symmetric_guarded_mmd",
+    "round": "guarded_distribution_round33",
+    "script": "analysis/scripts/fit_guarded_distribution_candidates.py",
+    "artifact": "analysis/results/guarded_distribution_round33/symmetric_guarded_mmd_E10.5.h5ad",
+    "sha256": "a65c45b0ab9a3871063cf13563197b469bf851542d68c820ad1cb346d3569ff0",
+    "status": "local_candidate_unscored",
+    "headline": null
+  },
+  {
+    "name": "guarded_gene_axis_mmd",
+    "round": "shared_gene_axis_round34",
+    "script": "analysis/scripts/fit_shared_gene_axis_candidate.py",
+    "artifact": "analysis/results/shared_gene_axis_round34/guarded_gene_axis_mmd_E10.5.h5ad",
+    "sha256": "f2972743028655d1df213bc4d22e6ac77db7848b2c7e06e6130ce89a9da9abd0",
+    "status": "officially_scored",
+    "headline": 50.0947
+  },
+  {
+    "name": "neural_protected_gene_axis",
+    "round": "protected_neural_round35",
+    "script": "analysis/scripts/fit_protected_neural_candidate.py",
+    "artifact": "analysis/results/protected_neural_round35/neural_protected_gene_axis_E10.5.h5ad",
+    "sha256": "2a91b9aecc85ef965c7dd815264874f3f01e03cf6155a334bca98a7a8e100ca2",
+    "status": "local_candidate_unscored",
+    "headline": null
+  },
+  {
+    "name": "neural_expanded_protected_axis",
+    "round": "expanded_protection_round36",
+    "script": "analysis/scripts/fit_expanded_protection_candidate.py",
+    "artifact": "analysis/results/expanded_protection_round36/neural_expanded_protected_axis_E10.5.h5ad",
+    "sha256": "837bf816cb5b61ae50f4a3dade3bb20fcc1d001b6c29f7d19e1a9bf222637b01",
+    "status": "officially_scored",
+    "headline": 50.7971
+  },
+  {
+    "name": "neural_population_direction",
+    "round": "population_direction_round40",
+    "script": "analysis/scripts/fit_population_direction_candidate.py",
+    "artifact": "analysis/results/population_direction_round40/neural_population_direction_E10.5.h5ad",
+    "sha256": "832c166cd3b32f4279ea72e55f473f5bd68cbaa8487a662909ee7efabc996902",
+    "status": "officially_scored",
+    "headline": 51.0397
+  },
+  {
+    "name": "neural_orthogonal_mean_debias",
+    "round": "residual_population_round47",
+    "script": "analysis/scripts/fit_residual_population_candidate.py",
+    "artifact": "analysis/results/residual_population_round47/neural_orthogonal_mean_debias_E10.5.h5ad",
+    "sha256": "66d0569e637dddf2150ada1c36aac5e2a667349c354a17f82da553926addc0da",
+    "status": "officially_scored",
+    "headline": 50.7643
+  },
+  {
+    "name": "r40_carry",
+    "round": "r40_carry_integer",
+    "script": "analysis/scripts/pack_r40_carry.py",
+    "artifact": "analysis/results/r40_carry_integer/r40_carry_E10.5.h5ad",
+    "sha256": "b03d435e3ce507762843e40922692f07d40b10e91426f9e9113669d9d9fa0475",
+    "status": "officially_scored",
+    "headline": 50.604
+  }
+]

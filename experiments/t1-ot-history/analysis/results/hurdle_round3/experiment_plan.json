@@ -1,0 +1,30 @@
+{
+  "seed": 20261115,
+  "round": 3,
+  "target": "E10.5",
+  "scope": "Two candidates fixed before round-3 scores; uses released T1 training only.",
+  "models": {
+    "positive_ridge": {
+      "architecture": "Type-specific positive-mean log drift; fixed zero support; ridge reliability shrinkage; row inverse-log total 10000; fixed composition"
+    },
+    "hurdle_knn": {
+      "architecture": "Type-specific logit-detection and log-positive-mean ridge drift; PCA20 K15 neighbor-ranked activation; row inverse-log total 10000; fixed composition"
+    }
+  },
+  "type_shrinkage": "lambda_type = 0.5 * max(0,split_delta_correlation_median) * min(n0,n1)/(min(n0,n1)+100)",
+  "positive_shrinkage": "lambda_positive_gene = lambda_type * min(npositive0,npositive1)/(min(npositive0,npositive1)+20)",
+  "eligibility": "Both-stage detection >= 1% and both positive counts >= 5. Otherwise zero drift.",
+  "detection_smoothing": "Jeffreys p=(npositive+0.5)/(n+1); apply logit drift to smoothed bootstrap detection",
+  "positive_drift": "log(a1/a0), where a is mean of supplied log1p expression among positive cells",
+  "loss": "For either transformed moment, minimize (v-delta)^2 + alpha*v^2; alpha=1/lambda-1 gives v=lambda*delta. Zero lambda fixes v=0.",
+  "synthesis": "Keep source positives; deactivate smallest expressions; activate zeros ranked by 15 nearest same-type E9.5 neighbors in prior training-only PCA20. Exclude source itself. Initialize new values from neighbors conditional positive mean; fallback full E9.5 positive mean. Match positive moment before row renormalization.",
+  "postprocess": "Changed shared-type rows only: expm1, rescale to sum 10000, log1p. This preserves zeros but alters exact fitted moments.",
+  "composition": "Same rows and proportions as earlier 2000-cell bootstrap; unshared types unchanged.",
+  "limitations": [
+    "Two timepoints cannot validate continuation of trends.",
+    "Cell split correlation is descriptive stability, not embryo-level replication.",
+    "Neighbor activation is a heuristic, not guaranteed to preserve gene dependence.",
+    "Integer activation counts are quantized at the submitted type sample size.",
+    "Both models change shrinkage, scale transform and normalization versus old ridge; their mutual difference isolates support adaptation."
+  ]
+}

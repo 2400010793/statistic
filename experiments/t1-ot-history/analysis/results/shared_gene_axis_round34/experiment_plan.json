@@ -1,0 +1,19 @@
+{
+  "scope": "Add a training-only reliable full-gene mean axis to the fixed noise-guarded MMD map; complete known-stage pipeline, no API.",
+  "architecture": "Freeze20D guarded targets from round33. Estimate full training-type log-expression change, empirical-Bayes shrink by per-gene sampling variance, retain cross-half replicated residual outside PCA using four complementary splits and reliability-weighted nullspace contraction. Add one coordinate and jointly decode21D.",
+  "fixed": "Same checking cells, original frozen donors/anchors, gain bounds, normalization and other decoder parameters. No handpicked genes or types.",
+  "gate_before_run": {
+    "MMD_vs_guarded_max": 1.02,
+    "DE_vs_guarded_max": 0.95,
+    "mean_variogram_vs_guarded_max": 1.01,
+    "direction_change_vs_guarded_min": 0.0,
+    "external_null_vs_guarded_motion_max": 1.1,
+    "external_null_type_guard_min": 9
+  },
+  "limits": [
+    "Uses published-stage training data only; no new external measurements.",
+    "Reliability is not biological replication.",
+    "Same previously explored outer folds; no future-stage accuracy guarantee.",
+    "Two components combine different information, but mean-trend continuation remains an assumption."
+  ]
+}

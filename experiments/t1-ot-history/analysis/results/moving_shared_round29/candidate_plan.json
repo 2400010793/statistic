@@ -1,0 +1,21 @@
+{
+  "name": "moving_ot_debiased",
+  "scope": "Single local candidate replacing shared-type dynamics in official best neural_ot_decode. No API calls.",
+  "architecture": "Moving RBF velocity field, same-epsilon self-debiased OT displacement; reference anchors move along constant observed paths. Same original OT cross anchors and barycenters. RBF ridge.1 and median late squared-distance bandwidth.",
+  "fixed": [
+    "2000 source cell indices and composition",
+    "original best1044 shared outputs selected",
+    "original neural donor identities and pre-corrected expression anchors",
+    "original type speed caps",
+    "future horizon.5 and8Euler steps",
+    "PCA20 and original constrained decoder",
+    "956 nonshared outputs exactly unchanged from official best"
+  ],
+  "limits": [
+    "No future timepoint validates constant-velocity continuation.",
+    "Original neural anchor retained to isolate dynamics; it still carries old model information.",
+    "Positive support frozen, no new-gene activation.",
+    "No comparison score prediction or statistical significance claim."
+  ],
+  "selection": "One prespecified debiased arm. Raw moving field used only as an ablation; no type exclusions or horizon tuning."
+}

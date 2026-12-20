@@ -1,0 +1,138 @@
+{
+  "seed": 20261127,
+  "scope": "Post-P2 exploratory candidate; uses only released stages and saved parameters; no API.",
+  "hypothesis": "Global PCA20 misses much of the observed cross-label mean expression change. A type-specific orthogonal residual axis may improve full-gene directions without replacing the learned latent flow.",
+  "estimation": "From the SAME saved early/late expert anchors: d=late_mean-early_mean; se2=var_late/n_late+var_early/n_early; tau2=max(mean(d^2-se2),0); shrunken_d=tau2/(tau2+se2)*d; r=(I-V.T solve(V V.T,V))shrunken_d. Exact row-space projection handles the stored PCA vectors approximate orthonormality. One axis r/||r|| per type. Independent-cell variances are descriptive and do not model embryo replication.",
+  "forecast": "Keep20-dimensional targets exactly. Add coordinate source@axis+.25*||r||, using the existing fixed .25 horizon, with zero residual falling back to original20-dimensional decoder.",
+  "decoder": "Same bounded log-count-tilt, exact10000 row normalization, source positive support and .1 expression trust loss. Extend from20 to21 dimensions; no post-hoc second decode.",
+  "fixed": [
+    "source2000 cells and composition",
+    "four group gates and362 selected rows",
+    "all existing20-dimensional targets",
+    "original best1638 unselected rows",
+    "positive support",
+    "horizon.25",
+    "regularization.1 and gain bounds",
+    "no coefficient grid"
+  ],
+  "checks": [
+    "20-dimensional control must bitwise reproduce scored candidate",
+    "finite difference gradient for21 dimensions",
+    "zero-motion identity",
+    "opposite-half historical-direction checks and same-time noise controls"
+  ],
+  "limits": [
+    "Historical subtype identity differences may not persist as future temporal changes.",
+    "Small aggregate official score changes cannot locate erroneous types or genes.",
+    "PCA and group selection are shared exploratory inputs.",
+    "Fixed positive support still misses new gene activation.",
+    "A rank-one extension cannot recover arbitrary residual covariance.",
+    "Independent cell error estimates understate biological replicate uncertainty."
+  ],
+  "models": {
+    "neural_crosslabel_residual_axis": {
+      "architecture": "Frozen best1638 rows plus existing362 cross-label experts extended with empirical-Bayes type-specific full-gene residual axes;21-dimensional constrained decoding"
+    }
+  },
+  "files": {
+    "neural_crosslabel_residual_axis": {
+      "path": "analysis/results/crosslabel_gene_round19/neural_crosslabel_residual_axis_E10.5.h5ad",
+      "bytes": 40652299,
+      "sha256": "e16d875e7e076302f2ec134895c9001698fe1a0f6fa4e3e3749d81f331d5cdfb"
+    }
+  },
+  "diagnostics": {
+    "control_replay_max_error": 0.0,
+    "gradient_max_error": 2.9574646065455568e-09,
+    "n_unique_optimized": 337,
+    "converged": 337,
+    "accepted": 337,
+    "unselected_rows_unchanged": true
+  },
+  "by_type": [
+    {
+      "late_type": "BEC",
+      "n_output": 36,
+      "prior_variance": 0.001756340733710337,
+      "residual_length": 3.8695263130766073,
+      "raw_history_length": 8.200834550771877,
+      "shrunk_history_length": 4.258155709426401,
+      "mean_shrinkage": 0.8912382853674633,
+      "old_history_direction_cosine": 0.38247190955321725,
+      "new_history_direction_cosine": 0.8217681460644509,
+      "old_top500_sign_agreement": 0.748,
+      "new_top500_sign_agreement": 0.994,
+      "old_latent_residual": 0.21836742447700136,
+      "new_latent_residual": 0.21935357852368031,
+      "new_axis_residual": 0.18726440546690046,
+      "old_mean_gene_movement": 0.9757442088207973,
+      "new_mean_gene_movement": 1.3977206274917853
+    },
+    {
+      "late_type": "Endocardium",
+      "n_output": 167,
+      "prior_variance": 0.0014873482025281875,
+      "residual_length": 3.4279265326011936,
+      "raw_history_length": 7.548983659422472,
+      "shrunk_history_length": 3.8652886070767107,
+      "mean_shrinkage": 0.8908761114888519,
+      "old_history_direction_cosine": 0.45608450189567207,
+      "new_history_direction_cosine": 0.8446851611048353,
+      "old_top500_sign_agreement": 0.852,
+      "new_top500_sign_agreement": 0.998,
+      "old_latent_residual": 0.21815651701429428,
+      "new_latent_residual": 0.21509644881879458,
+      "new_axis_residual": 0.15829428766015047,
+      "old_mean_gene_movement": 0.9548107951554732,
+      "new_mean_gene_movement": 1.2797549780128443
+    },
+    {
+      "late_type": "Epithelium",
+      "n_output": 30,
+      "prior_variance": 0.0041649428669256585,
+      "residual_length": 6.418683478068231,
+      "raw_history_length": 12.187315102696996,
+      "shrunk_history_length": 7.623759801699324,
+      "mean_shrinkage": 0.9260169000168839,
+      "old_history_direction_cosine": 0.5058497675755962,
+      "new_history_direction_cosine": 0.8388955191362288,
+      "old_top500_sign_agreement": 0.86,
+      "new_top500_sign_agreement": 0.99,
+      "old_latent_residual": 0.3201899274389327,
+      "new_latent_residual": 0.31037654959573213,
+      "new_axis_residual": 0.30198084833755473,
+      "old_mean_gene_movement": 1.5968235483577327,
+      "new_mean_gene_movement": 2.2837962801101894
+    },
+    {
+      "late_type": "Hepatocyte",
+      "n_output": 129,
+      "prior_variance": 0.003338999719286788,
+      "residual_length": 5.041220742558752,
+      "raw_history_length": 10.770991819113137,
+      "shrunk_history_length": 7.296135473139489,
+      "mean_shrinkage": 0.9419284307554838,
+      "old_history_direction_cosine": 0.6884785563080075,
+      "new_history_direction_cosine": 0.8695712209906942,
+      "old_top500_sign_agreement": 0.954,
+      "new_top500_sign_agreement": 1.0,
+      "old_latent_residual": 0.33736698594699643,
+      "new_latent_residual": 0.32826612942488487,
+      "new_axis_residual": 0.21476859241174184,
+      "old_mean_gene_movement": 1.9272363256211704,
+      "new_mean_gene_movement": 2.2838447871502616
+    }
+  ],
+  "script_sha256": "be1917157b65065e589535b6e57af2e85e1ff684d1831ef0f41631db811fa1a1",
+  "input_sha256": {
+    "analysis/results/crosslabel_audit_round18/corrected_experts.joblib": "4d2a2ad487e4c6917f2c7e9a37d33e34c552e4d83f2a93126163260523d05262",
+    "analysis/results/crosslabel_audit_round18/forecast_parameters.npz": "454fff06ae4ea1fe6d4e29aef84d2df405da21bfd19d9fa70122564234db55b3",
+    "analysis/results/crosslabel_audit_round18/neural_crosslabel_debiased_E10.5.h5ad": "a88c268cc1838f322b8d9d199fc5fbeb2e2f0cc85ef9d485b1cf810d162b3e5f",
+    "analysis/results/architecture_round4/fitted_neural_flow.joblib": "f05d3e8177f71216243b9600a3a3740179197bc69c5aca0e1e6e2baa563cf468",
+    "analysis/results/decoder_round6/neural_ot_decode_E10.5.h5ad": "ebce2f71765a3f01479436a00ada57554992bf689ed8f6771bb3db06035149a5",
+    "analysis/scripts/residual_axis_core.py": "19f9724d4938a87d1bd958d285593e22a5756fc5aa72b69fa578a29e47c2d8e9",
+    "data/raw/T1/E8.5_RNA.h5ad": "8eab2d0ccaa89f92861b09816b76b6a731b8ed6b5995e4af196d9ed8ff76e504",
+    "data/raw/T1/E9.5_RNA.h5ad": "0296e0043842f944a663f3c11ac1542d1bbee733c1cd657bd56f75af65958361"
+  },
+  "official_evaluation": "not_submitted; no API requests"
+}

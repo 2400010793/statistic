@@ -1,0 +1,18 @@
+{
+  "task": "T1",
+  "phase": "p2",
+  "split": "val",
+  "model": "Course T1 positive_ridge seed20261115",
+  "status": "scored",
+  "scored_at": "2026-11-15T13:42:49+00:00",
+  "filename": "positive_ridge_E10.5.h5ad",
+  "bytes": 37340833,
+  "sha256": "9fcdef10447236d6f04d925aebd9dd9900611893822a451de527b73d856b994d",
+  "headline": 47.5588,
+  "metrics": {
+    "de_score": 39.4408,
+    "de_direction": 52.283,
+    "mmd_u": 49.7934,
+    "variogram": 48.4492
+  }
+}

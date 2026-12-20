@@ -1,0 +1,22 @@
+{
+  "seed": 20261204,
+  "scope": "Test a joint-family matching fix on the previously observed same-time label-coarsening failure. This is a development control, not an untouched or future validation.",
+  "change": "Joint uniform early-family mass transported to all late-family branches with observed late branch proportions. Same-epsilon self transport uses the SAME full late family and SAME marginals. Child kernel heads use their columns of the corrected velocity.",
+  "sampling": "Early at most512 uniformly; late at most256 per branch with marginal weights preserving observed branch proportions. RBF ridge.1, horizon.25,4steps and constrained20D decoding unchanged.",
+  "families": {
+    "Endothelium": [
+      "BEC",
+      "Endocardium"
+    ],
+    "Foregut": [
+      "Epithelium",
+      "Hepatocyte",
+      "Foregut"
+    ]
+  },
+  "limits": [
+    "Changing source pool/OT coupling and self reference together defines a new mapping; cannot attribute an improvement to one separately.",
+    "Same-time control checks a failure mechanism, not E10.5 accuracy.",
+    "Broad expression-compatible families are hypotheses, not verified lineage."
+  ]
+}

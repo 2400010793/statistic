@@ -1,0 +1,18 @@
+{
+  "task": "T1",
+  "phase": "p2",
+  "split": "val",
+  "model": "Course T1 neural_residual_half seed20261121",
+  "status": "scored",
+  "scored_at": "2026-11-16T12:57:24+00:00",
+  "filename": "neural_residual_half_E10.5.h5ad",
+  "bytes": 37208920,
+  "sha256": "aef52ddb9199c50fe959f0bacab8c808e6a601ec014d5cdb433658f97c650760",
+  "headline": 50.3722,
+  "metrics": {
+    "de_score": 43.5458,
+    "de_direction": 53.6643,
+    "mmd_u": 52.7457,
+    "variogram": 51.2299
+  }
+}

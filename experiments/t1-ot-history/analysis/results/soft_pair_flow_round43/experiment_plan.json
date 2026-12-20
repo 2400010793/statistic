@@ -1,0 +1,19 @@
+{
+  "scope": "Five reused historical population folds. No E10.5 truth, no API or external measured data.",
+  "question": "Does retaining the OT coupling rather than its barycentric ancestor improve a controlled autonomous velocity-field model?",
+  "arms": [
+    "cached original scored-best design",
+    "matched_barycentric: same new resampling/MLP training protocol but averaged ancestors",
+    "soft_pairs: conditional OT-weighted early anchors sampled for every late anchor and interpolation point"
+  ],
+  "fixed": "PCA20, scaling, anchor cell IDs, OT epsilon=.1 median cost, old per-type velocity caps,64x64 tanh, Adam,L2=.001,batch256,max120 epochs,20-epoch patience. Both new arms resample4 points/late anchor/epoch and use a fixed16-point training-derived validation set. Same initialization and interpolation random streams.",
+  "generation": "Same1024 source,1536 target cells and original donors/precorrected expression anchors. Only replace velocity targets; then use the same bounded decoder, frozen expanded50 per-type correction, and the SAME learned population-axis correction rule (half the still-missing projected shift). Early-only types keep their previous baseline before the same population correction.",
+  "representation": "Autonomous field, with interpolation time marginalized. This is a controlled soft-pair flow-matching approximation, NOT a full scFM implementation. No explicit time embedding, bidirectional refinement, learned VAE or dynamic regularization.",
+  "gates": "Against BOTH the scored-best local replay and matched barycentric control: average pooled MMD improves>=5%, at least4/5 MMD fold wins, DE loss<=.005, direction loss<=.005, variogram and meanRMSE <=1.01x. Same-stage added-motion ratio soft/bary <=1.10 averaged over3 controls. Failed gates mean no submission recommendation.",
+  "limits": [
+    "Couplings are statistical assignments, not observed ancestry.",
+    "Both endpoints constrain interpolation but do not identify future continuation.",
+    "Fixed caps and donors may limit a new velocity field; report rather than silently change them.",
+    "Repeated cell partitions are not independent embryos."
+  ]
+}

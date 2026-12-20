@@ -1,0 +1,180 @@
+{
+  "seed": 20261115,
+  "round": 5,
+  "target": "E10.5",
+  "models": {
+    "hurdle_quantile": {
+      "architecture": "Paired hurdle B support and mean; shrunken monotone positive quantile shape extrapolation; same source cells and composition"
+    }
+  },
+  "quantile_grid": [
+    0.05,
+    0.1,
+    0.25,
+    0.5,
+    0.75,
+    0.9,
+    0.95
+  ],
+  "min_positive_per_stage": 50,
+  "quantile_estimator": "inverted_cdf: empirical pinball minimizer",
+  "quantile_loss": "Empirical pinball per stage; ridge on log-quantile drift with B gene lambda; isotonic projection of future log quantiles",
+  "shape_mapping": "Monotone piecewise linear map in log positive expression; boundary ratios; equal source knots pooled by mean future log quantile",
+  "isolation": "Reproduce B bitwise first. Same raw positive values including neighbor activations, zeros, target positive mean, cells, composition and row normalization. Only positive distribution shape differs. Recenter mapped positives to B target positive mean before row normalization.",
+  "fallback": "Either training stage fewer than 50 positives, zero lambda, identical stage quantiles, or no output positives: exact B positive branch.",
+  "scope": "Exploratory candidate following 8 P2 scores, fixed before its own evaluation. No E10.5 access. Same original seed, not a seed replication.",
+  "limitations": [
+    "Positive mean is matched before row normalization only.",
+    "Recentring and cell normalization do not preserve exact forecast quantiles.",
+    "Final row normalization can alter correlations and positive ranks.",
+    "Cell observations are not independent embryos.",
+    "Two observed times cannot identify whether quantile trends continue."
+  ],
+  "files": {
+    "hurdle_quantile": {
+      "path": "analysis/results/quantile_round5/hurdle_quantile_E10.5.h5ad",
+      "sha256": "1266b81feace6fc0fbe0fb120ce1ab7bf3cdbce5519cd2cd5e891b9cc7d778a8",
+      "bytes": 37479862
+    }
+  },
+  "diagnostics": {
+    "hurdle_quantile": {
+      "zero_support_bitwise_equal_B": true,
+      "zero_fraction": 0.877466733777296,
+      "base_cells_and_order_equal_B": true,
+      "B_bitwise_reproduction_all_shared_types": true,
+      "mean_absolute_change_vs_B": 0.0005655219429172575,
+      "max_absolute_change_vs_B": 1.0256295204162598,
+      "relative_top200_correlation_change_vs_B": 0.005255294076252372,
+      "sampled_variogram_MSE_vs_B_NOT_official_error": 1.5235526618084805e-08,
+      "inverse_log_sum_min_max": [
+        9999.999324727134,
+        10000.00046999836
+      ],
+      "max_log1p_expression": 6.96750020980835,
+      "official_evaluation": "not_submitted"
+    }
+  },
+  "type_parameters": [
+    {
+      "celltype": "AVC-CM",
+      "eligible_training_genes": 8821,
+      "shape_mapped_output_genes": 8820,
+      "quantile_crossings_repaired": 107,
+      "pre_normalization_mean_absolute_change_vs_B": 0.0009822814026847482,
+      "B_bitwise_reproduced": true,
+      "pre_normalization_positive_mean_max_abs_difference_vs_B": 3.2625700298108553e-07,
+      "post_normalization_positive_mean_max_abs_difference_vs_B": 0.003907322883605957
+    },
+    {
+      "celltype": "Blood",
+      "eligible_training_genes": 3790,
+      "shape_mapped_output_genes": 3790,
+      "quantile_crossings_repaired": 75,
+      "pre_normalization_mean_absolute_change_vs_B": 0.0006042192107997835,
+      "B_bitwise_reproduced": true,
+      "pre_normalization_positive_mean_max_abs_difference_vs_B": 3.0517578125e-07,
+      "post_normalization_positive_mean_max_abs_difference_vs_B": 0.014747381210327148
+    },
+    {
+      "celltype": "Foregut",
+      "eligible_training_genes": 10249,
+      "shape_mapped_output_genes": 10249,
+      "quantile_crossings_repaired": 107,
+      "pre_normalization_mean_absolute_change_vs_B": 0.0008165361941792071,
+      "B_bitwise_reproduced": true,
+      "pre_normalization_positive_mean_max_abs_difference_vs_B": 1.986821492513021e-07,
+      "post_normalization_positive_mean_max_abs_difference_vs_B": 0.010330438613891602
+    },
+    {
+      "celltype": "IFT-CM",
+      "eligible_training_genes": 10034,
+      "shape_mapped_output_genes": 10033,
+      "quantile_crossings_repaired": 270,
+      "pre_normalization_mean_absolute_change_vs_B": 0.001321002608165145,
+      "B_bitwise_reproduced": true,
+      "pre_normalization_positive_mean_max_abs_difference_vs_B": 2.1192762586805554e-07,
+      "post_normalization_positive_mean_max_abs_difference_vs_B": 0.02160334587097168
+    },
+    {
+      "celltype": "NCC",
+      "eligible_training_genes": 0,
+      "shape_mapped_output_genes": 0,
+      "quantile_crossings_repaired": 0,
+      "pre_normalization_mean_absolute_change_vs_B": 0.0,
+      "B_bitwise_reproduced": true,
+      "pre_normalization_positive_mean_max_abs_difference_vs_B": 0.0,
+      "post_normalization_positive_mean_max_abs_difference_vs_B": 0.0
+    },
+    {
+      "celltype": "OFT/RV-CM",
+      "eligible_training_genes": 11393,
+      "shape_mapped_output_genes": 11393,
+      "quantile_crossings_repaired": 95,
+      "pre_normalization_mean_absolute_change_vs_B": 0.0010711188660934567,
+      "B_bitwise_reproduced": true,
+      "pre_normalization_positive_mean_max_abs_difference_vs_B": 2.8277552405069043e-07,
+      "post_normalization_positive_mean_max_abs_difference_vs_B": 0.009151101112365723
+    },
+    {
+      "celltype": "Pericardium",
+      "eligible_training_genes": 9492,
+      "shape_mapped_output_genes": 9492,
+      "quantile_crossings_repaired": 107,
+      "pre_normalization_mean_absolute_change_vs_B": 0.001010736683383584,
+      "B_bitwise_reproduced": true,
+      "pre_normalization_positive_mean_max_abs_difference_vs_B": 2.4523053850446426e-07,
+      "post_normalization_positive_mean_max_abs_difference_vs_B": 0.01702880859375
+    },
+    {
+      "celltype": "SV-CM",
+      "eligible_training_genes": 7998,
+      "shape_mapped_output_genes": 7998,
+      "quantile_crossings_repaired": 6,
+      "pre_normalization_mean_absolute_change_vs_B": 0.0009765007998794317,
+      "B_bitwise_reproduced": true,
+      "pre_normalization_positive_mean_max_abs_difference_vs_B": 2.416188284854761e-07,
+      "post_normalization_positive_mean_max_abs_difference_vs_B": 0.007530927658081055
+    },
+    {
+      "celltype": "Surface Ectoderm",
+      "eligible_training_genes": 9082,
+      "shape_mapped_output_genes": 9081,
+      "quantile_crossings_repaired": 107,
+      "pre_normalization_mean_absolute_change_vs_B": 0.0008361795335076749,
+      "B_bitwise_reproduced": true,
+      "pre_normalization_positive_mean_max_abs_difference_vs_B": 2.5704503059387207e-07,
+      "post_normalization_positive_mean_max_abs_difference_vs_B": 0.008589774370193481
+    },
+    {
+      "celltype": "aSHF",
+      "eligible_training_genes": 10091,
+      "shape_mapped_output_genes": 10091,
+      "quantile_crossings_repaired": 157,
+      "pre_normalization_mean_absolute_change_vs_B": 0.0010166160063818097,
+      "B_bitwise_reproduced": true,
+      "pre_normalization_positive_mean_max_abs_difference_vs_B": 2.558638409870427e-07,
+      "post_normalization_positive_mean_max_abs_difference_vs_B": 0.011714696884155273
+    },
+    {
+      "celltype": "pSHF",
+      "eligible_training_genes": 10625,
+      "shape_mapped_output_genes": 10625,
+      "quantile_crossings_repaired": 215,
+      "pre_normalization_mean_absolute_change_vs_B": 0.0011007036082446575,
+      "B_bitwise_reproduced": true,
+      "pre_normalization_positive_mean_max_abs_difference_vs_B": 1.7973092886117788e-07,
+      "post_normalization_positive_mean_max_abs_difference_vs_B": 0.011401772499084473
+    }
+  ],
+  "script_sha256": "47c88017ddbc3f81311053ee72b9e2f36aca963137216a7068bb35422b1bc8fe",
+  "input_sha256": {
+    "data/raw/T1/E8.5_RNA.h5ad": "8eab2d0ccaa89f92861b09816b76b6a731b8ed6b5995e4af196d9ed8ff76e504",
+    "data/raw/T1/E9.5_RNA.h5ad": "0296e0043842f944a663f3c11ac1542d1bbee733c1cd657bd56f75af65958361",
+    "analysis/results/initial_model/copy_last_E10.5.h5ad": "5d509d7d2b281207931e2314a905d41f02fc750173dbf250fd7e7913e04b4e4d",
+    "analysis/results/hurdle_round3/hurdle_knn_E10.5.h5ad": "aa00ddea4e6739a0810a67982262b21c2e60c05ff2d4a8330ed285d7b2a3d219",
+    "analysis/results/data_patterns/gene_patterns.npz": "8d7c98b1a9332a4139be383b10654c957ee7d18780684ca4ff0c9287a28f1652",
+    "analysis/results/data_patterns/training_patterns.json": "9b393932e3f09914c537328c7e443e870f861f06d94fad73c24ee2435d7562bb",
+    "analysis/results/update_round2/fit_parameters.npz": "c380619ab69643ca021b508821c84a903a43758d074ba3a52204f35dd0fe3769"
+  }
+}

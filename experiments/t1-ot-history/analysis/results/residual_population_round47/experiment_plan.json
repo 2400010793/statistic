@@ -1,0 +1,16 @@
+{
+  "scope": "Five reused historical folds, no API, no future labels.",
+  "question": "Does the old model retain systematic pooled mean error orthogonal to its already-corrected global axis?",
+  "architecture": "Start scored-best round40 predictions. Within its49D guard estimate residual = horizon*training EB historical mean change minus actual paired predicted-source mean displacement. Projected sampling-noise energy shrinks residual length. Release only this residual direction, freeze its48 orthogonal coordinates AND original successful global axis. Apply half residual using unchanged bounded decoder.",
+  "arms": [
+    "residual_calibration",
+    "zero_history (mechanism ablation only)"
+  ],
+  "fixed": {
+    "missing_fraction": 0.5,
+    "historical_horizon": 1.0,
+    "future_horizon": 0.5
+  },
+  "gate": "Versus scored best: DE mean gain>=.01 with4/5wins OR MMD mean reduction>=5% with4/5wins; DE/direction losses<=.005; MMD,variogram,meanRMSE<=1.01x. Added-component same-stage motion/raw mean difference<=.25 each of3 replicas. Also inspect type harm and parameter stability before recommendation.",
+  "limits": "Uses unlabeled source queries and their model predictions to estimate realized model movement (transductive distribution calibration). No held-out target expression enters fitting. Shrinkage variance is approximate; training/reference dependence and embryo batch uncertainty are not identified. Historical mean includes mixture changes; no claim of true lineage."
+}

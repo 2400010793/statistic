@@ -1,0 +1,164 @@
+{
+  "seed": 20261115,
+  "round": 3,
+  "target": "E10.5",
+  "scope": "Two candidates fixed before round-3 scores; uses released T1 training only.",
+  "models": {
+    "positive_ridge": {
+      "architecture": "Type-specific positive-mean log drift; fixed zero support; ridge reliability shrinkage; row inverse-log total 10000; fixed composition"
+    },
+    "hurdle_knn": {
+      "architecture": "Type-specific logit-detection and log-positive-mean ridge drift; PCA20 K15 neighbor-ranked activation; row inverse-log total 10000; fixed composition"
+    }
+  },
+  "type_shrinkage": "lambda_type = 0.5 * max(0,split_delta_correlation_median) * min(n0,n1)/(min(n0,n1)+100)",
+  "positive_shrinkage": "lambda_positive_gene = lambda_type * min(npositive0,npositive1)/(min(npositive0,npositive1)+20)",
+  "eligibility": "Both-stage detection >= 1% and both positive counts >= 5. Otherwise zero drift.",
+  "detection_smoothing": "Jeffreys p=(npositive+0.5)/(n+1); apply logit drift to smoothed bootstrap detection",
+  "positive_drift": "log(a1/a0), where a is mean of supplied log1p expression among positive cells",
+  "loss": "For either transformed moment, minimize (v-delta)^2 + alpha*v^2; alpha=1/lambda-1 gives v=lambda*delta. Zero lambda fixes v=0.",
+  "synthesis": "Keep source positives; deactivate smallest expressions; activate zeros ranked by 15 nearest same-type E9.5 neighbors in prior training-only PCA20. Exclude source itself. Initialize new values from neighbors conditional positive mean; fallback full E9.5 positive mean. Match positive moment before row renormalization.",
+  "postprocess": "Changed shared-type rows only: expm1, rescale to sum 10000, log1p. This preserves zeros but alters exact fitted moments.",
+  "composition": "Same rows and proportions as earlier 2000-cell bootstrap; unshared types unchanged.",
+  "limitations": [
+    "Two timepoints cannot validate continuation of trends.",
+    "Cell split correlation is descriptive stability, not embryo-level replication.",
+    "Neighbor activation is a heuristic, not guaranteed to preserve gene dependence.",
+    "Integer activation counts are quantized at the submitted type sample size.",
+    "Both models change shrinkage, scale transform and normalization versus old ridge; their mutual difference isolates support adaptation."
+  ],
+  "files": {
+    "positive_ridge": {
+      "path": "analysis/results/hurdle_round3/positive_ridge_E10.5.h5ad",
+      "sha256": "9fcdef10447236d6f04d925aebd9dd9900611893822a451de527b73d856b994d",
+      "bytes": 37340833
+    },
+    "hurdle_knn": {
+      "path": "analysis/results/hurdle_round3/hurdle_knn_E10.5.h5ad",
+      "sha256": "aa00ddea4e6739a0810a67982262b21c2e60c05ff2d4a8330ed285d7b2a3d219",
+      "bytes": 37474455
+    }
+  },
+  "diagnostics": {
+    "positive_ridge": {
+      "zero_fraction": 0.8770843890351556,
+      "activated_fraction_all_entries": 0.0,
+      "deactivated_fraction_all_entries": 0.0,
+      "mean_absolute_change": 0.001563693629577756,
+      "inverse_log_sum_min_max": [
+        9999.999324727134,
+        10000.00046999836
+      ],
+      "top200_covariance_relative_change": 0.06911105266528883,
+      "top200_correlation_relative_change": 0.05007179237276451
+    },
+    "hurdle_knn": {
+      "zero_fraction": 0.877466733777296,
+      "activated_fraction_all_entries": 0.0016779928759485829,
+      "deactivated_fraction_all_entries": 0.002060337618088896,
+      "mean_absolute_change": 0.004755081608891487,
+      "inverse_log_sum_min_max": [
+        9999.999324727134,
+        10000.00046999836
+      ],
+      "top200_covariance_relative_change": 0.10543262477863734,
+      "top200_correlation_relative_change": 0.09208502676788341
+    }
+  },
+  "type_parameters": [
+    {
+      "celltype": "AVC-CM",
+      "n_output": 38,
+      "lambda_type": 0.3340376084399225,
+      "eligible_genes": 13368,
+      "activated_entries": 2996,
+      "deactivated_entries": 3230
+    },
+    {
+      "celltype": "Blood",
+      "n_output": 25,
+      "lambda_type": 0.2584452852492093,
+      "eligible_genes": 9916,
+      "activated_entries": 196,
+      "deactivated_entries": 3564
+    },
+    {
+      "celltype": "Foregut",
+      "n_output": 102,
+      "lambda_type": 0.40290668613915376,
+      "eligible_genes": 13317,
+      "activated_entries": 6567,
+      "deactivated_entries": 10087
+    },
+    {
+      "celltype": "IFT-CM",
+      "n_output": 81,
+      "lambda_type": 0.40796053127222337,
+      "eligible_genes": 13342,
+      "activated_entries": 17320,
+      "deactivated_entries": 3513
+    },
+    {
+      "celltype": "NCC",
+      "n_output": 6,
+      "lambda_type": 0.11522614046313144,
+      "eligible_genes": 9067,
+      "activated_entries": 24,
+      "deactivated_entries": 3
+    },
+    {
+      "celltype": "OFT/RV-CM",
+      "n_output": 215,
+      "lambda_type": 0.4412687085032365,
+      "eligible_genes": 13809,
+      "activated_entries": 28682,
+      "deactivated_entries": 25366
+    },
+    {
+      "celltype": "Pericardium",
+      "n_output": 105,
+      "lambda_type": 0.41144806138131773,
+      "eligible_genes": 12889,
+      "activated_entries": 5629,
+      "deactivated_entries": 20504
+    },
+    {
+      "celltype": "SV-CM",
+      "n_output": 149,
+      "lambda_type": 0.3557706179446364,
+      "eligible_genes": 12616,
+      "activated_entries": 10861,
+      "deactivated_entries": 27909
+    },
+    {
+      "celltype": "Surface Ectoderm",
+      "n_output": 65,
+      "lambda_type": 0.3662068740588561,
+      "eligible_genes": 13254,
+      "activated_entries": 3118,
+      "deactivated_entries": 8551
+    },
+    {
+      "celltype": "aSHF",
+      "n_output": 123,
+      "lambda_type": 0.4185861190093328,
+      "eligible_genes": 13117,
+      "activated_entries": 7777,
+      "deactivated_entries": 25284
+    },
+    {
+      "celltype": "pSHF",
+      "n_output": 130,
+      "lambda_type": 0.4348710949824746,
+      "eligible_genes": 12906,
+      "activated_entries": 25178,
+      "deactivated_entries": 5025
+    }
+  ],
+  "script_sha256": "b0f0ced58c3825fff1a81ac0cc7a268e11270c697e13b558adadfb9334b556fa",
+  "input_sha256": {
+    "analysis/results/initial_model/copy_last_E10.5.h5ad": "5d509d7d2b281207931e2314a905d41f02fc750173dbf250fd7e7913e04b4e4d",
+    "analysis/results/data_patterns/gene_patterns.npz": "8d7c98b1a9332a4139be383b10654c957ee7d18780684ca4ff0c9287a28f1652",
+    "analysis/results/update_round2/fit_parameters.npz": "c380619ab69643ca021b508821c84a903a43758d074ba3a52204f35dd0fe3769"
+  }
+}

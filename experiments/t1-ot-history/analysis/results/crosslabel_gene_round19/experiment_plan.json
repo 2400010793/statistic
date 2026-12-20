@@ -1,0 +1,11 @@
+{
+  "question": "Does PCA-only decoding of cross-label motion align with observed full-gene stage changes?",
+  "scope": "Post-score exploratory diagnostic using only released E8.5/E9.5 and saved predictions. No causal attribution of aggregate score to individual genes or types.",
+  "comparisons": "For each expert use its saved early/late anchor cells to calculate full-gene historical mean change; compare with projected change, final decoded mean change, and six training-half estimates saved in round18.",
+  "limits": [
+    "Historical subtype differences may not continue in the future.",
+    "PCA and compatible groups are exploratory and shared.",
+    "Six half-fits are not six independent biological replicates.",
+    "Official metrics are aggregate; do not infer which group caused the score decrease."
+  ]
+}

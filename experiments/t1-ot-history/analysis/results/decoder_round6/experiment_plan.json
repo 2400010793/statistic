@@ -1,0 +1,49 @@
+{
+  "seed": 20261115,
+  "round": 6,
+  "target": "E10.5",
+  "models": {
+    "neural_ot_decode": {
+      "architecture": "Frozen neural OT forecast and donor support; PCA20 log-count tilt decoder with smooth bounded gains, expression trust penalty and exact row normalization"
+    }
+  },
+  "paired_comparator": "architecture_round4/neural_ot_E10.5.h5ad",
+  "fixed_components": [
+    "neural weights",
+    "PCA20 representation",
+    "future latent states",
+    "source cell indices and order",
+    "cell composition",
+    "donor indices",
+    "zero support"
+  ],
+  "objective": "0.5*||V*x(theta)-z_future||^2 + 0.5*0.1*||x(theta)-x_old||^2",
+  "parameterization": "On old positive support: u=log(2)*tanh(V_positive.T@theta/log(2)); c=10000*softmax(log(expm1(x_old))+u); x=log1p(c). Zeros remain exactly zero.",
+  "regularization": 0.1,
+  "pre_normalization_gain_bounds": [
+    0.5,
+    2.0
+  ],
+  "post_normalization_gain_bounds_relative_normalized_old": [
+    0.25,
+    4.0
+  ],
+  "optimizer": {
+    "method": "L-BFGS-B",
+    "maxiter": 100,
+    "ftol": 1e-10,
+    "gtol": 1e-06,
+    "maxls": 30
+  },
+  "initialization": "theta=0; explicit no-motion identity branch; keep old expression if float32 candidate fails objective improvement or target-distance improvement",
+  "selection": "One parameter setting fixed before computation. No hyperparameter sweep and no new scored submission.",
+  "scope": "Internal decoder consistency, not E10.5 forecast accuracy. No validation ground truth accessed.",
+  "limitations": [
+    "The neural future target can be wrong even if decoding is accurate.",
+    "Fixed positive support cannot express newly activated genes.",
+    "Only same-name shared types are changed; other types remain unchanged.",
+    "Global PCA20 does not capture all biological variation.",
+    "Nonconvex optimization can stop before convergence; accepted solutions are checked against their starting objective.",
+    "Joint gene dependence can change although zero support is fixed."
+  ]
+}

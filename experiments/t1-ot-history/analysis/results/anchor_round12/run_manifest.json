@@ -1,0 +1,832 @@
+{
+  "seed": 20261116,
+  "round": 12,
+  "scope": "Offline diagnostic; no submission, format API or held-out truth.",
+  "target_families": {
+    "fixed": "gaussian_round9",
+    "adaptive": "gaussian_round10"
+  },
+  "arms": [
+    "legacy_neural_anchor",
+    "raw_E9_donor",
+    "raw_E9_source"
+  ],
+  "fixed": [
+    "source indices and order",
+    "cell composition",
+    "PCA20",
+    "each Gaussian future target",
+    "decoder loss and solver"
+  ],
+  "comparison": "Legacy -> raw donor removes the inherited neural expression pre-correction, preserving donor identity and zeros. Raw donor -> source changes donor identity and support, with no neural pre-correction in either.",
+  "decoder": "Same .1 expression trust penalty and bounded log-count tilt; optimize each unique source once, no parameter search.",
+  "diagnostics": {
+    "fixed": {
+      "legacy_neural_anchor": {
+        "geometry": {
+          "n_shared_rows": 1044,
+          "decoder_error_norm": {
+            "mean": 0.9225163640420884,
+            "median": 0.8248263095959848,
+            "p10": 0.47379928060614407,
+            "p90": 1.4571039239946015
+          },
+          "decoder_error_over_wanted_motion": {
+            "mean": 0.2067190454532787,
+            "median": 0.17785455126123234,
+            "p10": 0.119802807953647,
+            "p90": 0.32716864212543667
+          },
+          "direction_cosine": {
+            "mean": 0.9781775550420759,
+            "median": 0.9871064639230475,
+            "p10": 0.9479541570299842,
+            "p90": 0.9991420785976105
+          },
+          "opposite_motion_fraction": 0.0,
+          "fraction_closer_than_original": 1.0
+        },
+        "mean_initial_target_distance": 4.67018650381512,
+        "mean_L2_change_from_anchor_shared": 5.5087175369262695,
+        "mean_L2_change_from_source_shared": 40.48465169511118,
+        "mean_abs_change_from_source_all": 0.04129277269903046,
+        "mean_orthogonal_change_norm_shared": 39.84011848056961,
+        "orthogonal_fraction_squared_change_shared": 0.9916407090894485,
+        "changed_zero_positions_vs_source": 2545624,
+        "zero_fraction": 0.8797148830726343,
+        "top200_correlation_relative_change_vs_source": 0.09936561570883212,
+        "variogram_MSE_vs_source_NOT_target_error": 6.642805965384468e-05,
+        "mean_near_bound_positive_fraction": 0.001892928473158988,
+        "converged": 979,
+        "accepted": 979,
+        "n_unique_shared": 979,
+        "inverse_log_sum_min_max": [
+          9999.999324727134,
+          10000.000428975809
+        ],
+        "max_reproduction_difference": 0.0
+      },
+      "raw_E9_donor": {
+        "geometry": {
+          "n_shared_rows": 1044,
+          "decoder_error_norm": {
+            "mean": 1.2204624295534505,
+            "median": 1.0953597568974813,
+            "p10": 0.6169258716179702,
+            "p90": 1.9085329509546631
+          },
+          "decoder_error_over_wanted_motion": {
+            "mean": 0.2722755602686995,
+            "median": 0.2379098422752281,
+            "p10": 0.15845085538271256,
+            "p90": 0.4284454933385693
+          },
+          "direction_cosine": {
+            "mean": 0.9621133279781195,
+            "median": 0.9752338526965936,
+            "p10": 0.9095835219492518,
+            "p90": 0.9994029262176611
+          },
+          "opposite_motion_fraction": 0.0,
+          "fraction_closer_than_original": 0.9980842911877394
+        },
+        "mean_initial_target_distance": 6.195998620539779,
+        "mean_L2_change_from_anchor_shared": 7.190063953399658,
+        "mean_L2_change_from_source_shared": 40.47099591429126,
+        "mean_abs_change_from_source_all": 0.04132184685658371,
+        "mean_orthogonal_change_norm_shared": 39.86208241804345,
+        "orthogonal_fraction_squared_change_shared": 0.9919799601623241,
+        "changed_zero_positions_vs_source": 2545624,
+        "zero_fraction": 0.8797148830726343,
+        "top200_correlation_relative_change_vs_source": 0.0951646751645004,
+        "variogram_MSE_vs_source_NOT_target_error": 6.408090121112764e-05,
+        "mean_near_bound_positive_fraction": 0.0055862896950119294,
+        "converged": 979,
+        "accepted": 979,
+        "n_unique_shared": 979,
+        "inverse_log_sum_min_max": [
+          9999.999324727134,
+          10000.000428975809
+        ]
+      },
+      "raw_E9_source": {
+        "geometry": {
+          "n_shared_rows": 1044,
+          "decoder_error_norm": {
+            "mean": 0.8177852416495918,
+            "median": 0.7428642924854447,
+            "p10": 0.48589880482162295,
+            "p90": 1.2286999096929467
+          },
+          "decoder_error_over_wanted_motion": {
+            "mean": 0.1762892901738544,
+            "median": 0.1691030295031255,
+            "p10": 0.14227719155701082,
+            "p90": 0.21631290704392062
+          },
+          "direction_cosine": {
+            "mean": 0.9986498141527674,
+            "median": 0.9990619169510336,
+            "p10": 0.9973224143404306,
+            "p90": 0.9996896426776174
+          },
+          "opposite_motion_fraction": 0.0,
+          "fraction_closer_than_original": 1.0
+        },
+        "mean_initial_target_distance": 4.550756656887688,
+        "mean_L2_change_from_anchor_shared": 5.241142749786377,
+        "mean_L2_change_from_source_shared": 5.241142722152469,
+        "mean_abs_change_from_source_all": 0.003348392207973399,
+        "mean_orthogonal_change_norm_shared": 3.6237898185098127,
+        "orthogonal_fraction_squared_change_shared": 0.49183596280959396,
+        "changed_zero_positions_vs_source": 0,
+        "zero_fraction": 0.879081028341335,
+        "top200_correlation_relative_change_vs_source": 0.08045601477185517,
+        "variogram_MSE_vs_source_NOT_target_error": 2.4779181330814026e-05,
+        "mean_near_bound_positive_fraction": 0.0014340507044984495,
+        "converged": 979,
+        "accepted": 979,
+        "n_unique_shared": 979,
+        "inverse_log_sum_min_max": [
+          9999.999324727134,
+          10000.000428975809
+        ]
+      }
+    },
+    "adaptive": {
+      "legacy_neural_anchor": {
+        "geometry": {
+          "n_shared_rows": 1044,
+          "decoder_error_norm": {
+            "mean": 0.9196072623750169,
+            "median": 0.8250234560878675,
+            "p10": 0.47241540973119334,
+            "p90": 1.4465776585464192
+          },
+          "decoder_error_over_wanted_motion": {
+            "mean": 0.20653641481165028,
+            "median": 0.1773761715434209,
+            "p10": 0.11985970928712089,
+            "p90": 0.32716185855174895
+          },
+          "direction_cosine": {
+            "mean": 0.9782854319278788,
+            "median": 0.9872066558221246,
+            "p10": 0.9476802773227877,
+            "p90": 0.9991531446831542
+          },
+          "opposite_motion_fraction": 0.0,
+          "fraction_closer_than_original": 1.0
+        },
+        "mean_initial_target_distance": 4.661465505151213,
+        "mean_L2_change_from_anchor_shared": 5.498223781585693,
+        "mean_L2_change_from_source_shared": 40.481269308403725,
+        "mean_abs_change_from_source_all": 0.041290761296186855,
+        "mean_orthogonal_change_norm_shared": 39.83857188465396,
+        "orthogonal_fraction_squared_change_shared": 0.9916798723545753,
+        "changed_zero_positions_vs_source": 2545624,
+        "zero_fraction": 0.8797148830726343,
+        "top200_correlation_relative_change_vs_source": 0.0996062877691631,
+        "variogram_MSE_vs_source_NOT_target_error": 6.645778921665624e-05,
+        "mean_near_bound_positive_fraction": 0.0018412938429674956,
+        "converged": 979,
+        "accepted": 979,
+        "n_unique_shared": 979,
+        "inverse_log_sum_min_max": [
+          9999.999324727134,
+          10000.000428975809
+        ],
+        "max_reproduction_difference": 0.0
+      },
+      "raw_E9_donor": {
+        "geometry": {
+          "n_shared_rows": 1044,
+          "decoder_error_norm": {
+            "mean": 1.216240100218674,
+            "median": 1.0992382099457552,
+            "p10": 0.618831374700233,
+            "p90": 1.8873066912711323
+          },
+          "decoder_error_over_wanted_motion": {
+            "mean": 0.27195581918310296,
+            "median": 0.23690036622376417,
+            "p10": 0.15808858295560752,
+            "p90": 0.42744608941011186
+          },
+          "direction_cosine": {
+            "mean": 0.9622745688399299,
+            "median": 0.9753173299506054,
+            "p10": 0.9113465187943619,
+            "p90": 0.9994296641715843
+          },
+          "opposite_motion_fraction": 0.0,
+          "fraction_closer_than_original": 0.9980842911877394
+        },
+        "mean_initial_target_distance": 6.1829231473112864,
+        "mean_L2_change_from_anchor_shared": 7.175485610961914,
+        "mean_L2_change_from_source_shared": 40.46753727378754,
+        "mean_abs_change_from_source_all": 0.04131964995158666,
+        "mean_orthogonal_change_norm_shared": 39.86020121201529,
+        "orthogonal_fraction_squared_change_shared": 0.9920113624435252,
+        "changed_zero_positions_vs_source": 2545624,
+        "zero_fraction": 0.8797148830726343,
+        "top200_correlation_relative_change_vs_source": 0.09541612166543767,
+        "variogram_MSE_vs_source_NOT_target_error": 6.411980575649068e-05,
+        "mean_near_bound_positive_fraction": 0.0054713929721564416,
+        "converged": 979,
+        "accepted": 979,
+        "n_unique_shared": 979,
+        "inverse_log_sum_min_max": [
+          9999.999324727134,
+          10000.000428975809
+        ]
+      },
+      "raw_E9_source": {
+        "geometry": {
+          "n_shared_rows": 1044,
+          "decoder_error_norm": {
+            "mean": 0.8158667898734375,
+            "median": 0.744196714900544,
+            "p10": 0.484205160034222,
+            "p90": 1.2200416073231286
+          },
+          "decoder_error_over_wanted_motion": {
+            "mean": 0.17641084820255976,
+            "median": 0.1695980103357376,
+            "p10": 0.14211855645898028,
+            "p90": 0.21640052918749106
+          },
+          "direction_cosine": {
+            "mean": 0.9986409650694373,
+            "median": 0.99908004642975,
+            "p10": 0.9973596935924526,
+            "p90": 0.9996894075282535
+          },
+          "opposite_motion_fraction": 0.0,
+          "fraction_closer_than_original": 1.0
+        },
+        "mean_initial_target_distance": 4.540695446524153,
+        "mean_L2_change_from_anchor_shared": 5.230700492858887,
+        "mean_L2_change_from_source_shared": 5.23070045427919,
+        "mean_abs_change_from_source_all": 0.003340866246020783,
+        "mean_orthogonal_change_norm_shared": 3.6174124293075254,
+        "orthogonal_fraction_squared_change_shared": 0.49158660804373333,
+        "changed_zero_positions_vs_source": 0,
+        "zero_fraction": 0.879081028341335,
+        "top200_correlation_relative_change_vs_source": 0.0807851431910877,
+        "variogram_MSE_vs_source_NOT_target_error": 2.478762144164648e-05,
+        "mean_near_bound_positive_fraction": 0.001409955764394564,
+        "converged": 979,
+        "accepted": 979,
+        "n_unique_shared": 979,
+        "inverse_log_sum_min_max": [
+          9999.999324727134,
+          10000.000428975809
+        ]
+      }
+    }
+  },
+  "interpretation": "Smaller distance to an anchor or smaller distribution change does not establish better future prediction. Different anchors can introduce a conservative bias.",
+  "limitations": [
+    "These future targets are unvalidated predictions.",
+    "Frozen positive support may miss true activations.",
+    "Fixed and adaptive targets are separate paired comparisons; target residuals are not comparable accuracy measures across targets.",
+    "No new-seed official replication or population-size change."
+  ],
+  "models": {
+    "gaussian_fixed_donor": {
+      "architecture": "Frozen fixed Gaussian target with raw_E9_donor anchor; unchanged constrained decoder"
+    },
+    "gaussian_fixed_source": {
+      "architecture": "Frozen fixed Gaussian target with raw_E9_source anchor; unchanged constrained decoder"
+    },
+    "gaussian_adaptive_donor": {
+      "architecture": "Frozen adaptive Gaussian target with raw_E9_donor anchor; unchanged constrained decoder"
+    },
+    "gaussian_adaptive_source": {
+      "architecture": "Frozen adaptive Gaussian target with raw_E9_source anchor; unchanged constrained decoder"
+    }
+  },
+  "files": {
+    "gaussian_fixed_donor": {
+      "path": "analysis/results/anchor_round12/gaussian_fixed_donor_E10.5.h5ad",
+      "sha256": "dca014f4f3d1ece91f0ebcf10c999e062e8c26efcec48e1570b42f88af39d166",
+      "bytes": 37167536
+    },
+    "gaussian_fixed_source": {
+      "path": "analysis/results/anchor_round12/gaussian_fixed_source_E10.5.h5ad",
+      "sha256": "c6c665a3ba03026b218c5842acae78f82ecb066c684ab966f4edecafba1d01c1",
+      "bytes": 37271496
+    },
+    "gaussian_adaptive_donor": {
+      "path": "analysis/results/anchor_round12/gaussian_adaptive_donor_E10.5.h5ad",
+      "sha256": "3d0ea48a1374dca6973a8c80008ea7be13a49efa4039db61e0298a9cef6156ef",
+      "bytes": 37167820
+    },
+    "gaussian_adaptive_source": {
+      "path": "analysis/results/anchor_round12/gaussian_adaptive_source_E10.5.h5ad",
+      "sha256": "79baa69155a75fd33fa9ec7c07b3489ed9e2bb6e42756393d48b268330e6179b",
+      "bytes": 37272044
+    }
+  },
+  "by_type": {
+    "fixed": {
+      "legacy_neural_anchor": [
+        {
+          "celltype": "AVC-CM",
+          "n": 44,
+          "mean_target_error": 0.5454221468767199,
+          "mean_change_from_source": 28.230730879502776,
+          "median_direction_cosine": 0.9860997373680472
+        },
+        {
+          "celltype": "Blood",
+          "n": 36,
+          "mean_target_error": 1.182510533235437,
+          "mean_change_from_source": 56.18620676904626,
+          "median_direction_cosine": 0.9591117441639067
+        },
+        {
+          "celltype": "Foregut",
+          "n": 81,
+          "mean_target_error": 0.7863129737558161,
+          "mean_change_from_source": 40.171114930321174,
+          "median_direction_cosine": 0.9560631261605285
+        },
+        {
+          "celltype": "IFT-CM",
+          "n": 100,
+          "mean_target_error": 0.8384549378976834,
+          "mean_change_from_source": 32.59326558707954,
+          "median_direction_cosine": 0.9898507178411421
+        },
+        {
+          "celltype": "NCC",
+          "n": 11,
+          "mean_target_error": 0.8037882982522507,
+          "mean_change_from_source": 39.00937991739206,
+          "median_direction_cosine": 0.9801536695844161
+        },
+        {
+          "celltype": "OFT/RV-CM",
+          "n": 208,
+          "mean_target_error": 0.7041763886651456,
+          "mean_change_from_source": 39.05322779277883,
+          "median_direction_cosine": 0.989165624224768
+        },
+        {
+          "celltype": "Pericardium",
+          "n": 92,
+          "mean_target_error": 1.1792983088692948,
+          "mean_change_from_source": 46.59648500954457,
+          "median_direction_cosine": 0.9837897886522489
+        },
+        {
+          "celltype": "SV-CM",
+          "n": 152,
+          "mean_target_error": 1.2156263554383802,
+          "mean_change_from_source": 45.130960940963234,
+          "median_direction_cosine": 0.9898852371890277
+        },
+        {
+          "celltype": "Surface Ectoderm",
+          "n": 74,
+          "mean_target_error": 0.869346306013536,
+          "mean_change_from_source": 39.7094272314618,
+          "median_direction_cosine": 0.9742991844484465
+        },
+        {
+          "celltype": "aSHF",
+          "n": 120,
+          "mean_target_error": 1.051152855718547,
+          "mean_change_from_source": 41.189169793010954,
+          "median_direction_cosine": 0.9875195208946911
+        },
+        {
+          "celltype": "pSHF",
+          "n": 126,
+          "mean_target_error": 0.8726214749201431,
+          "mean_change_from_source": 38.950624325912806,
+          "median_direction_cosine": 0.9855649208207683
+        }
+      ],
+      "raw_E9_donor": [
+        {
+          "celltype": "AVC-CM",
+          "n": 44,
+          "mean_target_error": 0.7451737178709003,
+          "mean_change_from_source": 28.188540611691852,
+          "median_direction_cosine": 0.9719205782230056
+        },
+        {
+          "celltype": "Blood",
+          "n": 36,
+          "mean_target_error": 1.3851473628760362,
+          "mean_change_from_source": 56.17735933750785,
+          "median_direction_cosine": 0.9443758520717573
+        },
+        {
+          "celltype": "Foregut",
+          "n": 81,
+          "mean_target_error": 1.0288624476800596,
+          "mean_change_from_source": 40.15043786771249,
+          "median_direction_cosine": 0.9247358769658282
+        },
+        {
+          "celltype": "IFT-CM",
+          "n": 100,
+          "mean_target_error": 1.0577978843440932,
+          "mean_change_from_source": 32.55132782254512,
+          "median_direction_cosine": 0.9803611903527742
+        },
+        {
+          "celltype": "NCC",
+          "n": 11,
+          "mean_target_error": 1.0750201350078894,
+          "mean_change_from_source": 38.9409839283531,
+          "median_direction_cosine": 0.9653288930646022
+        },
+        {
+          "celltype": "OFT/RV-CM",
+          "n": 208,
+          "mean_target_error": 0.9247146558216597,
+          "mean_change_from_source": 39.05265635083985,
+          "median_direction_cosine": 0.9801071271646049
+        },
+        {
+          "celltype": "Pericardium",
+          "n": 92,
+          "mean_target_error": 1.5636833621346253,
+          "mean_change_from_source": 46.593854434159084,
+          "median_direction_cosine": 0.9693365995658919
+        },
+        {
+          "celltype": "SV-CM",
+          "n": 152,
+          "mean_target_error": 1.661843633669135,
+          "mean_change_from_source": 45.155557748412605,
+          "median_direction_cosine": 0.9808717839429393
+        },
+        {
+          "celltype": "Surface Ectoderm",
+          "n": 74,
+          "mean_target_error": 1.1461155197747779,
+          "mean_change_from_source": 39.687896875384226,
+          "median_direction_cosine": 0.9513585339512984
+        },
+        {
+          "celltype": "aSHF",
+          "n": 120,
+          "mean_target_error": 1.4122522024734931,
+          "mean_change_from_source": 41.15663755352569,
+          "median_direction_cosine": 0.9752120861773894
+        },
+        {
+          "celltype": "pSHF",
+          "n": 126,
+          "mean_target_error": 1.1705110858508931,
+          "mean_change_from_source": 38.92410441925939,
+          "median_direction_cosine": 0.9725311597358797
+        }
+      ],
+      "raw_E9_source": [
+        {
+          "celltype": "AVC-CM",
+          "n": 44,
+          "mean_target_error": 0.44240239249336477,
+          "mean_change_from_source": 3.3852174612555554,
+          "median_direction_cosine": 0.9994371366054348
+        },
+        {
+          "celltype": "Blood",
+          "n": 36,
+          "mean_target_error": 0.797831326964782,
+          "mean_change_from_source": 4.7698455422330674,
+          "median_direction_cosine": 0.9980816174866955
+        },
+        {
+          "celltype": "Foregut",
+          "n": 81,
+          "mean_target_error": 0.44877723798291985,
+          "mean_change_from_source": 3.060297500150839,
+          "median_direction_cosine": 0.9991884404434124
+        },
+        {
+          "celltype": "IFT-CM",
+          "n": 100,
+          "mean_target_error": 0.8361133848052741,
+          "mean_change_from_source": 5.252963866702198,
+          "median_direction_cosine": 0.9976652681182251
+        },
+        {
+          "celltype": "NCC",
+          "n": 11,
+          "mean_target_error": 0.6553030943914002,
+          "mean_change_from_source": 4.885346524868184,
+          "median_direction_cosine": 0.9996198006234204
+        },
+        {
+          "celltype": "OFT/RV-CM",
+          "n": 208,
+          "mean_target_error": 0.6523454595127317,
+          "mean_change_from_source": 4.628676132119553,
+          "median_direction_cosine": 0.9991824427830776
+        },
+        {
+          "celltype": "Pericardium",
+          "n": 92,
+          "mean_target_error": 1.0338726018040767,
+          "mean_change_from_source": 6.312120857146927,
+          "median_direction_cosine": 0.9989491891312732
+        },
+        {
+          "celltype": "SV-CM",
+          "n": 152,
+          "mean_target_error": 1.2826960784829073,
+          "mean_change_from_source": 7.22532059490635,
+          "median_direction_cosine": 0.9991109377007059
+        },
+        {
+          "celltype": "Surface Ectoderm",
+          "n": 74,
+          "mean_target_error": 0.6210112582764437,
+          "mean_change_from_source": 4.1861112435758185,
+          "median_direction_cosine": 0.9990342377836872
+        },
+        {
+          "celltype": "aSHF",
+          "n": 120,
+          "mean_target_error": 0.9418951997185708,
+          "mean_change_from_source": 6.059727190591208,
+          "median_direction_cosine": 0.999113182799336
+        },
+        {
+          "celltype": "pSHF",
+          "n": 126,
+          "mean_target_error": 0.743280432488682,
+          "mean_change_from_source": 5.1230295118718345,
+          "median_direction_cosine": 0.9991463621753198
+        }
+      ]
+    },
+    "adaptive": {
+      "legacy_neural_anchor": [
+        {
+          "celltype": "AVC-CM",
+          "n": 44,
+          "mean_target_error": 0.5477803862760678,
+          "mean_change_from_source": 28.253423269667625,
+          "median_direction_cosine": 0.9864313998663525
+        },
+        {
+          "celltype": "Blood",
+          "n": 36,
+          "mean_target_error": 1.1592744829302088,
+          "mean_change_from_source": 56.18653777034038,
+          "median_direction_cosine": 0.9598523775674985
+        },
+        {
+          "celltype": "Foregut",
+          "n": 81,
+          "mean_target_error": 0.785252735858886,
+          "mean_change_from_source": 40.17620098813462,
+          "median_direction_cosine": 0.9564773457267789
+        },
+        {
+          "celltype": "IFT-CM",
+          "n": 100,
+          "mean_target_error": 0.8503534622210047,
+          "mean_change_from_source": 32.59745134227572,
+          "median_direction_cosine": 0.9897608212206473
+        },
+        {
+          "celltype": "NCC",
+          "n": 11,
+          "mean_target_error": 0.7793899297571841,
+          "mean_change_from_source": 38.929534838160606,
+          "median_direction_cosine": 0.9811912833941353
+        },
+        {
+          "celltype": "OFT/RV-CM",
+          "n": 208,
+          "mean_target_error": 0.7070007364243751,
+          "mean_change_from_source": 39.043547958234505,
+          "median_direction_cosine": 0.98925987563532
+        },
+        {
+          "celltype": "Pericardium",
+          "n": 92,
+          "mean_target_error": 1.1745386923150014,
+          "mean_change_from_source": 46.55860821557872,
+          "median_direction_cosine": 0.9833086821396217
+        },
+        {
+          "celltype": "SV-CM",
+          "n": 152,
+          "mean_target_error": 1.2015115277633903,
+          "mean_change_from_source": 45.153427763422776,
+          "median_direction_cosine": 0.9904217355503317
+        },
+        {
+          "celltype": "Surface Ectoderm",
+          "n": 74,
+          "mean_target_error": 0.8635164914527804,
+          "mean_change_from_source": 39.707349460918124,
+          "median_direction_cosine": 0.9738774145156986
+        },
+        {
+          "celltype": "aSHF",
+          "n": 120,
+          "mean_target_error": 1.0478607639450255,
+          "mean_change_from_source": 41.165583596213054,
+          "median_direction_cosine": 0.9877052809215836
+        },
+        {
+          "celltype": "pSHF",
+          "n": 126,
+          "mean_target_error": 0.8701006297911875,
+          "mean_change_from_source": 38.95517487341134,
+          "median_direction_cosine": 0.9856467214640493
+        }
+      ],
+      "raw_E9_donor": [
+        {
+          "celltype": "AVC-CM",
+          "n": 44,
+          "mean_target_error": 0.74683535616643,
+          "mean_change_from_source": 28.211886189029773,
+          "median_direction_cosine": 0.9724923200707243
+        },
+        {
+          "celltype": "Blood",
+          "n": 36,
+          "mean_target_error": 1.360930597933332,
+          "mean_change_from_source": 56.17764154656702,
+          "median_direction_cosine": 0.9416156639595643
+        },
+        {
+          "celltype": "Foregut",
+          "n": 81,
+          "mean_target_error": 1.027034336690203,
+          "mean_change_from_source": 40.156118659866095,
+          "median_direction_cosine": 0.9241814000938371
+        },
+        {
+          "celltype": "IFT-CM",
+          "n": 100,
+          "mean_target_error": 1.0675306344428803,
+          "mean_change_from_source": 32.55601892252316,
+          "median_direction_cosine": 0.9801829007028758
+        },
+        {
+          "celltype": "NCC",
+          "n": 11,
+          "mean_target_error": 1.0462466217063844,
+          "mean_change_from_source": 38.86300471157967,
+          "median_direction_cosine": 0.9686213513366009
+        },
+        {
+          "celltype": "OFT/RV-CM",
+          "n": 208,
+          "mean_target_error": 0.9272500718185557,
+          "mean_change_from_source": 39.04320399237541,
+          "median_direction_cosine": 0.9803192755418335
+        },
+        {
+          "celltype": "Pericardium",
+          "n": 92,
+          "mean_target_error": 1.557886491899935,
+          "mean_change_from_source": 46.55534999477097,
+          "median_direction_cosine": 0.9687660303577994
+        },
+        {
+          "celltype": "SV-CM",
+          "n": 152,
+          "mean_target_error": 1.6439348797184214,
+          "mean_change_from_source": 45.17694046482484,
+          "median_direction_cosine": 0.9811587295442007
+        },
+        {
+          "celltype": "Surface Ectoderm",
+          "n": 74,
+          "mean_target_error": 1.1396003577668985,
+          "mean_change_from_source": 39.686043450237314,
+          "median_direction_cosine": 0.949737080791873
+        },
+        {
+          "celltype": "aSHF",
+          "n": 120,
+          "mean_target_error": 1.4072323611259108,
+          "mean_change_from_source": 41.132364033452184,
+          "median_direction_cosine": 0.9748334491089173
+        },
+        {
+          "celltype": "pSHF",
+          "n": 126,
+          "mean_target_error": 1.1680862393356721,
+          "mean_change_from_source": 38.928776114233386,
+          "median_direction_cosine": 0.9728066303848095
+        }
+      ],
+      "raw_E9_source": [
+        {
+          "celltype": "AVC-CM",
+          "n": 44,
+          "mean_target_error": 0.44490992192386564,
+          "mean_change_from_source": 3.4089759537780484,
+          "median_direction_cosine": 0.999454060555251
+        },
+        {
+          "celltype": "Blood",
+          "n": 36,
+          "mean_target_error": 0.789904242537585,
+          "mean_change_from_source": 4.750148340596005,
+          "median_direction_cosine": 0.9983580263907759
+        },
+        {
+          "celltype": "Foregut",
+          "n": 81,
+          "mean_target_error": 0.45025926319908693,
+          "mean_change_from_source": 3.0732500683295934,
+          "median_direction_cosine": 0.9992152602436762
+        },
+        {
+          "celltype": "IFT-CM",
+          "n": 100,
+          "mean_target_error": 0.845696906515968,
+          "mean_change_from_source": 5.271453033477104,
+          "median_direction_cosine": 0.9975537793927651
+        },
+        {
+          "celltype": "NCC",
+          "n": 11,
+          "mean_target_error": 0.6415852600408305,
+          "mean_change_from_source": 4.8091510265384,
+          "median_direction_cosine": 0.999660850485789
+        },
+        {
+          "celltype": "OFT/RV-CM",
+          "n": 208,
+          "mean_target_error": 0.6574717541040136,
+          "mean_change_from_source": 4.653888427057013,
+          "median_direction_cosine": 0.9991932114184087
+        },
+        {
+          "celltype": "Pericardium",
+          "n": 92,
+          "mean_target_error": 1.0226994179278126,
+          "mean_change_from_source": 6.231001561066788,
+          "median_direction_cosine": 0.9989406917928221
+        },
+        {
+          "celltype": "SV-CM",
+          "n": 152,
+          "mean_target_error": 1.2730450324213305,
+          "mean_change_from_source": 7.1899559123895,
+          "median_direction_cosine": 0.999227405175692
+        },
+        {
+          "celltype": "Surface Ectoderm",
+          "n": 74,
+          "mean_target_error": 0.6135236648254634,
+          "mean_change_from_source": 4.150684915182476,
+          "median_direction_cosine": 0.9991115882546404
+        },
+        {
+          "celltype": "aSHF",
+          "n": 120,
+          "mean_target_error": 0.9374972304311177,
+          "mean_change_from_source": 6.029419347959215,
+          "median_direction_cosine": 0.9990905890030131
+        },
+        {
+          "celltype": "pSHF",
+          "n": 126,
+          "mean_target_error": 0.7413371065145989,
+          "mean_change_from_source": 5.127432787759026,
+          "median_direction_cosine": 0.9991642190845518
+        }
+      ]
+    }
+  },
+  "script_sha256": "e426a4ecc09b10d24a2452868740004151e3c021226fb1111a470e7c3d2cc2e6",
+  "input_sha256": {
+    "analysis/results/architecture_round4/fitted_neural_flow.joblib": "f05d3e8177f71216243b9600a3a3740179197bc69c5aca0e1e6e2baa563cf468",
+    "analysis/results/architecture_round4/generation_parameters.npz": "fbd44c9d0ae2f406f56fec041da1d809563c840f44fa698e8473cbeb82bf9865",
+    "analysis/results/architecture_round4/neural_ot_E10.5.h5ad": "a24520a91bbc601ed9601bf0f6d8f8e140c76eb2165ed177ce116f04b22642bb",
+    "data/raw/T1/E9.5_RNA.h5ad": "0296e0043842f944a663f3c11ac1542d1bbee733c1cd657bd56f75af65958361",
+    "analysis/scripts/fit_decoder_t1.py": "f32636a77806eaede72ac4689546f70716d1c924eb0b8413b361fca510bc8e88",
+    "analysis/results/gaussian_round9/forecast_parameters.npz": "d3eec0fe021e46069a88b7c42841e590ac7fb64ba66b8b5c0a9260ba9369b183",
+    "analysis/results/gaussian_round10/forecast_parameters.npz": "956ef81c29051265167c3dac79e84eeee9464c471827805668560b16b96193f5"
+  },
+  "python": "3.14.6",
+  "packages": {
+    "numpy": "2.4.6",
+    "scipy": "1.18.0",
+    "anndata": "0.13.4",
+    "joblib": "1.5.3"
+  },
+  "official_evaluation": "One candidate scored: gaussian_fixed_source; other three round12 outputs remain unscored.",
+  "official_submission_id": "[submission-id-removed]",
+  "official_score_file": "score_[submission-id-removed].json"
+}

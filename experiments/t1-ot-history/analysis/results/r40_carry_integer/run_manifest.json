@@ -1,0 +1,14 @@
+{
+  "seed": 20261122,
+  "files": {
+    "r40_carry": {
+      "sha256": "b03d435e3ce507762843e40922692f07d40b10e91426f9e9113669d9d9fa0475",
+      "path": "r40_carry_E10.5.h5ad"
+    }
+  },
+  "models": {
+    "r40_carry": {
+      "architecture": "R40 expression forecasts with equal-weight rows allocated by largest remainders to E9.5 state proportions. PCA20 and 12 clusters fitted on E8.5/E9.5 only. No external data used to fit this artifact; method evaluated separately on GSE126128 and GSE205950."
+    }
+  }
+}

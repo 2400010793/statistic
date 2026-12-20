@@ -1,0 +1,18 @@
+{
+  "task": "T1",
+  "phase": "p2",
+  "split": "val",
+  "model": "Course T1 moving_ot_debiased seed20261115",
+  "status": "scored",
+  "scored_at": "2026-11-16T16:30:10+00:00",
+  "filename": "moving_ot_debiased_E10.5.h5ad",
+  "bytes": 37193522,
+  "sha256": "9590f1e6927f02f7df74e46d814afea03a1195c6f4e3a7e7a662fe10427d3665",
+  "headline": 50.1206,
+  "metrics": {
+    "de_score": 42.9645,
+    "de_direction": 53.5479,
+    "mmd_u": 52.5263,
+    "variogram": 51.1729
+  }
+}

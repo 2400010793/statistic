@@ -1,0 +1,27 @@
+{
+  "stage": "E10.5",
+  "seed": 20261115,
+  "round": 2,
+  "selection": "Two ablations fixed before round-2 scoring; informed by round-1 validation feedback. Not an independent test.",
+  "models": {
+    "ridge_quarter": {
+      "lambda": 0.25,
+      "rank": null,
+      "architecture": "Type-mean ridge shift alpha=3 lambda=0.25; fixed E9.5 composition"
+    },
+    "pca20_half": {
+      "lambda": 0.5,
+      "rank": 20,
+      "architecture": "Training-PCA rank20 type-mean ridge shift alpha=1 lambda=0.5; fixed E9.5 composition"
+    }
+  },
+  "pca": {
+    "n_cells_per_stage": 1500,
+    "n_genes": 32285,
+    "center": true,
+    "scale_genes": false,
+    "svd_solver": "randomized",
+    "seed": 20261115
+  },
+  "loss": "||delta-v||^2 + alpha*||v||^2; v restricted to PCA span for pca20_half"
+}

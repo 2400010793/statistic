@@ -1,0 +1,23 @@
+{
+  "methods": [
+    "independent_moving",
+    "joint_moving"
+  ],
+  "scope": "Known-stage development comparison, same round26 data. Not untouched validation or future truth.",
+  "architecture": "At each of4Euler steps, move reference anchors along their corrected OT straight paths, refit the same RBF ridge.1 on the same velocities, evaluate local support and capped velocity. Training anchors at time t are late+(t-1)*velocity. Start0,horizon1 for known stage; start1,horizon.25 for future and negative control.",
+  "fixed": "Same OT, debiasing, bandwidth,cap,decoder,source/truth cells as baseline. No parameter tuning.",
+  "gates_before_run": {
+    "mmd_relative_max": 0.95,
+    "de500_relative_max": 0.98,
+    "mean_relative_max": 1.0,
+    "variogram_relative_max": 1.01,
+    "mmd_type_wins_min": 7,
+    "mmd_fold_wins_min": 3
+  },
+  "limits": [
+    "Assumes constant path velocities beyond observed stage.",
+    "Known-stage fit does not validate continuation or saturation.",
+    "Candidate also requires no material same-time false-motion inflation and training sensitivity checks.",
+    "This architecture follows observed failures; exploratory comparison, no significance claim."
+  ]
+}

@@ -1,0 +1,203 @@
+{
+  "scope": "Closed-form ridge objective on observed training moment differences. Not future prediction error.",
+  "rows": [
+    {
+      "celltype": "AVC-CM",
+      "branch": "detection",
+      "n_genes": 13368,
+      "zero_drift_loss": 2880.4865903005348,
+      "fitted_residual_loss": 1277.5128177531267,
+      "penalty": 640.7829207801508,
+      "total_objective": 1918.2957385332775
+    },
+    {
+      "celltype": "AVC-CM",
+      "branch": "positive",
+      "n_genes": 13368,
+      "zero_drift_loss": 110.55204823765523,
+      "fitted_residual_loss": 70.88573760559481,
+      "penalty": 17.022824319381925,
+      "total_objective": 87.90856192497674
+    },
+    {
+      "celltype": "Blood",
+      "branch": "detection",
+      "n_genes": 9916,
+      "zero_drift_loss": 3759.1287916318543,
+      "fitted_residual_loss": 2067.1576846445473,
+      "penalty": 720.4419941454972,
+      "total_objective": 2787.5996787900444
+    },
+    {
+      "celltype": "Blood",
+      "branch": "positive",
+      "n_genes": 9916,
+      "zero_drift_loss": 494.4410524091296,
+      "fitted_residual_loss": 370.66986087434987,
+      "penalty": 56.61979742766643,
+      "total_objective": 427.2896583020163
+    },
+    {
+      "celltype": "Foregut",
+      "branch": "detection",
+      "n_genes": 13317,
+      "zero_drift_loss": 2047.325459653736,
+      "fitted_residual_loss": 729.9133439253674,
+      "penalty": 492.53099933096183,
+      "total_objective": 1222.4443432563291
+    },
+    {
+      "celltype": "Foregut",
+      "branch": "positive",
+      "n_genes": 13317,
+      "zero_drift_loss": 135.1004018236198,
+      "fitted_residual_loss": 67.2357038065824,
+      "penalty": 27.42818024966219,
+      "total_objective": 94.6638840562446
+    },
+    {
+      "celltype": "IFT-CM",
+      "branch": "detection",
+      "n_genes": 13342,
+      "zero_drift_loss": 3264.130787456098,
+      "fitted_residual_loss": 1144.1128733897547,
+      "penalty": 788.3813838737331,
+      "total_objective": 1932.4942572634877
+    },
+    {
+      "celltype": "IFT-CM",
+      "branch": "positive",
+      "n_genes": 13342,
+      "zero_drift_loss": 237.60841913743116,
+      "fitted_residual_loss": 120.57398941839793,
+      "penalty": 47.23983867741049,
+      "total_objective": 167.81382809580842
+    },
+    {
+      "celltype": "NCC",
+      "branch": "detection",
+      "n_genes": 9067,
+      "zero_drift_loss": 4538.593060117931,
+      "fitted_residual_loss": 3552.9231252325417,
+      "penalty": 462.7053734352484,
+      "total_objective": 4015.62849866779
+    },
+    {
+      "celltype": "NCC",
+      "branch": "positive",
+      "n_genes": 9067,
+      "zero_drift_loss": 170.8398104822554,
+      "fitted_residual_loss": 153.71494521730529,
+      "penalty": 8.304627307609689,
+      "total_objective": 162.01957252491496
+    },
+    {
+      "celltype": "OFT/RV-CM",
+      "branch": "detection",
+      "n_genes": 13809,
+      "zero_drift_loss": 2664.9453850200753,
+      "fitted_residual_loss": 831.9443987599483,
+      "penalty": 657.0439779806579,
+      "total_objective": 1488.9883767406063
+    },
+    {
+      "celltype": "OFT/RV-CM",
+      "branch": "positive",
+      "n_genes": 13809,
+      "zero_drift_loss": 81.14450492154171,
+      "fitted_residual_loss": 33.29470388473107,
+      "penalty": 18.23815304971822,
+      "total_objective": 51.53285693444929
+    },
+    {
+      "celltype": "Pericardium",
+      "branch": "detection",
+      "n_genes": 12889,
+      "zero_drift_loss": 3614.9961730368486,
+      "fitted_residual_loss": 1252.2107591585718,
+      "penalty": 875.4022465813828,
+      "total_objective": 2127.6130057399546
+    },
+    {
+      "celltype": "Pericardium",
+      "branch": "positive",
+      "n_genes": 12889,
+      "zero_drift_loss": 209.1830506870203,
+      "fitted_residual_loss": 107.14493605776619,
+      "penalty": 41.29463169138107,
+      "total_objective": 148.43956774914727
+    },
+    {
+      "celltype": "SV-CM",
+      "branch": "detection",
+      "n_genes": 12616,
+      "zero_drift_loss": 4604.195995511561,
+      "fitted_residual_loss": 1910.886355133128,
+      "penalty": 1055.2719859170643,
+      "total_objective": 2966.1583410501926
+    },
+    {
+      "celltype": "SV-CM",
+      "branch": "positive",
+      "n_genes": 12616,
+      "zero_drift_loss": 277.49470537104725,
+      "fitted_residual_loss": 169.22346771484385,
+      "penalty": 46.1830984342043,
+      "total_objective": 215.40656614904816
+    },
+    {
+      "celltype": "Surface Ectoderm",
+      "branch": "detection",
+      "n_genes": 13254,
+      "zero_drift_loss": 2243.0475202994558,
+      "fitted_residual_loss": 901.0181171237957,
+      "penalty": 520.6099824013279,
+      "total_objective": 1421.6280995251236
+    },
+    {
+      "celltype": "Surface Ectoderm",
+      "branch": "positive",
+      "n_genes": 13254,
+      "zero_drift_loss": 126.81920812139275,
+      "fitted_residual_loss": 76.06723885489289,
+      "penalty": 21.55134958017142,
+      "total_objective": 97.61858843506431
+    },
+    {
+      "celltype": "aSHF",
+      "branch": "detection",
+      "n_genes": 13117,
+      "zero_drift_loss": 3558.494132119893,
+      "fitted_residual_loss": 1202.9208328486893,
+      "penalty": 866.0370509896541,
+      "total_objective": 2068.957883838343
+    },
+    {
+      "celltype": "aSHF",
+      "branch": "positive",
+      "n_genes": 13117,
+      "zero_drift_loss": 134.90015161730042,
+      "fitted_residual_loss": 66.16113282775923,
+      "penalty": 27.525500950157483,
+      "total_objective": 93.68663377791671
+    },
+    {
+      "celltype": "pSHF",
+      "branch": "detection",
+      "n_genes": 12906,
+      "zero_drift_loss": 2565.393870765782,
+      "fitted_residual_loss": 819.3115831433968,
+      "penalty": 630.4666459811406,
+      "total_objective": 1449.7782291245373
+    },
+    {
+      "celltype": "pSHF",
+      "branch": "positive",
+      "n_genes": 12906,
+      "zero_drift_loss": 62.4917550251295,
+      "fitted_residual_loss": 27.43050888468004,
+      "penalty": 13.644792689636905,
+      "total_objective": 41.075301574316946
+    }
+  ]
+}

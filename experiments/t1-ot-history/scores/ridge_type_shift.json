@@ -1,0 +1,18 @@
+{
+  "task": "T1",
+  "phase": "p2",
+  "split": "val",
+  "model": "Course T1 ridge_type_shift seed20261115",
+  "status": "scored",
+  "scored_at": "2026-11-15T10:36:04+00:00",
+  "filename": "ridge_type_shift_E10.5.h5ad",
+  "bytes": 64265535,
+  "sha256": "d4aefd4f4aab81bb4ec97465f987f8fa9551978d2b4e700dfc5a6c935f438f51",
+  "headline": 47.1511,
+  "metrics": {
+    "de_score": 40.7197,
+    "de_direction": 53.6425,
+    "mmd_u": 50.1988,
+    "variogram": 42.5044
+  }
+}

@@ -1,0 +1,81 @@
+Gradient check passed: 3.059924737203179e-09 normalization identity error: 3.625559408249046e-09
+Optimized 100 unique shared cells; elapsed seconds 2.6
+Optimized 200 unique shared cells; elapsed seconds 2.8
+Optimized 300 unique shared cells; elapsed seconds 3.1
+Optimized 400 unique shared cells; elapsed seconds 3.4
+Optimized 500 unique shared cells; elapsed seconds 3.6
+Optimized 600 unique shared cells; elapsed seconds 3.9
+Optimized 700 unique shared cells; elapsed seconds 4.1
+Optimized 800 unique shared cells; elapsed seconds 4.4
+Optimized 900 unique shared cells; elapsed seconds 4.7
+{
+  "before": {
+    "n_shared_rows": 1044,
+    "decoder_error_norm": {
+      "mean": 5.702714027923779,
+      "median": 5.533803938651911,
+      "p10": 3.603766249658718,
+      "p90": 7.887648358305926
+    },
+    "decoder_error_over_wanted_motion": {
+      "mean": 1.0616484283317662,
+      "median": 1.02979761265697,
+      "p10": 0.7461786101948822,
+      "p90": 1.451804123662343
+    },
+    "direction_cosine": {
+      "mean": 0.4975836474977725,
+      "median": 0.46540652483049877,
+      "p10": 0.021114150171423464,
+      "p90": 0.9773142757504105
+    },
+    "opposite_motion_fraction": 0.09195402298850575,
+    "fraction_closer_than_original": 0.46839080459770116
+  },
+  "after": {
+    "n_shared_rows": 1044,
+    "decoder_error_norm": {
+      "mean": 1.2522894611898707,
+      "median": 1.1177412585560793,
+      "p10": 0.647456383817554,
+      "p90": 1.9793835207613164
+    },
+    "decoder_error_over_wanted_motion": {
+      "mean": 0.23013553307541756,
+      "median": 0.2047500199125467,
+      "p10": 0.1373216056764786,
+      "p90": 0.3539772023683417
+    },
+    "direction_cosine": {
+      "mean": 0.975379283991976,
+      "median": 0.984813928678919,
+      "p10": 0.9435395408505807,
+      "p90": 0.998915758011072
+    },
+    "opposite_motion_fraction": 0.0,
+    "fraction_closer_than_original": 1.0
+  },
+  "verification": {
+    "gradient_finite_difference_max_absolute_error": 3.059924737203179e-09,
+    "normalization_identity_max_absolute_error": 3.625559408249046e-09,
+    "exact_identity_branch_implemented": true,
+    "zero_support_bitwise_equal": true,
+    "unshared_cells_bitwise_equal": true,
+    "source_cell_order_fixed": true,
+    "inverse_log_sum_min_max": [
+      9999.999324727134,
+      10000.000428975809
+    ],
+    "positive_inverse_log_ratio_min_max": [
+      0.3410394614527671,
+      2.1596652217807106
+    ],
+    "mean_absolute_expression_change_vs_old": 0.004613775759935379,
+    "max_absolute_expression_change_vs_old": 1.0444450378417969,
+    "top200_correlation_relative_change_vs_old": 0.044881808476642096,
+    "n_unique_shared_cells": 979,
+    "accepted_unique_cells": 979,
+    "converged_unique_cells": 979,
+    "zero_fraction": 0.8797148830726343
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "scope": "Sensitivity of E9.5-starting future forecasts; no E10.5 labels. Reuse five models trained on overlapping cell halves, not independent biological replicates.",
+  "probes": "Intersection of all five E9.5 outer checking pools, excluded from every fit and training PCA. Up to32 fixed sorted cells/type. Types with fewer than4 probes reported but not scored for stability.",
+  "forecast": "Both fields horizon.5/8steps, then same source-cell positive-support decoder. These source anchors isolate field variation and differ from the candidate legacy neural donor anchor.",
+  "measure": "Per-type mean gene change cosine over all10 fit pairs. Compare moving-debiased vs saved original neural models; no tuning.",
+  "gates_before_run": {
+    "macro_cosine_change_min": -0.02,
+    "worst_type_cosine_change_min": -0.05
+  },
+  "limit": "Stability alone can reward underprediction and cannot establish future accuracy."
+}

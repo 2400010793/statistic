@@ -1,0 +1,25 @@
+{
+  "methods": [
+    "independent_bridge",
+    "joint_bridge",
+    "weighted_branch",
+    "weighted_bridge"
+  ],
+  "scope": "Development ablation reusing all round26 partitions and metrics; not an untouched confirmation or future validation.",
+  "support_change": "Same corrected OT velocity learned at four positions late-(1-t)*velocity, t=0,1/3,2/3,1. Same bandwidth/cap; ridge multiplied by4 to keep total per-anchor weight constant.",
+  "quadrature_change": "Use all early30-NN with exact frequency weights, rather than probability-proportional sampling without replacement then uniform OT. Same late anchors as baseline. Same epsilon rule and child self-reference.",
+  "gates_before_run": {
+    "mmd_relative_max": 0.95,
+    "de500_relative_max": 0.98,
+    "mean_relative_max": 1.0,
+    "variogram_relative_max": 1.01,
+    "mmd_type_wins_min": 7,
+    "mmd_fold_wins_min": 3
+  },
+  "limits": [
+    "Known-stage conditional oracle labels, not lineage inference.",
+    "Previously examined data; exploratory architecture comparisons, not p-values.",
+    "Passing this check requires independent mechanism/null/sensitivity checks before candidate recommendation.",
+    "No parameter sweep or removal of failed cell types."
+  ]
+}

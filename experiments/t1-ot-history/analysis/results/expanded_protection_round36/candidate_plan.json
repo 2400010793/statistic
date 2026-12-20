@@ -1,0 +1,20 @@
+{
+  "scope": "Single local candidate for one future exploratory evaluation; no score API call in this script.",
+  "architecture": "Freeze original best neural prediction. Protect the50D union of its PCA20 and latest-stage PCA30; fit reliable gene residual in the remaining subspace, and make a constrained log-count correction.",
+  "objective": "Same protected decoder: squared residual-axis target error plus.1 expression trust penalty, equality constraints on all50 realized coordinates, positive support and total10000 preserved. Fixed unchanged-output fallback on numerical failure.",
+  "target": "Source axis coordinate plus.5 times historical reliable residual length; .5 is the existing conservative amplitude assumption.",
+  "rare_type_rule": "No new correction if either fitting stage has fewer than64 cells; all types follow this same rule.",
+  "fixed": [
+    "Original neural parameters and decoded per-cell PCA20 states",
+    "Source2000 cells and original composition",
+    "Original donor/zero support",
+    "Latest-stage PCA30 fit once with a fixed2000-cell sample, no component-count search",
+    "Reliability formula and.5 amplitude fixed"
+  ],
+  "limits": [
+    "Known late-stage covariance does not identify future covariance.",
+    "Stage association is not causal pseudotime or validation of extrapolation.",
+    "No embryo-level or E10.5 target data.",
+    "This is not a promise of improved official score."
+  ]
+}

@@ -1,0 +1,172 @@
+{
+  "scope": "Local research candidate only; no API or score submission.",
+  "architecture": "Frozen official-best neural OT forecast and decoded output; constrained residual gene-axis correction preserving each decoded PCA20 coordinate to1e-5. Gene axis is unchanged from round34 empirical-Bayes plus complementary-half reliability fit.",
+  "objective": "0.5*(axis@x-axis_target)^2+0.05*||x-x_best||^2; subject to V@x=V@x_best, same positive support, expm1 row sum10000 and smooth bounded log-count gains.",
+  "target": "axis_target=E9.5 source@axis+0.5*historical reliable residual length.0.5 is the existing conservative forecast coefficient, not the physical day interval.",
+  "optimizer": "SLSQP,80iterations,ftol1e-10; analytical derivatives. Fixed fallback to unchanged best on convergence/constraint/objective failure.",
+  "fixed": [
+    "Best neural parameters and sampling/labels",
+    "Best realized20D per-cell coordinates, hence geometry in this representation",
+    "Source2000cells,1044 shared-type rows,956 nonshared outputs",
+    "All zero supports",
+    "Full fitted axes and historical coefficient; no new strength search"
+  ],
+  "limits": [
+    "Protection only holds in the original PCA20, not the unknown official representation or all genes.",
+    "No E10.5 truth or independent biological replicates.",
+    "Previous local gains did not transfer to official scores.",
+    "Residual historical means can contain batch/composition effects or reverse in the future.",
+    "No official evaluation recommended automatically from these checks."
+  ],
+  "models": {
+    "neural_protected_gene_axis": {
+      "architecture": "Frozen official-best neural OT forecast and decoded output; constrained residual gene-axis correction preserving each decoded PCA20 coordinate to1e-5. Gene axis is unchanged from round34 empirical-Bayes plus complementary-half reliability fit."
+    }
+  },
+  "files": {
+    "neural_protected_gene_axis": {
+      "path": "analysis/results/protected_neural_round35/neural_protected_gene_axis_E10.5.h5ad",
+      "bytes": 37268616,
+      "sha256": "2a91b9aecc85ef965c7dd815264874f3f01e03cf6155a334bca98a7a8e100ca2"
+    }
+  },
+  "diagnostics": {
+    "shape": [
+      2000,
+      32285
+    ],
+    "changed_rows": 1044,
+    "frozen_nonshared_rows": 956,
+    "unique_optimized": 979,
+    "converged": 979,
+    "accepted": 979,
+    "max_realized_PCA_change": 1.921525729642326e-07,
+    "max_gene_change": 0.7074835300445557,
+    "row_sum_range": [
+      9999.999324727134,
+      10000.000428975809
+    ]
+  },
+  "by_type": [
+    {
+      "celltype": "AVC-CM",
+      "n_output": 44,
+      "axis_length": 4.17434122050096,
+      "max_PCA_change": 1.517390776578989e-07,
+      "mean_cell_gene_change": 2.1370403971489735,
+      "converged": 41,
+      "accepted": 41,
+      "unique_cells": 41
+    },
+    {
+      "celltype": "Blood",
+      "n_output": 36,
+      "axis_length": 3.7953195974378597,
+      "max_PCA_change": 8.947763896916677e-08,
+      "mean_cell_gene_change": 1.5872595807615169,
+      "converged": 31,
+      "accepted": 31,
+      "unique_cells": 31
+    },
+    {
+      "celltype": "Foregut",
+      "n_output": 81,
+      "axis_length": 4.092677403332894,
+      "max_PCA_change": 1.0451676996092729e-07,
+      "mean_cell_gene_change": 2.209082687176871,
+      "converged": 74,
+      "accepted": 74,
+      "unique_cells": 74
+    },
+    {
+      "celltype": "IFT-CM",
+      "n_output": 100,
+      "axis_length": 4.320353425031906,
+      "max_PCA_change": 1.8053214253209438e-07,
+      "mean_cell_gene_change": 2.1264340065811878,
+      "converged": 93,
+      "accepted": 93,
+      "unique_cells": 93
+    },
+    {
+      "celltype": "NCC",
+      "n_output": 11,
+      "axis_length": 6.081253921381059,
+      "max_PCA_change": 9.100801611275355e-08,
+      "mean_cell_gene_change": 3.4400654718489236,
+      "converged": 9,
+      "accepted": 9,
+      "unique_cells": 9
+    },
+    {
+      "celltype": "OFT/RV-CM",
+      "n_output": 208,
+      "axis_length": 4.814509342651978,
+      "max_PCA_change": 1.921525651094047e-07,
+      "mean_cell_gene_change": 2.351938501870145,
+      "converged": 198,
+      "accepted": 198,
+      "unique_cells": 198
+    },
+    {
+      "celltype": "Pericardium",
+      "n_output": 92,
+      "axis_length": 4.776034379628466,
+      "max_PCA_change": 1.1824105352817305e-07,
+      "mean_cell_gene_change": 2.390619075806129,
+      "converged": 88,
+      "accepted": 88,
+      "unique_cells": 88
+    },
+    {
+      "celltype": "SV-CM",
+      "n_output": 152,
+      "axis_length": 5.362878558714798,
+      "max_PCA_change": 1.1854905202987598e-07,
+      "mean_cell_gene_change": 3.316619030069095,
+      "converged": 145,
+      "accepted": 145,
+      "unique_cells": 145
+    },
+    {
+      "celltype": "Surface Ectoderm",
+      "n_output": 74,
+      "axis_length": 3.2662161411653203,
+      "max_PCA_change": 1.2606489641249496e-07,
+      "mean_cell_gene_change": 1.990386801197989,
+      "converged": 68,
+      "accepted": 68,
+      "unique_cells": 68
+    },
+    {
+      "celltype": "aSHF",
+      "n_output": 120,
+      "axis_length": 5.0117859384605055,
+      "max_PCA_change": 1.0648534876436799e-07,
+      "mean_cell_gene_change": 3.2581879563781344,
+      "converged": 112,
+      "accepted": 112,
+      "unique_cells": 112
+    },
+    {
+      "celltype": "pSHF",
+      "n_output": 126,
+      "axis_length": 4.365297731869046,
+      "max_PCA_change": 1.1164007964218833e-07,
+      "mean_cell_gene_change": 2.251885966919028,
+      "converged": 120,
+      "accepted": 120,
+      "unique_cells": 120
+    }
+  ],
+  "script_sha256": "3e3807d938905e4ba8bd0306b833587cd1dce1145bdc09c3e12673c5cf2a11f4",
+  "input_sha256": {
+    "analysis/results/decoder_round6/neural_ot_decode_E10.5.h5ad": "ebce2f71765a3f01479436a00ada57554992bf689ed8f6771bb3db06035149a5",
+    "analysis/results/architecture_round4/fitted_neural_flow.joblib": "f05d3e8177f71216243b9600a3a3740179197bc69c5aca0e1e6e2baa563cf468",
+    "analysis/results/shared_gene_axis_round34/candidate_axis_fits.joblib": "227f2ec9dd4d291e9cbb6df185ee2ce1c59ac4acd955ac1c9a538e4625920de5",
+    "analysis/results/shared_gene_axis_round34/forecast_parameters.npz": "186899e030a170ce632833911ba98a06557dd79e88a7e0d561d087084ed18adc",
+    "data/raw/T1/E9.5_RNA.h5ad": "0296e0043842f944a663f3c11ac1542d1bbee733c1cd657bd56f75af65958361",
+    "analysis/scripts/protected_residual_decoder.py": "3e4e682f496ff1c435530a64e49a9707d82cd4482cf49dd9c5d59f4257a27752"
+  },
+  "official_evaluation": "not_submitted; no API calls"
+}

@@ -1,0 +1,39 @@
+{
+  "seed": 20261116,
+  "round": 12,
+  "scope": "Offline diagnostic; no submission, format API or held-out truth.",
+  "target_families": {
+    "fixed": "gaussian_round9",
+    "adaptive": "gaussian_round10"
+  },
+  "arms": [
+    "legacy_neural_anchor",
+    "raw_E9_donor",
+    "raw_E9_source"
+  ],
+  "fixed": [
+    "source indices and order",
+    "cell composition",
+    "PCA20",
+    "each Gaussian future target",
+    "decoder loss and solver"
+  ],
+  "comparison": "Legacy -> raw donor removes the inherited neural expression pre-correction, preserving donor identity and zeros. Raw donor -> source changes donor identity and support, with no neural pre-correction in either.",
+  "decoder": "Same .1 expression trust penalty and bounded log-count tilt; optimize each unique source once, no parameter search.",
+  "diagnostics": [
+    "target residual and direction",
+    "change from chosen anchor",
+    "change from original source",
+    "support differences",
+    "top200 gene correlation change",
+    "sampled gene-pair variogram change",
+    "expression change outside the predicted PCA20 subspace"
+  ],
+  "interpretation": "Smaller distance to an anchor or smaller distribution change does not establish better future prediction. Different anchors can introduce a conservative bias.",
+  "limitations": [
+    "These future targets are unvalidated predictions.",
+    "Frozen positive support may miss true activations.",
+    "Fixed and adaptive targets are separate paired comparisons; target residuals are not comparable accuracy measures across targets.",
+    "No new-seed official replication or population-size change."
+  ]
+}

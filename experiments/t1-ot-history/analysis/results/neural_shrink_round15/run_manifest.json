@@ -1,0 +1,648 @@
+{
+  "round": 15,
+  "seed": 20261121,
+  "scope": "Offline mechanism experiment, no API or held-out future truth.",
+  "arms": {
+    "original_control": 1.0,
+    "neural_residual_half": 0.5,
+    "mean_motion_boundary": 0.0
+  },
+  "candidate": "neural_residual_half",
+  "selection": "Exactly one prespecified moderate candidate lambda=.5. Lambda=1 is a reproduction control, lambda=0 is a diagnostic boundary. No tuning or claim of future improvement.",
+  "formula": "d_i=z_future_i-z_source_i; within the fixed output batch and each shared type, d_bar=mean(d_i); target_lambda=z_source_i+d_bar+lambda*(d_i-d_bar). Lambda=1 uses saved targets verbatim.",
+  "fixed": [
+    "network and PCA",
+    "2000 source indices/order and composition",
+    "donor identities and zero support",
+    "original neural pre-corrected expression anchor",
+    "decoder objective, gain bounds, regularization and optimizer",
+    "mean latent target within each shared type"
+  ],
+  "decoder": "Single optimization from legacy neural anchor, never a second pass from the scored output; regularization .1, log gain bound log(2), L-BFGS maxiter100.",
+  "checks": [
+    "lambda=1 reproduces scored best",
+    "target mean invariant",
+    "source duplicates map identically",
+    "unshared outputs unchanged",
+    "finite nonnegative log-normalized float32; official gene order",
+    "effect on actual decoded mean, variance, support departure and baseline differential-expression ranking"
+  ],
+  "limitations": [
+    "Counterfactual target is not E10.5 ground truth.",
+    "Lower variance or staying near E9.5 is not an accuracy objective.",
+    "Latent target mean invariance does not guarantee gene-expression mean invariance after nonlinear decoding.",
+    "Legacy anchors already carry neural pre-correction, and zero support is frozen.",
+    "Shared-type rows are 1044/2000; remaining rows unchanged.",
+    "No clean future temporal holdout is available."
+  ],
+  "models": {
+    "neural_residual_half": {
+      "architecture": "Frozen scored neural forecast; retain per-type output mean displacement and halve centered cell-specific displacement; frozen neural donor anchor and constrained decoder"
+    }
+  },
+  "files": {
+    "neural_residual_half": {
+      "path": "analysis/results/neural_shrink_round15/neural_residual_half_E10.5.h5ad",
+      "sha256": "aef52ddb9199c50fe959f0bacab8c808e6a601ec014d5cdb433658f97c650760",
+      "bytes": 37208920
+    }
+  },
+  "diagnostics": {
+    "original_control": {
+      "lambda": 1.0,
+      "target_mean_max_error": 0.0,
+      "geometry": {
+        "n_shared_rows": 1044,
+        "decoder_error_norm": {
+          "mean": 1.2522894611898707,
+          "median": 1.1177412585560793,
+          "p10": 0.647456383817554,
+          "p90": 1.9793835207613164
+        },
+        "decoder_error_over_wanted_motion": {
+          "mean": 0.23013553307541756,
+          "median": 0.2047500199125467,
+          "p10": 0.1373216056764786,
+          "p90": 0.3539772023683417
+        },
+        "direction_cosine": {
+          "mean": 0.975379283991976,
+          "median": 0.984813928678919,
+          "p10": 0.9435395408505807,
+          "p90": 0.998915758011072
+        },
+        "opposite_motion_fraction": 0.0,
+        "fraction_closer_than_original": 1.0
+      },
+      "max_control_difference_vs_best": 0.0,
+      "mean_absolute_expression_change_vs_best": 0.0,
+      "mean_shared_L2_change_vs_best": 0.0,
+      "mean_shared_PCA_orthogonal_change_norm": 0.0,
+      "global_gene_mean_rmse_vs_best": 0.0,
+      "global_gene_mean_change_over_best_shift_norm": 0.0,
+      "de_shift_spearman_vs_best_active_genes": 1.0,
+      "top500_best_change_sign_retention": 1.0,
+      "decoded_outside_95_fraction": 0.22509578544061304,
+      "mean_decoded_variance_ratio_macro": 1.3697478163975754,
+      "all_positive_support_equal_best": true,
+      "unshared_unchanged": true,
+      "converged": 979,
+      "accepted": 979,
+      "n_unique_shared": 979,
+      "inverse_log_sum_min_max": [
+        9999.999324727134,
+        10000.000428975809
+      ]
+    },
+    "neural_residual_half": {
+      "lambda": 0.5,
+      "target_mean_max_error": 2.842170943040401e-14,
+      "geometry": {
+        "n_shared_rows": 1044,
+        "decoder_error_norm": {
+          "mean": 1.0099279788459092,
+          "median": 0.8963063081192073,
+          "p10": 0.5179630310143425,
+          "p90": 1.6060868532317434
+        },
+        "decoder_error_over_wanted_motion": {
+          "mean": 0.22376828745267693,
+          "median": 0.19261808024741953,
+          "p10": 0.12377677286350576,
+          "p90": 0.35667633014811717
+        },
+        "direction_cosine": {
+          "mean": 0.9735862092890466,
+          "median": 0.9845180832755813,
+          "p10": 0.9374085345559088,
+          "p90": 0.9992476489580672
+        },
+        "opposite_motion_fraction": 0.0,
+        "fraction_closer_than_original": 0.9990421455938697
+      },
+      "max_control_difference_vs_best": null,
+      "mean_absolute_expression_change_vs_best": 0.0013864421088382918,
+      "mean_shared_L2_change_vs_best": 2.059240690058435,
+      "mean_shared_PCA_orthogonal_change_norm": 1.5667684276441043,
+      "global_gene_mean_rmse_vs_best": 0.0011856388190689766,
+      "global_gene_mean_change_over_best_shift_norm": 0.11612432819874026,
+      "de_shift_spearman_vs_best_active_genes": 0.9858858016068104,
+      "top500_best_change_sign_retention": 1.0,
+      "decoded_outside_95_fraction": 0.12835249042145594,
+      "mean_decoded_variance_ratio_macro": 1.1633878653005516,
+      "all_positive_support_equal_best": true,
+      "unshared_unchanged": true,
+      "converged": 979,
+      "accepted": 979,
+      "n_unique_shared": 979,
+      "inverse_log_sum_min_max": [
+        9999.999324727134,
+        10000.000428975809
+      ]
+    },
+    "mean_motion_boundary": {
+      "lambda": 0.0,
+      "target_mean_max_error": 3.552713678800501e-14,
+      "geometry": {
+        "n_shared_rows": 1044,
+        "decoder_error_norm": {
+          "mean": 0.9061218853298894,
+          "median": 0.8126759131866228,
+          "p10": 0.4617395616643894,
+          "p90": 1.4083115166460236
+        },
+        "decoder_error_over_wanted_motion": {
+          "mean": 0.21944348304463526,
+          "median": 0.18484297908102928,
+          "p10": 0.12110762336794573,
+          "p90": 0.35680036909857943
+        },
+        "direction_cosine": {
+          "mean": 0.9741366472987019,
+          "median": 0.985458769942398,
+          "p10": 0.935632809642913,
+          "p90": 0.9990007196427194
+        },
+        "opposite_motion_fraction": 0.0,
+        "fraction_closer_than_original": 0.9971264367816092
+      },
+      "max_control_difference_vs_best": null,
+      "mean_absolute_expression_change_vs_best": 0.0026932242918568617,
+      "mean_shared_L2_change_vs_best": 4.064000037182748,
+      "mean_shared_PCA_orthogonal_change_norm": 3.0384757004381666,
+      "global_gene_mean_rmse_vs_best": 0.0021837270051106674,
+      "global_gene_mean_change_over_best_shift_norm": 0.21387949463146802,
+      "de_shift_spearman_vs_best_active_genes": 0.9599773811400015,
+      "top500_best_change_sign_retention": 1.0,
+      "decoded_outside_95_fraction": 0.07183908045977011,
+      "mean_decoded_variance_ratio_macro": 0.9799741956651197,
+      "all_positive_support_equal_best": true,
+      "unshared_unchanged": true,
+      "converged": 979,
+      "accepted": 979,
+      "n_unique_shared": 979,
+      "inverse_log_sum_min_max": [
+        9999.999324727134,
+        10000.000428975809
+      ]
+    }
+  },
+  "by_type": {
+    "original_control": [
+      {
+        "celltype": "AVC-CM",
+        "n": 44,
+        "target_mean_max_difference": 0.0,
+        "target_variance_ratio": 1.4887363621876057,
+        "decoded_variance_ratio": 1.3878677315498267,
+        "decoded_mean_change_vs_best_norm": 0.0,
+        "decoded_mean_change_over_best_motion": 0.0,
+        "gene_mean_rmse_vs_best": 0.0,
+        "gene_mean_change_over_best_shift_norm": 0.0,
+        "decoded_outside_95_fraction": 0.18181818181818182,
+        "mean_target_residual": 0.7302860594732242
+      },
+      {
+        "celltype": "Blood",
+        "n": 36,
+        "target_mean_max_difference": 0.0,
+        "target_variance_ratio": 1.457354595790203,
+        "decoded_variance_ratio": 1.2077633002198347,
+        "decoded_mean_change_vs_best_norm": 0.0,
+        "decoded_mean_change_over_best_motion": 0.0,
+        "gene_mean_rmse_vs_best": 0.0,
+        "gene_mean_change_over_best_shift_norm": 0.0,
+        "decoded_outside_95_fraction": 0.05555555555555555,
+        "mean_target_residual": 1.5828139172789084
+      },
+      {
+        "celltype": "Foregut",
+        "n": 81,
+        "target_mean_max_difference": 0.0,
+        "target_variance_ratio": 1.4453186451709934,
+        "decoded_variance_ratio": 1.3237332340913484,
+        "decoded_mean_change_vs_best_norm": 0.0,
+        "decoded_mean_change_over_best_motion": 0.0,
+        "gene_mean_rmse_vs_best": 0.0,
+        "gene_mean_change_over_best_shift_norm": 0.0,
+        "decoded_outside_95_fraction": 0.08641975308641975,
+        "mean_target_residual": 1.1151382860965555
+      },
+      {
+        "celltype": "IFT-CM",
+        "n": 100,
+        "target_mean_max_difference": 0.0,
+        "target_variance_ratio": 1.4829458525576624,
+        "decoded_variance_ratio": 1.347473953009114,
+        "decoded_mean_change_vs_best_norm": 0.0,
+        "decoded_mean_change_over_best_motion": 0.0,
+        "gene_mean_rmse_vs_best": 0.0,
+        "gene_mean_change_over_best_shift_norm": 0.0,
+        "decoded_outside_95_fraction": 0.18,
+        "mean_target_residual": 1.0967634073083279
+      },
+      {
+        "celltype": "NCC",
+        "n": 11,
+        "target_mean_max_difference": 0.0,
+        "target_variance_ratio": 1.7181257008157456,
+        "decoded_variance_ratio": 1.5346128977301026,
+        "decoded_mean_change_vs_best_norm": 0.0,
+        "decoded_mean_change_over_best_motion": 0.0,
+        "gene_mean_rmse_vs_best": 0.0,
+        "gene_mean_change_over_best_shift_norm": 0.0,
+        "decoded_outside_95_fraction": 0.09090909090909091,
+        "mean_target_residual": 1.1002866799526638
+      },
+      {
+        "celltype": "OFT/RV-CM",
+        "n": 208,
+        "target_mean_max_difference": 0.0,
+        "target_variance_ratio": 1.3691251839617613,
+        "decoded_variance_ratio": 1.2712254327366483,
+        "decoded_mean_change_vs_best_norm": 0.0,
+        "decoded_mean_change_over_best_motion": 0.0,
+        "gene_mean_rmse_vs_best": 0.0,
+        "gene_mean_change_over_best_shift_norm": 0.0,
+        "decoded_outside_95_fraction": 0.12980769230769232,
+        "mean_target_residual": 0.9415766577379909
+      },
+      {
+        "celltype": "Pericardium",
+        "n": 92,
+        "target_mean_max_difference": 0.0,
+        "target_variance_ratio": 1.563441958184308,
+        "decoded_variance_ratio": 1.4208213060894526,
+        "decoded_mean_change_vs_best_norm": 0.0,
+        "decoded_mean_change_over_best_motion": 0.0,
+        "gene_mean_rmse_vs_best": 0.0,
+        "gene_mean_change_over_best_shift_norm": 0.0,
+        "decoded_outside_95_fraction": 0.391304347826087,
+        "mean_target_residual": 1.6012294223045986
+      },
+      {
+        "celltype": "SV-CM",
+        "n": 152,
+        "target_mean_max_difference": 0.0,
+        "target_variance_ratio": 1.6221295374617979,
+        "decoded_variance_ratio": 1.4553932606272422,
+        "decoded_mean_change_vs_best_norm": 0.0,
+        "decoded_mean_change_over_best_motion": 0.0,
+        "gene_mean_rmse_vs_best": 0.0,
+        "gene_mean_change_over_best_shift_norm": 0.0,
+        "decoded_outside_95_fraction": 0.4934210526315789,
+        "mean_target_residual": 1.5689546670017747
+      },
+      {
+        "celltype": "Surface Ectoderm",
+        "n": 74,
+        "target_mean_max_difference": 0.0,
+        "target_variance_ratio": 1.3760351709854763,
+        "decoded_variance_ratio": 1.2612544327416673,
+        "decoded_mean_change_vs_best_norm": 0.0,
+        "decoded_mean_change_over_best_motion": 0.0,
+        "gene_mean_rmse_vs_best": 0.0,
+        "gene_mean_change_over_best_shift_norm": 0.0,
+        "decoded_outside_95_fraction": 0.13513513513513514,
+        "mean_target_residual": 1.252419813489872
+      },
+      {
+        "celltype": "aSHF",
+        "n": 120,
+        "target_mean_max_difference": 0.0,
+        "target_variance_ratio": 1.606058714440441,
+        "decoded_variance_ratio": 1.4527878122900595,
+        "decoded_mean_change_vs_best_norm": 0.0,
+        "decoded_mean_change_over_best_motion": 0.0,
+        "gene_mean_rmse_vs_best": 0.0,
+        "gene_mean_change_over_best_shift_norm": 0.0,
+        "decoded_outside_95_fraction": 0.18333333333333332,
+        "mean_target_residual": 1.4439762761105002
+      },
+      {
+        "celltype": "pSHF",
+        "n": 126,
+        "target_mean_max_difference": 0.0,
+        "target_variance_ratio": 1.5422747685935068,
+        "decoded_variance_ratio": 1.4042926192880323,
+        "decoded_mean_change_vs_best_norm": 0.0,
+        "decoded_mean_change_over_best_motion": 0.0,
+        "gene_mean_rmse_vs_best": 0.0,
+        "gene_mean_change_over_best_shift_norm": 0.0,
+        "decoded_outside_95_fraction": 0.23015873015873015,
+        "mean_target_residual": 1.2585097943009826
+      }
+    ],
+    "neural_residual_half": [
+      {
+        "celltype": "AVC-CM",
+        "n": 44,
+        "target_mean_max_difference": 7.105427357601002e-15,
+        "target_variance_ratio": 1.2247940777513817,
+        "decoded_variance_ratio": 1.1772493409961053,
+        "decoded_mean_change_vs_best_norm": 0.05396490584392911,
+        "decoded_mean_change_over_best_motion": 0.019156483573851548,
+        "gene_mean_rmse_vs_best": 0.0016500184245497982,
+        "gene_mean_change_over_best_shift_norm": 0.04676578747160084,
+        "decoded_outside_95_fraction": 0.06818181818181818,
+        "mean_target_residual": 0.6031619966135778
+      },
+      {
+        "celltype": "Blood",
+        "n": 36,
+        "target_mean_max_difference": 5.329070518200751e-15,
+        "target_variance_ratio": 1.205266271765901,
+        "decoded_variance_ratio": 1.0569684150956353,
+        "decoded_mean_change_vs_best_norm": 0.050113199739343486,
+        "decoded_mean_change_over_best_motion": 0.014238959885124617,
+        "gene_mean_rmse_vs_best": 0.001707277979650745,
+        "gene_mean_change_over_best_shift_norm": 0.024296975065665066,
+        "decoded_outside_95_fraction": 0.05555555555555555,
+        "mean_target_residual": 1.3373579859191695
+      },
+      {
+        "celltype": "Foregut",
+        "n": 81,
+        "target_mean_max_difference": 1.0658141036401503e-14,
+        "target_variance_ratio": 1.203537263346071,
+        "decoded_variance_ratio": 1.1479511713258743,
+        "decoded_mean_change_vs_best_norm": 0.07384173036414649,
+        "decoded_mean_change_over_best_motion": 0.03738022638164013,
+        "gene_mean_rmse_vs_best": 0.0022756526639144056,
+        "gene_mean_change_over_best_shift_norm": 0.06546924489905323,
+        "decoded_outside_95_fraction": 0.06172839506172839,
+        "mean_target_residual": 0.8748604611735288
+      },
+      {
+        "celltype": "IFT-CM",
+        "n": 100,
+        "target_mean_max_difference": 7.105427357601002e-15,
+        "target_variance_ratio": 1.215792733077585,
+        "decoded_variance_ratio": 1.1464284007486183,
+        "decoded_mean_change_vs_best_norm": 0.07658868045796116,
+        "decoded_mean_change_over_best_motion": 0.021611193405465974,
+        "gene_mean_rmse_vs_best": 0.0019784491150902053,
+        "gene_mean_change_over_best_shift_norm": 0.06071241968289917,
+        "decoded_outside_95_fraction": 0.07,
+        "mean_target_residual": 0.8828715384025315
+      },
+      {
+        "celltype": "NCC",
+        "n": 11,
+        "target_mean_max_difference": 7.105427357601002e-15,
+        "target_variance_ratio": 1.3269024831944845,
+        "decoded_variance_ratio": 1.2362182621239863,
+        "decoded_mean_change_vs_best_norm": 0.04968904576223183,
+        "decoded_mean_change_over_best_motion": 0.010906133696993236,
+        "gene_mean_rmse_vs_best": 0.00271119622604268,
+        "gene_mean_change_over_best_shift_norm": 0.029694717802873985,
+        "decoded_outside_95_fraction": 0.0,
+        "mean_target_residual": 0.9205579582235697
+      },
+      {
+        "celltype": "OFT/RV-CM",
+        "n": 208,
+        "target_mean_max_difference": 2.1316282072803006e-14,
+        "target_variance_ratio": 1.1689395403093783,
+        "decoded_variance_ratio": 1.1167436219400042,
+        "decoded_mean_change_vs_best_norm": 0.061406504533809546,
+        "decoded_mean_change_over_best_motion": 0.018371392746086092,
+        "gene_mean_rmse_vs_best": 0.0019770903140141505,
+        "gene_mean_change_over_best_shift_norm": 0.07123802386052351,
+        "decoded_outside_95_fraction": 0.08173076923076923,
+        "mean_target_residual": 0.7760882382748145
+      },
+      {
+        "celltype": "Pericardium",
+        "n": 92,
+        "target_mean_max_difference": 5.329070518200751e-15,
+        "target_variance_ratio": 1.2598163140170284,
+        "decoded_variance_ratio": 1.1983576848874589,
+        "decoded_mean_change_vs_best_norm": 0.08826132763059039,
+        "decoded_mean_change_over_best_motion": 0.019390314523641605,
+        "gene_mean_rmse_vs_best": 0.0028330638284544568,
+        "gene_mean_change_over_best_shift_norm": 0.06624786716189311,
+        "decoded_outside_95_fraction": 0.22826086956521738,
+        "mean_target_residual": 1.323874563696657
+      },
+      {
+        "celltype": "SV-CM",
+        "n": 152,
+        "target_mean_max_difference": 2.842170943040401e-14,
+        "target_variance_ratio": 1.2851122215644692,
+        "decoded_variance_ratio": 1.2068342938675831,
+        "decoded_mean_change_vs_best_norm": 0.11883850854385464,
+        "decoded_mean_change_over_best_motion": 0.02201817659646183,
+        "gene_mean_rmse_vs_best": 0.003313457041919586,
+        "gene_mean_change_over_best_shift_norm": 0.0802334994822465,
+        "decoded_outside_95_fraction": 0.28289473684210525,
+        "mean_target_residual": 1.2636437129533158
+      },
+      {
+        "celltype": "Surface Ectoderm",
+        "n": 74,
+        "target_mean_max_difference": 3.552713678800501e-15,
+        "target_variance_ratio": 1.1703627057141135,
+        "decoded_variance_ratio": 1.109726506826152,
+        "decoded_mean_change_vs_best_norm": 0.08196529538522372,
+        "decoded_mean_change_over_best_motion": 0.028744353412272734,
+        "gene_mean_rmse_vs_best": 0.0024595225524194405,
+        "gene_mean_change_over_best_shift_norm": 0.06473257169068362,
+        "decoded_outside_95_fraction": 0.08108108108108109,
+        "mean_target_residual": 1.0042974875408124
+      },
+      {
+        "celltype": "aSHF",
+        "n": 120,
+        "target_mean_max_difference": 2.1316282072803006e-14,
+        "target_variance_ratio": 1.2786117251967453,
+        "decoded_variance_ratio": 1.2133940171784778,
+        "decoded_mean_change_vs_best_norm": 0.0960597630095412,
+        "decoded_mean_change_over_best_motion": 0.023031854049634398,
+        "gene_mean_rmse_vs_best": 0.003222487395422085,
+        "gene_mean_change_over_best_shift_norm": 0.08723752817605798,
+        "decoded_outside_95_fraction": 0.11666666666666667,
+        "mean_target_residual": 1.1265418639160885
+      },
+      {
+        "celltype": "pSHF",
+        "n": 126,
+        "target_mean_max_difference": 2.1316282072803006e-14,
+        "target_variance_ratio": 1.2496189462954708,
+        "decoded_variance_ratio": 1.1873948033161728,
+        "decoded_mean_change_vs_best_norm": 0.09721034775324802,
+        "decoded_mean_change_over_best_motion": 0.024621625770387928,
+        "gene_mean_rmse_vs_best": 0.0028152085962590157,
+        "gene_mean_change_over_best_shift_norm": 0.0807752071866386,
+        "decoded_outside_95_fraction": 0.12698412698412698,
+        "mean_target_residual": 0.9968580182314685
+      }
+    ],
+    "mean_motion_boundary": [
+      {
+        "celltype": "AVC-CM",
+        "n": 44,
+        "target_mean_max_difference": 7.105427357601002e-15,
+        "target_variance_ratio": 1.0,
+        "decoded_variance_ratio": 0.9915799039585095,
+        "decoded_mean_change_vs_best_norm": 0.09594713006607608,
+        "decoded_mean_change_over_best_motion": 0.034059350096610146,
+        "gene_mean_rmse_vs_best": 0.003028652590767914,
+        "gene_mean_change_over_best_shift_norm": 0.08583984353011742,
+        "decoded_outside_95_fraction": 0.022727272727272728,
+        "mean_target_residual": 0.5486368685411175
+      },
+      {
+        "celltype": "Blood",
+        "n": 36,
+        "target_mean_max_difference": 7.105427357601002e-15,
+        "target_variance_ratio": 1.0000000000000002,
+        "decoded_variance_ratio": 0.9248884047351251,
+        "decoded_mean_change_vs_best_norm": 0.09558391881116723,
+        "decoded_mean_change_over_best_motion": 0.027158824275726613,
+        "gene_mean_rmse_vs_best": 0.003278805314561829,
+        "gene_mean_change_over_best_shift_norm": 0.046662026877061814,
+        "decoded_outside_95_fraction": 0.05555555555555555,
+        "mean_target_residual": 1.179000007871014
+      },
+      {
+        "celltype": "Foregut",
+        "n": 81,
+        "target_mean_max_difference": 2.1316282072803006e-14,
+        "target_variance_ratio": 1.0000000000000002,
+        "decoded_variance_ratio": 0.991930357569818,
+        "decoded_mean_change_vs_best_norm": 0.12713037284623618,
+        "decoded_mean_change_over_best_motion": 0.06435605034632308,
+        "gene_mean_rmse_vs_best": 0.004244129665719345,
+        "gene_mean_change_over_best_shift_norm": 0.12210121908075501,
+        "decoded_outside_95_fraction": 0.04938271604938271,
+        "mean_target_residual": 0.7857864084586176
+      },
+      {
+        "celltype": "IFT-CM",
+        "n": 100,
+        "target_mean_max_difference": 1.4210854715202004e-14,
+        "target_variance_ratio": 1.0,
+        "decoded_variance_ratio": 0.9748143425215868,
+        "decoded_mean_change_vs_best_norm": 0.1343069011408008,
+        "decoded_mean_change_over_best_motion": 0.03789766841375232,
+        "gene_mean_rmse_vs_best": 0.0035517889891087187,
+        "gene_mean_change_over_best_shift_norm": 0.10899330292962167,
+        "decoded_outside_95_fraction": 0.02,
+        "mean_target_residual": 0.7805186976368087
+      },
+      {
+        "celltype": "NCC",
+        "n": 11,
+        "target_mean_max_difference": 2.6645352591003757e-15,
+        "target_variance_ratio": 1.0000000000000002,
+        "decoded_variance_ratio": 0.9750509815505554,
+        "decoded_mean_change_vs_best_norm": 0.08405626383609678,
+        "decoded_mean_change_over_best_motion": 0.018449314882255315,
+        "gene_mean_rmse_vs_best": 0.005144843157123387,
+        "gene_mean_change_over_best_shift_norm": 0.056349542029947214,
+        "decoded_outside_95_fraction": 0.0,
+        "mean_target_residual": 0.8370808874093784
+      },
+      {
+        "celltype": "OFT/RV-CM",
+        "n": 208,
+        "target_mean_max_difference": 2.1316282072803006e-14,
+        "target_variance_ratio": 1.0000000000000002,
+        "decoded_variance_ratio": 0.9803007951778577,
+        "decoded_mean_change_vs_best_norm": 0.1105260287971663,
+        "decoded_mean_change_over_best_motion": 0.0330668078099119,
+        "gene_mean_rmse_vs_best": 0.0036302492803173127,
+        "gene_mean_change_over_best_shift_norm": 0.13080423439323072,
+        "decoded_outside_95_fraction": 0.052884615384615384,
+        "mean_target_residual": 0.6993081102982678
+      },
+      {
+        "celltype": "Pericardium",
+        "n": 92,
+        "target_mean_max_difference": 7.105427357601002e-15,
+        "target_variance_ratio": 1.0,
+        "decoded_variance_ratio": 0.9957218080310505,
+        "decoded_mean_change_vs_best_norm": 0.14886234863489883,
+        "decoded_mean_change_over_best_motion": 0.032703878790944614,
+        "gene_mean_rmse_vs_best": 0.005246557096294128,
+        "gene_mean_change_over_best_shift_norm": 0.12268456999862065,
+        "decoded_outside_95_fraction": 0.10869565217391304,
+        "mean_target_residual": 1.201212684659742
+      },
+      {
+        "celltype": "SV-CM",
+        "n": 152,
+        "target_mean_max_difference": 3.552713678800501e-14,
+        "target_variance_ratio": 0.9999999999999998,
+        "decoded_variance_ratio": 0.9834210000345717,
+        "decoded_mean_change_vs_best_norm": 0.19995359517559452,
+        "decoded_mean_change_over_best_motion": 0.03704702813607758,
+        "gene_mean_rmse_vs_best": 0.006100819037936947,
+        "gene_mean_change_over_best_shift_norm": 0.1477279031926176,
+        "decoded_outside_95_fraction": 0.15789473684210525,
+        "mean_target_residual": 1.127212099214766
+      },
+      {
+        "celltype": "Surface Ectoderm",
+        "n": 74,
+        "target_mean_max_difference": 7.105427357601002e-15,
+        "target_variance_ratio": 1.0,
+        "decoded_variance_ratio": 0.9761613355426105,
+        "decoded_mean_change_vs_best_norm": 0.1444395107875333,
+        "decoded_mean_change_over_best_motion": 0.050653393308225735,
+        "gene_mean_rmse_vs_best": 0.004533836740113734,
+        "gene_mean_change_over_best_shift_norm": 0.11932678215313111,
+        "decoded_outside_95_fraction": 0.04054054054054054,
+        "mean_target_residual": 0.9087646786495067
+      },
+      {
+        "celltype": "aSHF",
+        "n": 120,
+        "target_mean_max_difference": 2.1316282072803006e-14,
+        "target_variance_ratio": 1.0,
+        "decoded_variance_ratio": 0.9952197354408897,
+        "decoded_mean_change_vs_best_norm": 0.15709410569970353,
+        "decoded_mean_change_over_best_motion": 0.037665807213932374,
+        "gene_mean_rmse_vs_best": 0.0060089357776620025,
+        "gene_mean_change_over_best_shift_norm": 0.16267083153113493,
+        "decoded_outside_95_fraction": 0.06666666666666667,
+        "mean_target_residual": 1.0043290566987695
+      },
+      {
+        "celltype": "pSHF",
+        "n": 126,
+        "target_mean_max_difference": 1.4210854715202004e-14,
+        "target_variance_ratio": 1.0,
+        "decoded_variance_ratio": 0.990627487753743,
+        "decoded_mean_change_vs_best_norm": 0.16373511811892782,
+        "decoded_mean_change_over_best_motion": 0.04147114887426998,
+        "gene_mean_rmse_vs_best": 0.005272930007534233,
+        "gene_mean_change_over_best_shift_norm": 0.1512932343291389,
+        "decoded_outside_95_fraction": 0.07936507936507936,
+        "mean_target_residual": 0.9002127074572265
+      }
+    ]
+  },
+  "script_sha256": "116deb665fab6f0d2e9a1f17215546f7904dce7fc75f011740da5342a345a078",
+  "input_sha256": {
+    "analysis/results/architecture_round4/fitted_neural_flow.joblib": "f05d3e8177f71216243b9600a3a3740179197bc69c5aca0e1e6e2baa563cf468",
+    "analysis/results/architecture_round4/generation_parameters.npz": "fbd44c9d0ae2f406f56fec041da1d809563c840f44fa698e8473cbeb82bf9865",
+    "analysis/results/architecture_round4/neural_ot_E10.5.h5ad": "a24520a91bbc601ed9601bf0f6d8f8e140c76eb2165ed177ce116f04b22642bb",
+    "analysis/results/decoder_round6/neural_ot_decode_E10.5.h5ad": "ebce2f71765a3f01479436a00ada57554992bf689ed8f6771bb3db06035149a5",
+    "data/raw/T1/E9.5_RNA.h5ad": "0296e0043842f944a663f3c11ac1542d1bbee733c1cd657bd56f75af65958361",
+    "analysis/scripts/fit_decoder_t1.py": "f32636a77806eaede72ac4689546f70716d1c924eb0b8413b361fca510bc8e88",
+    "analysis/scripts/fit_gaussian_transport_t1.py": "3e8a6f881c63ac7669f0356e05e8a3d37d0095e4d673259cd80d12f533bdd944"
+  },
+  "python": "3.14.6",
+  "packages": {
+    "numpy": "2.4.6",
+    "scipy": "1.18.0",
+    "scikit-learn": "1.9.0",
+    "anndata": "0.13.4",
+    "joblib": "1.5.3"
+  },
+  "official_evaluation": "scored_once",
+  "official_submission_id": "[submission-id-removed]",
+  "official_score_file": "score_[submission-id-removed].json"
+}

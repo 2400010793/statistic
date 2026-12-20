@@ -1,0 +1,381 @@
+{
+  "scope": "Training geometry and saved prediction diagnostics, NOT E10.5 accuracy.",
+  "script_sha256": "fa5ec60a935eeaabab53dcd1ee01b385cbf4591e0d1adcc623eecd7c0d3421de",
+  "ot": [
+    {
+      "celltype": "AVC-CM",
+      "early_variance_trace": 70.10575401015303,
+      "ancestor_variance_trace": 33.42953457950128,
+      "late_variance_trace": 81.54718552095153,
+      "ancestor_to_early_variance_ratio": 0.4768443767776873,
+      "centered_velocity_radial_regression_slope": 0.4353620705091643,
+      "mean_shift_norm": 6.092093986509814,
+      "individual_velocity_norm": {
+        "mean": 7.646632117012877,
+        "median": 7.448011370403968,
+        "p10": 6.404787495652866,
+        "p90": 8.921659148838508
+      }
+    },
+    {
+      "celltype": "Blood",
+      "early_variance_trace": 66.35632298905048,
+      "ancestor_variance_trace": 35.884073901939864,
+      "late_variance_trace": 65.44656413472858,
+      "ancestor_to_early_variance_ratio": 0.5407785164325806,
+      "centered_velocity_radial_regression_slope": 0.36883854190639354,
+      "mean_shift_norm": 7.663946186049574,
+      "individual_velocity_norm": {
+        "mean": 8.693429235028457,
+        "median": 8.435666180227404,
+        "p10": 7.5114958572173585,
+        "p90": 10.239529259969132
+      }
+    },
+    {
+      "celltype": "Foregut",
+      "early_variance_trace": 159.0157811750604,
+      "ancestor_variance_trace": 90.99101935966888,
+      "late_variance_trace": 148.25059091972727,
+      "ancestor_to_early_variance_ratio": 0.5722137682642763,
+      "centered_velocity_radial_regression_slope": 0.31885509022506203,
+      "mean_shift_norm": 4.155883393482257,
+      "individual_velocity_norm": {
+        "mean": 7.231329696129838,
+        "median": 7.049142311123387,
+        "p10": 5.553990317383246,
+        "p90": 9.128995119096308
+      }
+    },
+    {
+      "celltype": "IFT-CM",
+      "early_variance_trace": 156.40821981805868,
+      "ancestor_variance_trace": 86.50442810076812,
+      "late_variance_trace": 112.8029358669124,
+      "ancestor_to_early_variance_ratio": 0.5530682991047025,
+      "centered_velocity_radial_regression_slope": 0.31823408505626694,
+      "mean_shift_norm": 8.096213215685367,
+      "individual_velocity_norm": {
+        "mean": 10.278771442006626,
+        "median": 10.155430356087903,
+        "p10": 7.543858380225039,
+        "p90": 13.348164250501984
+      }
+    },
+    {
+      "celltype": "NCC",
+      "early_variance_trace": 91.1571500947399,
+      "ancestor_variance_trace": 48.17767534008437,
+      "late_variance_trace": 104.56078953077628,
+      "ancestor_to_early_variance_ratio": 0.5285123030943065,
+      "centered_velocity_radial_regression_slope": 0.4424343450958244,
+      "mean_shift_norm": 8.54913468599451,
+      "individual_velocity_norm": {
+        "mean": 10.2092882857418,
+        "median": 10.377737964610512,
+        "p10": 7.058372520459734,
+        "p90": 13.34349146919859
+      }
+    },
+    {
+      "celltype": "OFT/RV-CM",
+      "early_variance_trace": 151.49721128994148,
+      "ancestor_variance_trace": 84.73848762145865,
+      "late_variance_trace": 137.27367557040813,
+      "ancestor_to_early_variance_ratio": 0.5593402472556588,
+      "centered_velocity_radial_regression_slope": 0.3115771435090488,
+      "mean_shift_norm": 7.3724858837411205,
+      "individual_velocity_norm": {
+        "mean": 9.224850809726739,
+        "median": 8.916633488462969,
+        "p10": 7.770261220878459,
+        "p90": 10.926006409596477
+      }
+    },
+    {
+      "celltype": "Pericardium",
+      "early_variance_trace": 138.2375540479382,
+      "ancestor_variance_trace": 57.89262968215803,
+      "late_variance_trace": 168.9710759415849,
+      "ancestor_to_early_variance_ratio": 0.4187909000623806,
+      "centered_velocity_radial_regression_slope": 0.49285827275236666,
+      "mean_shift_norm": 9.835017046895059,
+      "individual_velocity_norm": {
+        "mean": 12.202379480038445,
+        "median": 11.99359719241375,
+        "p10": 10.197855336962503,
+        "p90": 14.739303814400756
+      }
+    },
+    {
+      "celltype": "SV-CM",
+      "early_variance_trace": 111.70500367919583,
+      "ancestor_variance_trace": 44.85843847822367,
+      "late_variance_trace": 163.60653453590317,
+      "ancestor_to_early_variance_ratio": 0.4015794906291937,
+      "centered_velocity_radial_regression_slope": 0.5634623779686913,
+      "mean_shift_norm": 11.93422597913223,
+      "individual_velocity_norm": {
+        "mean": 14.1269604531962,
+        "median": 14.609603696585523,
+        "p10": 10.069924078879438,
+        "p90": 17.575030744437658
+      }
+    },
+    {
+      "celltype": "Surface Ectoderm",
+      "early_variance_trace": 177.73892345993693,
+      "ancestor_variance_trace": 97.9156864059765,
+      "late_variance_trace": 165.3956266691156,
+      "ancestor_to_early_variance_ratio": 0.5508961374352371,
+      "centered_velocity_radial_regression_slope": 0.356007840454934,
+      "mean_shift_norm": 6.442649387407897,
+      "individual_velocity_norm": {
+        "mean": 9.335910847242312,
+        "median": 8.805898333030555,
+        "p10": 7.1349628365882936,
+        "p90": 12.76927643812525
+      }
+    },
+    {
+      "celltype": "aSHF",
+      "early_variance_trace": 119.04207563149836,
+      "ancestor_variance_trace": 50.826179381036816,
+      "late_variance_trace": 183.6116845112775,
+      "ancestor_to_early_variance_ratio": 0.42695978805319384,
+      "centered_velocity_radial_regression_slope": 0.554167307276982,
+      "mean_shift_norm": 9.27906418794886,
+      "individual_velocity_norm": {
+        "mean": 12.330877218420552,
+        "median": 12.302321478011136,
+        "p10": 9.611618151099576,
+        "p90": 14.973556142202558
+      }
+    },
+    {
+      "celltype": "pSHF",
+      "early_variance_trace": 148.19005602134484,
+      "ancestor_variance_trace": 69.56099367678658,
+      "late_variance_trace": 162.18627613858845,
+      "ancestor_to_early_variance_ratio": 0.46940392320768964,
+      "centered_velocity_radial_regression_slope": 0.4367147000080972,
+      "mean_shift_norm": 8.572294531998857,
+      "individual_velocity_norm": {
+        "mean": 10.898293899096506,
+        "median": 10.853172712938129,
+        "p10": 8.614861160304603,
+        "p90": 13.427965536934101
+      }
+    }
+  ],
+  "decoder": {
+    "neural_ot": {
+      "n_shared_rows": 1044,
+      "wanted_motion_norm": {
+        "mean": 5.463860092692971,
+        "median": 5.3157772362571745,
+        "p10": 3.8789942765953347,
+        "p90": 7.202891082348047
+      },
+      "realized_motion_norm": {
+        "mean": 4.147043792135022,
+        "median": 4.475518779115266,
+        "p10": 1.1653938658787133,
+        "p90": 7.03721334647582
+      },
+      "direction_cosine": {
+        "mean": 0.4975836474977725,
+        "median": 0.46540652483049877,
+        "p10": 0.021114150171423464,
+        "p90": 0.9773142757504105
+      },
+      "opposite_motion_fraction": 0.09195402298850575,
+      "decoder_error_over_wanted_motion": {
+        "mean": 1.0616484283317662,
+        "median": 1.02979761265697,
+        "p10": 0.7461786101948822,
+        "p90": 1.451804123662343
+      },
+      "fraction_decoding_closer_than_donor": 1.0,
+      "fraction_decoding_closer_than_original": 0.46839080459770116,
+      "decoder_error_norm": {
+        "mean": 5.702714027923779,
+        "median": 5.533803938651911,
+        "p10": 3.603766249658718,
+        "p90": 7.887648358305926
+      },
+      "by_type": [
+        {
+          "celltype": "AVC-CM",
+          "n": 44,
+          "mean_direction_cosine": 0.4968919446991761,
+          "median_error_over_motion": 1.1166840644403895
+        },
+        {
+          "celltype": "Blood",
+          "n": 36,
+          "mean_direction_cosine": 0.3813058507532409,
+          "median_error_over_motion": 1.1168615811196276
+        },
+        {
+          "celltype": "Foregut",
+          "n": 81,
+          "mean_direction_cosine": 0.36539002506741197,
+          "median_error_over_motion": 1.408755145020648
+        },
+        {
+          "celltype": "IFT-CM",
+          "n": 100,
+          "mean_direction_cosine": 0.5581481357754322,
+          "median_error_over_motion": 0.98582066336624
+        },
+        {
+          "celltype": "NCC",
+          "n": 11,
+          "mean_direction_cosine": 0.5671185388862154,
+          "median_error_over_motion": 1.112671611027662
+        },
+        {
+          "celltype": "OFT/RV-CM",
+          "n": 208,
+          "mean_direction_cosine": 0.48710958191569126,
+          "median_error_over_motion": 1.0377746027583385
+        },
+        {
+          "celltype": "Pericardium",
+          "n": 92,
+          "mean_direction_cosine": 0.488345021235348,
+          "median_error_over_motion": 1.0570574634148882
+        },
+        {
+          "celltype": "SV-CM",
+          "n": 152,
+          "mean_direction_cosine": 0.5758015234686255,
+          "median_error_over_motion": 0.913306492454063
+        },
+        {
+          "celltype": "Surface Ectoderm",
+          "n": 74,
+          "mean_direction_cosine": 0.43013033412067764,
+          "median_error_over_motion": 1.2573600252037753
+        },
+        {
+          "celltype": "aSHF",
+          "n": 120,
+          "mean_direction_cosine": 0.523749630685107,
+          "median_error_over_motion": 1.0052761788706002
+        },
+        {
+          "celltype": "pSHF",
+          "n": 126,
+          "mean_direction_cosine": 0.5062650419964462,
+          "median_error_over_motion": 1.0349247681993314
+        }
+      ]
+    },
+    "neural_ot_growth": {
+      "n_shared_rows": 1042,
+      "wanted_motion_norm": {
+        "mean": 5.480093768801396,
+        "median": 5.342649756582931,
+        "p10": 3.85556956105602,
+        "p90": 7.187267164293276
+      },
+      "realized_motion_norm": {
+        "mean": 4.192849571713174,
+        "median": 4.4390443520401845,
+        "p10": 1.1361971765720558,
+        "p90": 7.084061632175605
+      },
+      "direction_cosine": {
+        "mean": 0.4991502256489615,
+        "median": 0.465598072974434,
+        "p10": 0.0209610465828321,
+        "p90": 0.9779593006413246
+      },
+      "opposite_motion_fraction": 0.09021113243761997,
+      "decoder_error_over_wanted_motion": {
+        "mean": 1.0619313431561153,
+        "median": 1.0260384595733227,
+        "p10": 0.7473827331033907,
+        "p90": 1.4378756510739834
+      },
+      "fraction_decoding_closer_than_donor": 1.0,
+      "fraction_decoding_closer_than_original": 0.472168905950096,
+      "decoder_error_norm": {
+        "mean": 5.739267345958995,
+        "median": 5.61113952468858,
+        "p10": 3.4742458902684086,
+        "p90": 8.099499012677574
+      },
+      "by_type": [
+        {
+          "celltype": "AVC-CM",
+          "n": 40,
+          "mean_direction_cosine": 0.4890582233261931,
+          "median_error_over_motion": 1.16062569444026
+        },
+        {
+          "celltype": "Blood",
+          "n": 19,
+          "mean_direction_cosine": 0.4145955545042931,
+          "median_error_over_motion": 1.0201275000231202
+        },
+        {
+          "celltype": "Foregut",
+          "n": 89,
+          "mean_direction_cosine": 0.3604061192729863,
+          "median_error_over_motion": 1.3649442734044333
+        },
+        {
+          "celltype": "IFT-CM",
+          "n": 90,
+          "mean_direction_cosine": 0.5381739754657852,
+          "median_error_over_motion": 1.027103573714284
+        },
+        {
+          "celltype": "NCC",
+          "n": 8,
+          "mean_direction_cosine": 0.46642340289986833,
+          "median_error_over_motion": 1.1548478172728303
+        },
+        {
+          "celltype": "OFT/RV-CM",
+          "n": 237,
+          "mean_direction_cosine": 0.48930321822382633,
+          "median_error_over_motion": 1.0286116499481643
+        },
+        {
+          "celltype": "Pericardium",
+          "n": 113,
+          "mean_direction_cosine": 0.5039569059820956,
+          "median_error_over_motion": 1.0068358117386305
+        },
+        {
+          "celltype": "SV-CM",
+          "n": 148,
+          "mean_direction_cosine": 0.5884645542999709,
+          "median_error_over_motion": 0.8930771825131338
+        },
+        {
+          "celltype": "Surface Ectoderm",
+          "n": 50,
+          "mean_direction_cosine": 0.4283859782607419,
+          "median_error_over_motion": 1.1629301218765067
+        },
+        {
+          "celltype": "aSHF",
+          "n": 121,
+          "mean_direction_cosine": 0.4928126643131367,
+          "median_error_over_motion": 1.0489861969259053
+        },
+        {
+          "celltype": "pSHF",
+          "n": 127,
+          "mean_direction_cosine": 0.5305300992191126,
+          "median_error_over_motion": 1.0679290073985093
+        }
+      ]
+    }
+  }
+}

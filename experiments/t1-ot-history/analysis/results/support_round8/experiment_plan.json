@@ -1,0 +1,33 @@
+{
+  "name": "neural_joint_support",
+  "seed": 20261116,
+  "scope": "Offline only; no submissions, no format API calls, no new-seed official comparisons. Round8 follows mechanistic audit of round7.",
+  "models": {
+    "neural_joint_support": {
+      "architecture": "Frozen neural flow with training-stable detection residuals, bounded neighbor support edits and constrained decoder"
+    }
+  },
+  "fixed": [
+    "scored candidate source cells and order",
+    "composition",
+    "neural flow",
+    "future PCA20 targets",
+    "PCA representation"
+  ],
+  "joint_mean_gate": "Require stable observed mean and detection directions to agree, and the current prediction to still need that signed mean change. Rank edits by reliable residual mean effect, not logit magnitude. Cap total direct edit mass at that residual before normalization.",
+  "detection": "Jeffreys logit drift; positive-part reliability max(0,1-variance/drift^2); previous type lambda; >=90% agreement in ten repeated two-half splits; >=10 positives and >=1% detection at each stage.",
+  "variance": "Delta-method logit variance 1/(k+.5)+1/(n-k+.5), summed over stages.",
+  "avoid_double_counting": "Forecast count anchored to original source sample, not donor predictions. Only supply remaining change toward that count in the training-supported direction. Never add a full second expression drift.",
+  "budget": "Per-gene change capped at ceil(0.1*n_type); each cell at most ceil(0.05*old_nonzero_count) support flips; prioritize reliable genes.",
+  "activation": "K15 original-source neighbors excluding source; require >=20% positive neighbors; initialize conditional positive mean without exceeding residual mean budget.",
+  "deactivation": "Remove weakest positive values first subject to cell flip budget.",
+  "decoder": "Same .1 expression trust penalty and smooth 0.5-2 gains; anchor to the original unrefined neural expression with proposed support, not a second refinement of the scored candidate. No-op rows stay bitwise unchanged. Reconstruct scored output as a no-support-change control.",
+  "validation": "Five separate within-stage half splits; fit drift/reliability using train halves only, compare to noisy held-out stage differences. Diagnostic of estimated differences, NOT temporal forecast validation.",
+  "limitations": [
+    "Fixed future target may conflict with detection trend.",
+    "No embryo-level metadata; cell halves do not control batch or biological replicate effects.",
+    "Unmatched types remain unchanged.",
+    "Duplicate source cells can acquire different support through finite-population allocation.",
+    "Local checks do not establish improved official score."
+  ]
+}

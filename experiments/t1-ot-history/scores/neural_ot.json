@@ -1,0 +1,18 @@
+{
+  "task": "T1",
+  "phase": "p2",
+  "split": "val",
+  "model": "Course T1 neural_ot seed20261115",
+  "status": "scored",
+  "scored_at": "2026-11-15T14:31:50+00:00",
+  "filename": "neural_ot_E10.5.h5ad",
+  "bytes": 36787982,
+  "sha256": "a24520a91bbc601ed9601bf0f6d8f8e140c76eb2165ed177ce116f04b22642bb",
+  "headline": 48.9065,
+  "metrics": {
+    "de_score": 40.2128,
+    "de_direction": 53.2305,
+    "mmd_u": 51.2733,
+    "variogram": 50.8184
+  }
+}

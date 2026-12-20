@@ -1,0 +1,13 @@
+{
+  "scope": "Exploratory response to round39: about93% of pooled historical mean-shift squared norm lies in protected50D. Five reused historical folds, no independent future validation.",
+  "architecture": "Start expanded50; release exactly ONE direction inside its protected50D basis, aligned with globally empirical-Bayes-shrunk historical mean change. Preserve the49 orthogonal coordinates. Target pooled coordinate = source mean + historical projected change; subtract current predicted coordinate, apply HALF the missing shift. All cells use the same target increment.",
+  "fixed": {
+    "missing_shift_fraction": 0.5,
+    "observed_horizon": 1.0,
+    "future_horizon": 0.5
+  },
+  "controls": "Same saved source, target, donor and baseline expression as round38. No cell-type reweighting, no new genes activated, no nonlinear-flow replacement.",
+  "gate": "Pooled DE average gain>=.01 and >=4/5 wins vs expanded50; MMD/variogram/meanRMSE <=1.01x, direction loss<=.005. Inspect shared-type negative effects separately. Same-stage null required before a recommendation.",
+  "risk": "Historical population differences can be composition or batch effects rather than a shared developmental program. Uniform coordinate correction is an approximation and can distort individual lineages. Two stages do not validate future continuation.",
+  "official_activity": "none"
+}

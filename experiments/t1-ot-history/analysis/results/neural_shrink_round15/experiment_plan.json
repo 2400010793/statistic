@@ -1,0 +1,38 @@
+{
+  "round": 15,
+  "seed": 20261121,
+  "scope": "Offline mechanism experiment, no API or held-out future truth.",
+  "arms": {
+    "original_control": 1.0,
+    "neural_residual_half": 0.5,
+    "mean_motion_boundary": 0.0
+  },
+  "candidate": "neural_residual_half",
+  "selection": "Exactly one prespecified moderate candidate lambda=.5. Lambda=1 is a reproduction control, lambda=0 is a diagnostic boundary. No tuning or claim of future improvement.",
+  "formula": "d_i=z_future_i-z_source_i; within the fixed output batch and each shared type, d_bar=mean(d_i); target_lambda=z_source_i+d_bar+lambda*(d_i-d_bar). Lambda=1 uses saved targets verbatim.",
+  "fixed": [
+    "network and PCA",
+    "2000 source indices/order and composition",
+    "donor identities and zero support",
+    "original neural pre-corrected expression anchor",
+    "decoder objective, gain bounds, regularization and optimizer",
+    "mean latent target within each shared type"
+  ],
+  "decoder": "Single optimization from legacy neural anchor, never a second pass from the scored output; regularization .1, log gain bound log(2), L-BFGS maxiter100.",
+  "checks": [
+    "lambda=1 reproduces scored best",
+    "target mean invariant",
+    "source duplicates map identically",
+    "unshared outputs unchanged",
+    "finite nonnegative log-normalized float32; official gene order",
+    "effect on actual decoded mean, variance, support departure and baseline differential-expression ranking"
+  ],
+  "limitations": [
+    "Counterfactual target is not E10.5 ground truth.",
+    "Lower variance or staying near E9.5 is not an accuracy objective.",
+    "Latent target mean invariance does not guarantee gene-expression mean invariance after nonlinear decoding.",
+    "Legacy anchors already carry neural pre-correction, and zero support is frozen.",
+    "Shared-type rows are 1044/2000; remaining rows unchanged.",
+    "No clean future temporal holdout is available."
+  ]
+}

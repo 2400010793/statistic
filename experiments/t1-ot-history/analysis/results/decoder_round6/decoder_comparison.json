@@ -1,0 +1,139 @@
+{
+  "scope": "Internal consistency in training PCA20, not E10.5 accuracy. Same 2000 sampled cells.",
+  "before": {
+    "n_shared_rows": 1044,
+    "decoder_error_norm": {
+      "mean": 5.702714027923779,
+      "median": 5.533803938651911,
+      "p10": 3.603766249658718,
+      "p90": 7.887648358305926
+    },
+    "decoder_error_over_wanted_motion": {
+      "mean": 1.0616484283317662,
+      "median": 1.02979761265697,
+      "p10": 0.7461786101948822,
+      "p90": 1.451804123662343
+    },
+    "direction_cosine": {
+      "mean": 0.4975836474977725,
+      "median": 0.46540652483049877,
+      "p10": 0.021114150171423464,
+      "p90": 0.9773142757504105
+    },
+    "opposite_motion_fraction": 0.09195402298850575,
+    "fraction_closer_than_original": 0.46839080459770116
+  },
+  "after": {
+    "n_shared_rows": 1044,
+    "decoder_error_norm": {
+      "mean": 1.2522894611898707,
+      "median": 1.1177412585560793,
+      "p10": 0.647456383817554,
+      "p90": 1.9793835207613164
+    },
+    "decoder_error_over_wanted_motion": {
+      "mean": 0.23013553307541756,
+      "median": 0.2047500199125467,
+      "p10": 0.1373216056764786,
+      "p90": 0.3539772023683417
+    },
+    "direction_cosine": {
+      "mean": 0.975379283991976,
+      "median": 0.984813928678919,
+      "p10": 0.9435395408505807,
+      "p90": 0.998915758011072
+    },
+    "opposite_motion_fraction": 0.0,
+    "fraction_closer_than_original": 1.0
+  },
+  "by_type": [
+    {
+      "celltype": "AVC-CM",
+      "n": 44,
+      "before_error_mean": 4.236417543510098,
+      "after_error_mean": 0.7302860594732242,
+      "before_cosine_median": 0.3986328867549196,
+      "after_cosine_median": 0.9888408141306978
+    },
+    {
+      "celltype": "Blood",
+      "n": 36,
+      "before_error_mean": 5.167749247695848,
+      "after_error_mean": 1.5828139172789084,
+      "before_cosine_median": 0.4132940012216241,
+      "after_cosine_median": 0.950590804319025
+    },
+    {
+      "celltype": "Foregut",
+      "n": 81,
+      "before_error_mean": 5.079488594198228,
+      "after_error_mean": 1.1151382860965555,
+      "before_cosine_median": 0.2690556331591012,
+      "after_cosine_median": 0.9710950711258878
+    },
+    {
+      "celltype": "IFT-CM",
+      "n": 100,
+      "before_error_mean": 5.089171481409213,
+      "after_error_mean": 1.0967634073083279,
+      "before_cosine_median": 0.49605405651311274,
+      "after_cosine_median": 0.9867075780110715
+    },
+    {
+      "celltype": "NCC",
+      "n": 11,
+      "before_error_mean": 5.746560233253995,
+      "after_error_mean": 1.1002866799526638,
+      "before_cosine_median": 0.4774824038589968,
+      "after_cosine_median": 0.9841099994015317
+    },
+    {
+      "celltype": "OFT/RV-CM",
+      "n": 208,
+      "before_error_mean": 4.884869575815132,
+      "after_error_mean": 0.9415766577379909,
+      "before_cosine_median": 0.4660721944511763,
+      "after_cosine_median": 0.9856507063916587
+    },
+    {
+      "celltype": "Pericardium",
+      "n": 92,
+      "before_error_mean": 6.640382655011775,
+      "after_error_mean": 1.6012294223045986,
+      "before_cosine_median": 0.41963584445550606,
+      "after_cosine_median": 0.9807111302918097
+    },
+    {
+      "celltype": "SV-CM",
+      "n": 152,
+      "before_error_mean": 6.864077260151075,
+      "after_error_mean": 1.5689546670017747,
+      "before_cosine_median": 0.5833590694968265,
+      "after_cosine_median": 0.9882040489501509
+    },
+    {
+      "celltype": "Surface Ectoderm",
+      "n": 74,
+      "before_error_mean": 5.5965892211031365,
+      "after_error_mean": 1.252419813489872,
+      "before_cosine_median": 0.31357120597058513,
+      "after_cosine_median": 0.9707657110296168
+    },
+    {
+      "celltype": "aSHF",
+      "n": 120,
+      "before_error_mean": 6.367166665292461,
+      "after_error_mean": 1.4439762761105002,
+      "before_cosine_median": 0.471804925803298,
+      "after_cosine_median": 0.9870497507701623
+    },
+    {
+      "celltype": "pSHF",
+      "n": 126,
+      "before_error_mean": 5.9453078707447355,
+      "after_error_mean": 1.2585097943009826,
+      "before_cosine_median": 0.4327498742545287,
+      "after_cosine_median": 0.9863167170300793
+    }
+  ]
+}

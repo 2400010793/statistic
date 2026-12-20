@@ -1,0 +1,35 @@
+{
+  "seed": 20261123,
+  "scope": "Exploratory new architecture: frozen best neural predictor plus gated cross-label kernel-transport experts. No API, external training data, or future labels.",
+  "inspiration": [
+    {
+      "title": "TrajectoryNet (ICML2020)",
+      "url": "https://proceedings.mlr.press/v119/tong20a.html",
+      "relation": "Related distributional dynamics problem, not a reimplementation or imported model."
+    },
+    {
+      "title": "Mapping cells through time and space with moscot (Nature2025)",
+      "url": "https://www.nature.com/articles/s41586-024-08453-2",
+      "relation": "Motivates cross-stage state mapping; this implementation is custom NumPy/SciPy, not moscot."
+    }
+  ],
+  "candidate": "neural_crosslabel_experts",
+  "architecture": "Cross-label compatible early pools -> entropy OT derived velocities -> independent RBF-kernel velocity expert for each newly covered late type -> uncertainty-gated short extrapolation -> existing constrained decoder.",
+  "gate": "Only formerly unshared late types. Top early-type fraction among 30-nearest expression neighbors >=.90 in full early pool and >=.90 in EACH of two disjoint early halves, with the same winning early type. Each output cell must have >=.80 full-pool neighbors in that winning type.",
+  "pool": "Early anchors drawn without replacement, weighted by appearances among the late group nearest30 compatible early neighbors; cap384. Late anchors cap384. Actual expression compatibility, NOT asserted ancestry.",
+  "OT": "Uniform-marginal Sinkhorn inside each compatible pool, epsilon=.1 median squared distance, <=2000 iterations, marginal tolerance1e-6. Conditional early barycenter gives derived velocity.",
+  "kernel": "RBF K based on median squared late-anchor distance; f(z)=mean_velocity+k(z,B)(K+.1I)^(-1)(v-mean_velocity). Objective squared error plus RKHS ridge penalty. 20% derived-label anchors for diagnostic; refit all anchors after diagnostic.",
+  "extrapolation": "Fixed horizon .25 with4 Euler steps; speed cap derived-label velocity norm95%. Kernel support variance u=clip(1-k(K+.1I)^(-1)k.T,0,1); multiply each step velocity by1-u. Smaller update away from observed expert states.",
+  "decoder": "Single original .1-regularized constrained decoder; source E9.5 expression anchor for newly covered cells, which were copied by old best. Shared-type outputs bitwise frozen.",
+  "selection": "Thresholds/architecture fixed after descriptive neighbor audit; no independent validation claim, no parameter search based on future scores.",
+  "limitations": [
+    "Expression neighbors are not proven ancestors; labels and PCA may be batch-sensitive.",
+    "The same-name diagnostic demonstrates nearest matching can fail for some types.",
+    "Kernel/OT held-out diagnostic labels are constructed from both training stages, not future truth.",
+    "Continuation of branch specification beyond E9.5 may be wrong.",
+    "Only two stages cannot establish acceleration or saturation.",
+    "Frozen source zero support misses newly activated genes.",
+    "Kernel variance is a support heuristic, not calibrated biological uncertainty.",
+    "The .25 horizon is a conservative design assumption, not a data-identified future interval."
+  ]
+}

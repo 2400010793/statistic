@@ -1,0 +1,62 @@
+{
+  "scope": "training-only descriptive diagnostics",
+  "pca_sample_type_counts": {
+    "E8.5": {
+      "AVC-CM": 60,
+      "Blood": 24,
+      "EXEM": 70,
+      "Endothelium": 101,
+      "Foregut": 221,
+      "IFT-CM": 92,
+      "JCF": 98,
+      "LV-CM": 32,
+      "NCC": 24,
+      "Neural Tube": 61,
+      "OFT/RV-CM": 99,
+      "Paraxial Mesoderm": 77,
+      "Pericardium": 66,
+      "RV-CM": 35,
+      "SV-CM": 33,
+      "Surface Ectoderm": 144,
+      "aSHF": 59,
+      "pSHF": 204
+    },
+    "E9.5": {
+      "AVC-CM": 34,
+      "BEC": 17,
+      "Blood": 23,
+      "Endocardium": 145,
+      "Epithelium": 17,
+      "Foregut": 78,
+      "Hepatocyte": 108,
+      "IFT-CM": 45,
+      "NCC": 4,
+      "NCC-derived": 52,
+      "OFT/RV-CM": 162,
+      "Pericardium": 94,
+      "Proepicardium": 82,
+      "ST": 65,
+      "SV-CM": 104,
+      "Surface Ectoderm": 59,
+      "V-CM": 98,
+      "aPHM": 23,
+      "aSHF": 97,
+      "pPHM": 97,
+      "pSHF": 96
+    }
+  },
+  "retained_trend_energy": {
+    "NCC": 0.29757565655059826,
+    "Foregut": 0.36556948648477616,
+    "AVC-CM": 0.45935173829427217,
+    "Blood": 0.4632960718029468,
+    "Surface Ectoderm": 0.5696097177198892,
+    "OFT/RV-CM": 0.6421532456255672,
+    "aSHF": 0.6705177531322217,
+    "IFT-CM": 0.6949825885125082,
+    "Pericardium": 0.6961745736148536,
+    "pSHF": 0.701443878484139,
+    "SV-CM": 0.7597025248559252
+  },
+  "note": "Low retention may remove noise or useful signal; target scores are required to distinguish these possibilities."
+}

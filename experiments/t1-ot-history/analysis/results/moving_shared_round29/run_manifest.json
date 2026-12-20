@@ -1,0 +1,185 @@
+{
+  "name": "moving_ot_debiased",
+  "scope": "Single local candidate replacing shared-type dynamics in official best neural_ot_decode. No API calls.",
+  "architecture": "Moving RBF velocity field, same-epsilon self-debiased OT displacement; reference anchors move along constant observed paths. Same original OT cross anchors and barycenters. RBF ridge.1 and median late squared-distance bandwidth.",
+  "fixed": [
+    "2000 source cell indices and composition",
+    "original best1044 shared outputs selected",
+    "original neural donor identities and pre-corrected expression anchors",
+    "original type speed caps",
+    "future horizon.5 and8Euler steps",
+    "PCA20 and original constrained decoder",
+    "956 nonshared outputs exactly unchanged from official best"
+  ],
+  "limits": [
+    "No future timepoint validates constant-velocity continuation.",
+    "Original neural anchor retained to isolate dynamics; it still carries old model information.",
+    "Positive support frozen, no new-gene activation.",
+    "No comparison score prediction or statistical significance claim."
+  ],
+  "selection": "One prespecified debiased arm. Raw moving field used only as an ablation; no type exclusions or horizon tuning.",
+  "models": {
+    "moving_ot_debiased": {
+      "architecture": "Moving RBF velocity field, same-epsilon self-debiased OT displacement; reference anchors move along constant observed paths. Same original OT cross anchors and barycenters. RBF ridge.1 and median late squared-distance bandwidth."
+    }
+  },
+  "files": {
+    "moving_ot_debiased": {
+      "path": "analysis/results/moving_shared_round29/moving_ot_debiased_E10.5.h5ad",
+      "bytes": 37193522,
+      "sha256": "9590f1e6927f02f7df74e46d814afea03a1195c6f4e3a7e7a662fe10427d3665"
+    }
+  },
+  "by_type": [
+    {
+      "celltype": "AVC-CM",
+      "n_output": 44,
+      "mean_velocity_preservation_error": 2.2883012284212993e-07,
+      "mean_support": 0.9733759638243338,
+      "old_decoded_variance_ratio": 1.3878677315498267,
+      "new_decoded_variance_ratio": 1.1834342484536353,
+      "mean_cell_gene_change_vs_best": 1.860095673637417,
+      "gene_mean_change_over_best_shift": 0.06969893937717238,
+      "target_change_over_best_motion": 0.41029894773779074
+    },
+    {
+      "celltype": "Blood",
+      "n_output": 36,
+      "mean_velocity_preservation_error": 2.2626411700019284e-05,
+      "mean_support": 0.9676906849884533,
+      "old_decoded_variance_ratio": 1.2077633002198347,
+      "new_decoded_variance_ratio": 0.9909533263611634,
+      "mean_cell_gene_change_vs_best": 2.4293685483980365,
+      "gene_mean_change_over_best_shift": 0.04177631962930791,
+      "target_change_over_best_motion": 0.3910382087380716
+    },
+    {
+      "celltype": "Foregut",
+      "n_output": 81,
+      "mean_velocity_preservation_error": 2.407176698481797e-06,
+      "mean_support": 0.9653322282594,
+      "old_decoded_variance_ratio": 1.3237332340913484,
+      "new_decoded_variance_ratio": 1.1018767830562353,
+      "mean_cell_gene_change_vs_best": 2.760470042923685,
+      "gene_mean_change_over_best_shift": 0.10413707031800915,
+      "target_change_over_best_motion": 0.5790469422175281
+    },
+    {
+      "celltype": "IFT-CM",
+      "n_output": 100,
+      "mean_velocity_preservation_error": 6.253881973234257e-07,
+      "mean_support": 0.9689994749597036,
+      "old_decoded_variance_ratio": 1.347473953009114,
+      "new_decoded_variance_ratio": 1.0391336298413674,
+      "mean_cell_gene_change_vs_best": 2.982784193562387,
+      "gene_mean_change_over_best_shift": 0.110500195916844,
+      "target_change_over_best_motion": 0.5001791674095455
+    },
+    {
+      "celltype": "NCC",
+      "n_output": 11,
+      "mean_velocity_preservation_error": 5.374046125405758e-06,
+      "mean_support": 0.94929150885241,
+      "old_decoded_variance_ratio": 1.5346128977301026,
+      "new_decoded_variance_ratio": 1.2750752158063596,
+      "mean_cell_gene_change_vs_best": 2.7820034098500384,
+      "gene_mean_change_over_best_shift": 0.08005906964275972,
+      "target_change_over_best_motion": 0.41435819883882097
+    },
+    {
+      "celltype": "OFT/RV-CM",
+      "n_output": 208,
+      "mean_velocity_preservation_error": 2.5646354192773977e-07,
+      "mean_support": 0.9639329146292875,
+      "old_decoded_variance_ratio": 1.2712254327366483,
+      "new_decoded_variance_ratio": 1.0684531938852007,
+      "mean_cell_gene_change_vs_best": 2.5909394120142406,
+      "gene_mean_change_over_best_shift": 0.11393931045486114,
+      "target_change_over_best_motion": 0.4778124695066607
+    },
+    {
+      "celltype": "Pericardium",
+      "n_output": 92,
+      "mean_velocity_preservation_error": 2.7295759556990694e-07,
+      "mean_support": 0.9714991473898366,
+      "old_decoded_variance_ratio": 1.4208213060894526,
+      "new_decoded_variance_ratio": 1.221251512303922,
+      "mean_cell_gene_change_vs_best": 3.0816966795854785,
+      "gene_mean_change_over_best_shift": 0.0847518264702079,
+      "target_change_over_best_motion": 0.38178434402190886
+    },
+    {
+      "celltype": "SV-CM",
+      "n_output": 152,
+      "mean_velocity_preservation_error": 6.967113202043029e-06,
+      "mean_support": 0.9635620447346352,
+      "old_decoded_variance_ratio": 1.4553932606272422,
+      "new_decoded_variance_ratio": 1.2244262897952198,
+      "mean_cell_gene_change_vs_best": 3.283232269669927,
+      "gene_mean_change_over_best_shift": 0.10979288490562968,
+      "target_change_over_best_motion": 0.37059556473381755
+    },
+    {
+      "celltype": "Surface Ectoderm",
+      "n_output": 74,
+      "mean_velocity_preservation_error": 6.530952247903194e-07,
+      "mean_support": 0.9699143676242998,
+      "old_decoded_variance_ratio": 1.2612544327416673,
+      "new_decoded_variance_ratio": 1.1018579663183086,
+      "mean_cell_gene_change_vs_best": 3.0556842792042502,
+      "gene_mean_change_over_best_shift": 0.10887053631041627,
+      "target_change_over_best_motion": 0.5201539466440399
+    },
+    {
+      "celltype": "aSHF",
+      "n_output": 120,
+      "mean_velocity_preservation_error": 9.934472888915701e-08,
+      "mean_support": 0.9659427494892158,
+      "old_decoded_variance_ratio": 1.4527878122900595,
+      "new_decoded_variance_ratio": 1.2828339623309808,
+      "mean_cell_gene_change_vs_best": 2.929162847967779,
+      "gene_mean_change_over_best_shift": 0.09018443853944837,
+      "target_change_over_best_motion": 0.3807769198220734
+    },
+    {
+      "celltype": "pSHF",
+      "n_output": 126,
+      "mean_velocity_preservation_error": 1.7919398663361914e-07,
+      "mean_support": 0.967159089635487,
+      "old_decoded_variance_ratio": 1.4042926192880323,
+      "new_decoded_variance_ratio": 1.1520049712415568,
+      "mean_cell_gene_change_vs_best": 3.0816420218741145,
+      "gene_mean_change_over_best_shift": 0.11607843763404121,
+      "target_change_over_best_motion": 0.4448115719253388
+    }
+  ],
+  "diagnostics": {
+    "baseline_replay_max_error": 0.0,
+    "n_unique_optimized": 979,
+    "converged": 979,
+    "accepted": 979,
+    "changed_output_rows": 1044,
+    "frozen_nonshared_rows": 956,
+    "inverse_log_row_sum_range": [
+      9999.999324727134,
+      10000.000428975809
+    ],
+    "global_mean_change_over_best_shift": 0.1485728178973418
+  },
+  "script_sha256": "7566177f19ee36b4ca6950643ae8a1c87d9f7206b6a64810d072daba291c3c4e",
+  "input_sha256": {
+    "analysis/results/architecture_round4/fitted_neural_flow.joblib": "f05d3e8177f71216243b9600a3a3740179197bc69c5aca0e1e6e2baa563cf468",
+    "analysis/results/architecture_round4/generation_parameters.npz": "fbd44c9d0ae2f406f56fec041da1d809563c840f44fa698e8473cbeb82bf9865",
+    "analysis/results/architecture_round4/neural_ot_E10.5.h5ad": "a24520a91bbc601ed9601bf0f6d8f8e140c76eb2165ed177ce116f04b22642bb",
+    "analysis/results/decoder_round6/neural_ot_decode_E10.5.h5ad": "ebce2f71765a3f01479436a00ada57554992bf689ed8f6771bb3db06035149a5",
+    "analysis/scripts/transport_refinement_core.py": "2e872080ec3281edb2ae89aeaa68c2f4208fdf32297a72941201b49858ca24fe",
+    "analysis/scripts/joint_family_core.py": "c17175c3765aac80bb2cfcd06af785be02c5d0054c2497761d42534bb3a4d489",
+    "analysis/scripts/fit_decoder_t1.py": "f32636a77806eaede72ac4689546f70716d1c924eb0b8413b361fca510bc8e88",
+    "analysis/scripts/fit_gaussian_transport_t1.py": "3e8a6f881c63ac7669f0356e05e8a3d37d0095e4d673259cd80d12f533bdd944",
+    "data/raw/T1/E8.5_RNA.h5ad": "8eab2d0ccaa89f92861b09816b76b6a731b8ed6b5995e4af196d9ed8ff76e504",
+    "data/raw/T1/E9.5_RNA.h5ad": "0296e0043842f944a663f3c11ac1542d1bbee733c1cd657bd56f75af65958361"
+  },
+  "official_evaluation": "scored_once",
+  "official_submission_id": "[submission-id-removed]",
+  "official_score_file": "score_[submission-id-removed].json"
+}

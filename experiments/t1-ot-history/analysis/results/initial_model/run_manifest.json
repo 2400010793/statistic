@@ -1,0 +1,165 @@
+{
+  "train_stages": [
+    "E8.5",
+    "E9.5"
+  ],
+  "prediction_stage": "E10.5",
+  "split": "val",
+  "seed": 20261115,
+  "n_cells": 2000,
+  "n_genes": 32285,
+  "alpha": 1.0,
+  "lambda": 0.5,
+  "selection": "Prespecified initial setting; no E10.5 labels or scores used",
+  "composition": "E9.5 proportions with largest-remainder rounding",
+  "pca": false,
+  "negative_clipping_fraction": 0.14814938826080223,
+  "prediction_vs_copy_mean_absolute_change": 0.0037184807006269693,
+  "types": {
+    "AVC-CM": {
+      "shared": true,
+      "generated_cells": 38,
+      "mean_squared_delta": 0.0025218474997997188,
+      "ridge_objective_per_gene": 0.0012609237498998594
+    },
+    "BEC": {
+      "shared": false,
+      "generated_cells": 32,
+      "mean_squared_delta": 0.0,
+      "ridge_objective_per_gene": 0.0
+    },
+    "Blood": {
+      "shared": true,
+      "generated_cells": 25,
+      "mean_squared_delta": 0.003926879980347125,
+      "ridge_objective_per_gene": 0.0019634399901735625
+    },
+    "Endocardium": {
+      "shared": false,
+      "generated_cells": 182,
+      "mean_squared_delta": 0.0,
+      "ridge_objective_per_gene": 0.0
+    },
+    "Epithelium": {
+      "shared": false,
+      "generated_cells": 27,
+      "mean_squared_delta": 0.0,
+      "ridge_objective_per_gene": 0.0
+    },
+    "Foregut": {
+      "shared": true,
+      "generated_cells": 102,
+      "mean_squared_delta": 0.0016405466209841878,
+      "ridge_objective_per_gene": 0.0008202733104920939
+    },
+    "Hepatocyte": {
+      "shared": false,
+      "generated_cells": 140,
+      "mean_squared_delta": 0.0,
+      "ridge_objective_per_gene": 0.0
+    },
+    "IFT-CM": {
+      "shared": true,
+      "generated_cells": 81,
+      "mean_squared_delta": 0.003307485276043824,
+      "ridge_objective_per_gene": 0.001653742638021912
+    },
+    "NCC": {
+      "shared": true,
+      "generated_cells": 6,
+      "mean_squared_delta": 0.007607680475240094,
+      "ridge_objective_per_gene": 0.003803840237620047
+    },
+    "NCC-derived": {
+      "shared": false,
+      "generated_cells": 73,
+      "mean_squared_delta": 0.0,
+      "ridge_objective_per_gene": 0.0
+    },
+    "OFT/RV-CM": {
+      "shared": true,
+      "generated_cells": 215,
+      "mean_squared_delta": 0.002851621352882773,
+      "ridge_objective_per_gene": 0.0014258106764413864
+    },
+    "Pericardium": {
+      "shared": true,
+      "generated_cells": 105,
+      "mean_squared_delta": 0.004127131022357445,
+      "ridge_objective_per_gene": 0.0020635655111787225
+    },
+    "Proepicardium": {
+      "shared": false,
+      "generated_cells": 104,
+      "mean_squared_delta": 0.0,
+      "ridge_objective_per_gene": 0.0
+    },
+    "ST": {
+      "shared": false,
+      "generated_cells": 103,
+      "mean_squared_delta": 0.0,
+      "ridge_objective_per_gene": 0.0
+    },
+    "SV-CM": {
+      "shared": true,
+      "generated_cells": 149,
+      "mean_squared_delta": 0.006211491243983637,
+      "ridge_objective_per_gene": 0.0031057456219918183
+    },
+    "Surface Ectoderm": {
+      "shared": true,
+      "generated_cells": 65,
+      "mean_squared_delta": 0.0019689014206586575,
+      "ridge_objective_per_gene": 0.0009844507103293288
+    },
+    "V-CM": {
+      "shared": false,
+      "generated_cells": 134,
+      "mean_squared_delta": 0.0,
+      "ridge_objective_per_gene": 0.0
+    },
+    "aPHM": {
+      "shared": false,
+      "generated_cells": 26,
+      "mean_squared_delta": 0.0,
+      "ridge_objective_per_gene": 0.0
+    },
+    "aSHF": {
+      "shared": true,
+      "generated_cells": 123,
+      "mean_squared_delta": 0.003923063140740735,
+      "ridge_objective_per_gene": 0.0019615315703703676
+    },
+    "pPHM": {
+      "shared": false,
+      "generated_cells": 140,
+      "mean_squared_delta": 0.0,
+      "ridge_objective_per_gene": 0.0
+    },
+    "pSHF": {
+      "shared": true,
+      "generated_cells": 130,
+      "mean_squared_delta": 0.003103609075319193,
+      "ridge_objective_per_gene": 0.0015518045376595965
+    }
+  },
+  "files": {
+    "copy_last": {
+      "path": "analysis/results/initial_model/copy_last_E10.5.h5ad",
+      "sha256": "5d509d7d2b281207931e2314a905d41f02fc750173dbf250fd7e7913e04b4e4d",
+      "bytes": 26280159
+    },
+    "ridge_type_shift": {
+      "path": "analysis/results/initial_model/ridge_type_shift_E10.5.h5ad",
+      "sha256": "d4aefd4f4aab81bb4ec97465f987f8fa9551978d2b4e700dfc5a6c935f438f51",
+      "bytes": 64265535
+    }
+  },
+  "versions": {
+    "anndata": "0.13.4",
+    "numpy": "2.4.6",
+    "scipy": "1.18.0",
+    "h5py": "3.16.0",
+    "pandas": "3.0.3"
+  }
+}

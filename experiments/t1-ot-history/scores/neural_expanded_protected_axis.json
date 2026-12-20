@@ -1,0 +1,18 @@
+{
+  "task": "T1",
+  "phase": "p2",
+  "split": "val",
+  "model": "Course T1 neural_expanded_protected_axis seed20261115",
+  "status": "scored",
+  "scored_at": "2026-11-16T18:35:38+00:00",
+  "filename": "neural_expanded_protected_axis_E10.5.h5ad",
+  "bytes": 37270995,
+  "sha256": "837bf816cb5b61ae50f4a3dade3bb20fcc1d001b6c29f7d19e1a9bf222637b01",
+  "headline": 50.7971,
+  "metrics": {
+    "de_score": 43.3784,
+    "de_direction": 53.9465,
+    "mmd_u": 53.8821,
+    "variogram": 51.5062
+  }
+}

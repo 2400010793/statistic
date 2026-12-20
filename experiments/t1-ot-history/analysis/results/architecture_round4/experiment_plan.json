@@ -1,0 +1,67 @@
+{
+  "seed": 20261115,
+  "round": 4,
+  "target": "E10.5",
+  "models": {
+    "neural_ot": {
+      "architecture": "Conditional 64x64 MLP autonomous flow matched to entropy-OT barycentric pairs in training PCA20; donor-residual sparse decoder; uniform E9.5 composition in expectation"
+    },
+    "neural_ot_growth": {
+      "architecture": "Same neural OT flow and decoder plus cross-fitted stage density-ratio resampling; bounded square-root density ratio"
+    }
+  },
+  "selection": "Two candidates fixed before round-4 scores; exploratory after six P2 results.",
+  "ot": {
+    "max_anchors_each_type_stage": 384,
+    "epsilon_fraction_median_squared_distance": 0.1,
+    "max_iterations": 2000,
+    "marginal_tolerance": 1e-06
+  },
+  "flow": {
+    "hidden": [
+      64,
+      64
+    ],
+    "alpha": 0.001,
+    "batch": 256,
+    "max_epochs": 120,
+    "patience_epochs": 20,
+    "duration": 0.5,
+    "euler_steps": 8,
+    "interpolation_points_per_pair": 4,
+    "validation": "20% late anchors withheld from regression training, including all their interpolated points; transport labels/PCA use training stages; not temporal validation"
+  },
+  "decoder": {
+    "nearest_donors": 5,
+    "residual_multiplier": 0.5,
+    "positive_gain_bounds": [
+      0.5,
+      2
+    ],
+    "normalization": "expm1 row sum 10000 then log1p; unshared types unchanged"
+  },
+  "growth": {
+    "folds": 5,
+    "classifier": "HistGradientBoosting, 100 trees, 15 leaves, min leaf 100, l2=5, equal stage priors",
+    "log_ratio_clip": 1.3862943611198906,
+    "exponent": 0.5,
+    "loss": "weighted binary log loss predicting stage; OOF odds estimate p(E9.5 state)/p(E8.5 state)"
+  },
+  "n_output": 2000,
+  "training_inputs": [
+    "T1/E8.5_RNA.h5ad",
+    "T1/E9.5_RNA.h5ad"
+  ],
+  "loss": "OT: <P,C> + epsilon sum P(log P-1), uniform marginal constraints. MLP: squared velocity error plus L2 penalty. Target velocity = late anchor minus conditional OT early barycenter.",
+  "limitations": [
+    "Only two stages: continuation of a fitted flow is an assumption.",
+    "No real lineage pairs; OT associations are model-generated.",
+    "Barycentric OT can bias velocities toward population expansion.",
+    "Neural validation checks regression on derived labels, not future embryo prediction.",
+    "Stage classifier may capture dissection/batch changes, not biological growth.",
+    "PCA20 was fitted in round2 from 3000 released training cells.",
+    "Unshared type velocities zero; growth variant may alter their proportions.",
+    "New pair uses common resampling uniforms, not the earlier fixed 2000-cell sample.",
+    "No published leading-team architecture was verified; this is not a reproduction of a winning entry."
+  ]
+}

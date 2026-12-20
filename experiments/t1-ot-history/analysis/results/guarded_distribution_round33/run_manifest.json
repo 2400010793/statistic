@@ -1,0 +1,317 @@
+{
+  "scope": "Two local T1:P2 candidate files. No API calls and no automatic score submission.",
+  "architecture": {
+    "noise_guarded_mmd": "Type-conditional unpaired MMD kernel map with training-only same-time-noise guarded residual amplitude.",
+    "symmetric_guarded_mmd": "Type-conditional pooled-stage kernel displacement jointly fit with forward and reverse MMD; same training-only residual-amplitude calibration."
+  },
+  "fixed": [
+    "Original2000 source cells and composition",
+    "Original1044 shared-type rows changed;956 nonshared rows frozen",
+    "Original neural donor/precorrected expression anchor",
+    "PCA20 and positive-support constrained decoder",
+    "Future displacement fraction.5"
+  ],
+  "selection": "Train-only inner positive and same-time negative controls choose alpha in0,.125,.25,.5,1; fewer than32 references/stage falls back to zero residual. No outer-score tuning or handpicked type overrides.",
+  "interpretation": "These are technically valid exploratory candidates, not verified future improvements. Similarity must be reviewed before spending two evaluation slots.",
+  "limits": [
+    "Neither E10.5 labels nor independent embryos available",
+    "Past same-stage gains failed official evaluation",
+    "Half of a learned map displacement is a future extrapolation assumption, not an identified trajectory",
+    "Nonshared cell types and positive support unchanged"
+  ],
+  "models": {
+    "noise_guarded_mmd": {
+      "architecture": "Type-conditional unpaired MMD kernel map with training-only same-time-noise guarded residual amplitude."
+    },
+    "symmetric_guarded_mmd": {
+      "architecture": "Type-conditional pooled-stage kernel displacement jointly fit with forward and reverse MMD; same training-only residual-amplitude calibration."
+    }
+  },
+  "files": {
+    "noise_guarded_mmd": {
+      "path": "analysis/results/guarded_distribution_round33/noise_guarded_mmd_E10.5.h5ad",
+      "bytes": 37169494,
+      "sha256": "92810111cb4950f6ca2988497654fb17e8700db7dc4ec9c4f22fb48a44a26418"
+    },
+    "symmetric_guarded_mmd": {
+      "path": "analysis/results/guarded_distribution_round33/symmetric_guarded_mmd_E10.5.h5ad",
+      "bytes": 37169063,
+      "sha256": "a65c45b0ab9a3871063cf13563197b469bf851542d68c820ad1cb346d3569ff0"
+    }
+  },
+  "diagnostics": {
+    "noise_guarded_mmd": {
+      "shape": [
+        2000,
+        32285
+      ],
+      "changed_rows": 1044,
+      "frozen_rows": 956,
+      "unique_optimized": 979,
+      "converged": 979,
+      "accepted": 979,
+      "row_sum_range": [
+        9999.999324727134,
+        10000.000428975809
+      ]
+    },
+    "symmetric_guarded_mmd": {
+      "shape": [
+        2000,
+        32285
+      ],
+      "changed_rows": 1044,
+      "frozen_rows": 956,
+      "unique_optimized": 979,
+      "converged": 979,
+      "accepted": 979,
+      "row_sum_range": [
+        9999.999324727134,
+        10000.000428975809
+      ]
+    }
+  },
+  "by_type": [
+    {
+      "method": "noise_guarded",
+      "celltype": "AVC-CM",
+      "n_output": 44,
+      "alpha": 0.25,
+      "decoded_variance_ratio": 1.007767523371928,
+      "mean_cell_gene_change_vs_best": 2.7016826045717965,
+      "gene_mean_change_over_best_shift": 0.11774397164193906,
+      "target_change_over_best_motion": 0.5926056984727445
+    },
+    {
+      "method": "symmetric_guarded",
+      "celltype": "AVC-CM",
+      "n_output": 44,
+      "alpha": 0.25,
+      "decoded_variance_ratio": 1.00457673324919,
+      "mean_cell_gene_change_vs_best": 2.70907854222642,
+      "gene_mean_change_over_best_shift": 0.11606129800364359,
+      "target_change_over_best_motion": 0.5954836429347472
+    },
+    {
+      "method": "noise_guarded",
+      "celltype": "Blood",
+      "n_output": 36,
+      "alpha": 0.0,
+      "decoded_variance_ratio": 0.9257281709191658,
+      "mean_cell_gene_change_vs_best": 3.0658865064230754,
+      "gene_mean_change_over_best_shift": 0.053162230558483736,
+      "target_change_over_best_motion": 0.4950485813440988
+    },
+    {
+      "method": "symmetric_guarded",
+      "celltype": "Blood",
+      "n_output": 36,
+      "alpha": 0.0,
+      "decoded_variance_ratio": 0.9257281709191658,
+      "mean_cell_gene_change_vs_best": 3.0658865064230754,
+      "gene_mean_change_over_best_shift": 0.053162230558483736,
+      "target_change_over_best_motion": 0.4950485813440988
+    },
+    {
+      "method": "noise_guarded",
+      "celltype": "Foregut",
+      "n_output": 81,
+      "alpha": 0.25,
+      "decoded_variance_ratio": 0.9995074231586316,
+      "mean_cell_gene_change_vs_best": 3.8341305118272895,
+      "gene_mean_change_over_best_shift": 0.15464636725808317,
+      "target_change_over_best_motion": 0.7990398647542205
+    },
+    {
+      "method": "symmetric_guarded",
+      "celltype": "Foregut",
+      "n_output": 81,
+      "alpha": 0.25,
+      "decoded_variance_ratio": 0.990631293856704,
+      "mean_cell_gene_change_vs_best": 3.8808185333009493,
+      "gene_mean_change_over_best_shift": 0.15760121008677516,
+      "target_change_over_best_motion": 0.8086401908662103
+    },
+    {
+      "method": "noise_guarded",
+      "celltype": "IFT-CM",
+      "n_output": 100,
+      "alpha": 0.25,
+      "decoded_variance_ratio": 0.9743365869492371,
+      "mean_cell_gene_change_vs_best": 3.7131656554620194,
+      "gene_mean_change_over_best_shift": 0.1261827233725998,
+      "target_change_over_best_motion": 0.6141255079545446
+    },
+    {
+      "method": "symmetric_guarded",
+      "celltype": "IFT-CM",
+      "n_output": 100,
+      "alpha": 0.25,
+      "decoded_variance_ratio": 0.9616028809542528,
+      "mean_cell_gene_change_vs_best": 3.7092282368958034,
+      "gene_mean_change_over_best_shift": 0.13134306707460083,
+      "target_change_over_best_motion": 0.6173505584979734
+    },
+    {
+      "method": "noise_guarded",
+      "celltype": "NCC",
+      "n_output": 11,
+      "alpha": 0.0,
+      "decoded_variance_ratio": 0.9749711292690161,
+      "mean_cell_gene_change_vs_best": 3.861483987424513,
+      "gene_mean_change_over_best_shift": 0.10235924482496733,
+      "target_change_over_best_motion": 0.567528524346033
+    },
+    {
+      "method": "symmetric_guarded",
+      "celltype": "NCC",
+      "n_output": 11,
+      "alpha": 0.0,
+      "decoded_variance_ratio": 0.9749711292690161,
+      "mean_cell_gene_change_vs_best": 3.861483987424513,
+      "gene_mean_change_over_best_shift": 0.10235924482496733,
+      "target_change_over_best_motion": 0.567528524346033
+    },
+    {
+      "method": "noise_guarded",
+      "celltype": "OFT/RV-CM",
+      "n_output": 208,
+      "alpha": 0.0,
+      "decoded_variance_ratio": 0.9802708130641772,
+      "mean_cell_gene_change_vs_best": 3.2365923323749826,
+      "gene_mean_change_over_best_shift": 0.14999288814676318,
+      "target_change_over_best_motion": 0.5973977189344863
+    },
+    {
+      "method": "symmetric_guarded",
+      "celltype": "OFT/RV-CM",
+      "n_output": 208,
+      "alpha": 0.0,
+      "decoded_variance_ratio": 0.9802708130639982,
+      "mean_cell_gene_change_vs_best": 3.2365923323770565,
+      "gene_mean_change_over_best_shift": 0.14999288814730696,
+      "target_change_over_best_motion": 0.5973977189344863
+    },
+    {
+      "method": "noise_guarded",
+      "celltype": "Pericardium",
+      "n_output": 92,
+      "alpha": 0.125,
+      "decoded_variance_ratio": 1.00948380569283,
+      "mean_cell_gene_change_vs_best": 4.50599379567906,
+      "gene_mean_change_over_best_shift": 0.13667883539896503,
+      "target_change_over_best_motion": 0.5632447465493234
+    },
+    {
+      "method": "symmetric_guarded",
+      "celltype": "Pericardium",
+      "n_output": 92,
+      "alpha": 0.125,
+      "decoded_variance_ratio": 1.0090143095139432,
+      "mean_cell_gene_change_vs_best": 4.497806665295071,
+      "gene_mean_change_over_best_shift": 0.13683625373109268,
+      "target_change_over_best_motion": 0.562318190298874
+    },
+    {
+      "method": "noise_guarded",
+      "celltype": "SV-CM",
+      "n_output": 152,
+      "alpha": 0.25,
+      "decoded_variance_ratio": 1.0082949189184875,
+      "mean_cell_gene_change_vs_best": 4.744704537552283,
+      "gene_mean_change_over_best_shift": 0.15476134142789746,
+      "target_change_over_best_motion": 0.5361464215144196
+    },
+    {
+      "method": "symmetric_guarded",
+      "celltype": "SV-CM",
+      "n_output": 152,
+      "alpha": 0.25,
+      "decoded_variance_ratio": 1.0167977923798093,
+      "mean_cell_gene_change_vs_best": 4.680496322228343,
+      "gene_mean_change_over_best_shift": 0.15447670401899932,
+      "target_change_over_best_motion": 0.5293209627178329
+    },
+    {
+      "method": "noise_guarded",
+      "celltype": "Surface Ectoderm",
+      "n_output": 74,
+      "alpha": 0.25,
+      "decoded_variance_ratio": 0.9807116208829297,
+      "mean_cell_gene_change_vs_best": 4.141625761986387,
+      "gene_mean_change_over_best_shift": 0.1406827813324291,
+      "target_change_over_best_motion": 0.7056372812559666
+    },
+    {
+      "method": "symmetric_guarded",
+      "celltype": "Surface Ectoderm",
+      "n_output": 74,
+      "alpha": 0.25,
+      "decoded_variance_ratio": 0.9751358349093928,
+      "mean_cell_gene_change_vs_best": 4.145517711178562,
+      "gene_mean_change_over_best_shift": 0.13961451804061412,
+      "target_change_over_best_motion": 0.7071734677055592
+    },
+    {
+      "method": "noise_guarded",
+      "celltype": "aSHF",
+      "n_output": 120,
+      "alpha": 0.25,
+      "decoded_variance_ratio": 1.0311506105921289,
+      "mean_cell_gene_change_vs_best": 4.615278076797916,
+      "gene_mean_change_over_best_shift": 0.17095033273936522,
+      "target_change_over_best_motion": 0.6028166376508529
+    },
+    {
+      "method": "symmetric_guarded",
+      "celltype": "aSHF",
+      "n_output": 120,
+      "alpha": 0.25,
+      "decoded_variance_ratio": 1.0331158718985032,
+      "mean_cell_gene_change_vs_best": 4.608370479044069,
+      "gene_mean_change_over_best_shift": 0.16776695897993818,
+      "target_change_over_best_motion": 0.6024439872470634
+    },
+    {
+      "method": "noise_guarded",
+      "celltype": "pSHF",
+      "n_output": 126,
+      "alpha": 0.5,
+      "decoded_variance_ratio": 1.0143236954586763,
+      "mean_cell_gene_change_vs_best": 4.1275544322950735,
+      "gene_mean_change_over_best_shift": 0.16968552677614585,
+      "target_change_over_best_motion": 0.5923321187833347
+    },
+    {
+      "method": "symmetric_guarded",
+      "celltype": "pSHF",
+      "n_output": 126,
+      "alpha": 0.5,
+      "decoded_variance_ratio": 1.0089225426976844,
+      "mean_cell_gene_change_vs_best": 4.165968165855165,
+      "gene_mean_change_over_best_shift": 0.1634965530278702,
+      "target_change_over_best_motion": 0.598905621239012
+    }
+  ],
+  "candidate_similarity": {
+    "relative_full_gene_difference_norm": 0.005773859399320165,
+    "mean_cell_difference_on_shared": 0.2043664691563007,
+    "changed_rows_between_candidates": 790,
+    "mean_change_cosine": 0.999796455157768
+  },
+  "baseline_replay_max_error": 0.0,
+  "script_sha256": "b9ac4768051882d677840a0689a4be128d83b633136c1cd86e027abbdf3e1ece",
+  "input_sha256": {
+    "analysis/results/architecture_round4/fitted_neural_flow.joblib": "f05d3e8177f71216243b9600a3a3740179197bc69c5aca0e1e6e2baa563cf468",
+    "analysis/results/architecture_round4/generation_parameters.npz": "fbd44c9d0ae2f406f56fec041da1d809563c840f44fa698e8473cbeb82bf9865",
+    "analysis/results/architecture_round4/neural_ot_E10.5.h5ad": "a24520a91bbc601ed9601bf0f6d8f8e140c76eb2165ed177ce116f04b22642bb",
+    "analysis/results/decoder_round6/neural_ot_decode_E10.5.h5ad": "ebce2f71765a3f01479436a00ada57554992bf689ed8f6771bb3db06035149a5",
+    "analysis/scripts/guarded_distribution_core.py": "61392109f99fe96a60eadb9e3d945acdd8c633a29379a4c3d4b2815bca570675",
+    "analysis/scripts/distribution_map_core.py": "840ebca47fc8a18593c0fe64e16e363bdae2f851dfbaffa2e3dfa6d3922d2102",
+    "analysis/scripts/fit_decoder_t1.py": "f32636a77806eaede72ac4689546f70716d1c924eb0b8413b361fca510bc8e88",
+    "analysis/scripts/fit_gaussian_transport_t1.py": "3e8a6f881c63ac7669f0356e05e8a3d37d0095e4d673259cd80d12f533bdd944",
+    "data/raw/T1/E8.5_RNA.h5ad": "8eab2d0ccaa89f92861b09816b76b6a731b8ed6b5995e4af196d9ed8ff76e504",
+    "data/raw/T1/E9.5_RNA.h5ad": "0296e0043842f944a663f3c11ac1542d1bbee733c1cd657bd56f75af65958361"
+  },
+  "official_evaluation": "not_submitted; no API calls"
+}

@@ -1,0 +1,169 @@
+{
+  "architecture": "Start scored expanded50 candidate. Release one training-derived pooled historical direction inside Q50, freeze49 orthogonal coordinates. Move every cell toward a common projected increment correcting half the still-missing pooled shift. Same bounded positive-support decoder.",
+  "horizon": 0.5,
+  "missing_shift_fraction": 0.5,
+  "seed_search": false,
+  "fixed": [
+    "Source2000 cells and duplicates",
+    "Original neural parameters and donors",
+    "All other49 protected coordinates",
+    "Positive support and count-normalization10000"
+  ],
+  "limitation": "Observed pooled historical change mixes type composition and within-type expression. Global motion is not lineage tracing or demonstrated future continuation. Source labels are only provenance.",
+  "evaluation": "Five reused historical cell folds; no future truth. Candidate created locally only; no API call.",
+  "models": {
+    "neural_population_direction": {
+      "architecture": "Start scored expanded50 candidate. Release one training-derived pooled historical direction inside Q50, freeze49 orthogonal coordinates. Move every cell toward a common projected increment correcting half the still-missing pooled shift. Same bounded positive-support decoder."
+    }
+  },
+  "files": {
+    "neural_population_direction": {
+      "path": "analysis/results/population_direction_round40/neural_population_direction_E10.5.h5ad",
+      "bytes": 45780856,
+      "sha256": "832c166cd3b32f4279ea72e55f473f5bd68cbaa8487a662909ee7efabc996902"
+    }
+  },
+  "diagnostics": {
+    "shape": [
+      2000,
+      32285
+    ],
+    "unique_optimized": 1883,
+    "accepted": 1883,
+    "converged": 1883,
+    "protected_dimensions": 49,
+    "max_preserved_coordinate_error": 1.58071094799421e-07,
+    "historical_axis_length": 5.121099177944334,
+    "baseline_pooled_axis": 0.05371732458726952,
+    "desired_pooled_axis": 1.4200203485621874,
+    "applied_axis_target_increment": 0.6831515119874589,
+    "realized_pooled_axis": 0.6135972136902054,
+    "changed_rows": 2000,
+    "mean_cell_change_norm": 0.8259263596363876,
+    "row_sum_range": [
+      9999.999796469483,
+      10000.00030510547
+    ],
+    "historical_mean_energy_in_Q50": 0.9292155068488046
+  },
+  "by_type": [
+    {
+      "celltype": "AVC-CM",
+      "n_output": 44,
+      "mean_cell_change_norm": 0.7991292126971291
+    },
+    {
+      "celltype": "BEC",
+      "n_output": 36,
+      "mean_cell_change_norm": 0.8348010195334921
+    },
+    {
+      "celltype": "Blood",
+      "n_output": 36,
+      "mean_cell_change_norm": 1.0049349214147032
+    },
+    {
+      "celltype": "Endocardium",
+      "n_output": 167,
+      "mean_cell_change_norm": 0.8141238266653741
+    },
+    {
+      "celltype": "Epithelium",
+      "n_output": 30,
+      "mean_cell_change_norm": 0.8572895988669228
+    },
+    {
+      "celltype": "Foregut",
+      "n_output": 81,
+      "mean_cell_change_norm": 0.8480946960027005
+    },
+    {
+      "celltype": "Hepatocyte",
+      "n_output": 131,
+      "mean_cell_change_norm": 0.8578782539827682
+    },
+    {
+      "celltype": "IFT-CM",
+      "n_output": 100,
+      "mean_cell_change_norm": 0.8239000038009405
+    },
+    {
+      "celltype": "NCC",
+      "n_output": 11,
+      "mean_cell_change_norm": 0.8377777982860924
+    },
+    {
+      "celltype": "NCC-derived",
+      "n_output": 76,
+      "mean_cell_change_norm": 0.8579389010242392
+    },
+    {
+      "celltype": "OFT/RV-CM",
+      "n_output": 208,
+      "mean_cell_change_norm": 0.8120647790253296
+    },
+    {
+      "celltype": "Pericardium",
+      "n_output": 92,
+      "mean_cell_change_norm": 0.84784242068801
+    },
+    {
+      "celltype": "Proepicardium",
+      "n_output": 84,
+      "mean_cell_change_norm": 0.77559356092757
+    },
+    {
+      "celltype": "ST",
+      "n_output": 112,
+      "mean_cell_change_norm": 0.8123718221298163
+    },
+    {
+      "celltype": "SV-CM",
+      "n_output": 152,
+      "mean_cell_change_norm": 0.8222176796199974
+    },
+    {
+      "celltype": "Surface Ectoderm",
+      "n_output": 74,
+      "mean_cell_change_norm": 0.8496274895635461
+    },
+    {
+      "celltype": "V-CM",
+      "n_output": 128,
+      "mean_cell_change_norm": 0.7634631097542027
+    },
+    {
+      "celltype": "aPHM",
+      "n_output": 32,
+      "mean_cell_change_norm": 0.8397829698883865
+    },
+    {
+      "celltype": "aSHF",
+      "n_output": 120,
+      "mean_cell_change_norm": 0.8297974550576295
+    },
+    {
+      "celltype": "pPHM",
+      "n_output": 160,
+      "mean_cell_change_norm": 0.8306553833127144
+    },
+    {
+      "celltype": "pSHF",
+      "n_output": 126,
+      "mean_cell_change_norm": 0.8168543511501398
+    }
+  ],
+  "script_sha256": "a206122e05a3cbc244a9984aa0bfdb66d0ece705dff38fc08167bb156faf6a48",
+  "input_sha256": {
+    "analysis/results/expanded_protection_round36/neural_expanded_protected_axis_E10.5.h5ad": "837bf816cb5b61ae50f4a3dade3bb20fcc1d001b6c29f7d19e1a9bf222637b01",
+    "analysis/results/expanded_protection_round36/candidate_protection.joblib": "bf267d71808c541ddab0c71d4fa7f10399772bcbaad88ae48e40b1f1fe9cd7dd",
+    "analysis/results/expanded_protection_round36/forecast_parameters.npz": "20701bd1a75f8c00de5264715972a3f51054573452be67dc395c7502fdcf176f",
+    "analysis/scripts/protected_residual_decoder.py": "3e4e682f496ff1c435530a64e49a9707d82cd4482cf49dd9c5d59f4257a27752",
+    "analysis/scripts/residual_axis_core.py": "19f9724d4938a87d1bd958d285593e22a5756fc5aa72b69fa578a29e47c2d8e9",
+    "data/raw/T1/E8.5_RNA.h5ad": "8eab2d0ccaa89f92861b09816b76b6a731b8ed6b5995e4af196d9ed8ff76e504",
+    "data/raw/T1/E9.5_RNA.h5ad": "0296e0043842f944a663f3c11ac1542d1bbee733c1cd657bd56f75af65958361"
+  },
+  "official_evaluation": "scored_once",
+  "official_submission_id": "[submission-id-removed]",
+  "official_score_file": "score_[submission-id-removed].json"
+}

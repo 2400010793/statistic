@@ -1,0 +1,145 @@
+{
+  "seed": 20261125,
+  "scope": "Mechanism negative-control audit and self-transport-corrected prototype; no API or future truth.",
+  "question": "Does entropy OT assign nonzero local velocity even if early and late clouds are identical?",
+  "correction": "For each late anchor b, raw velocity=b-cross_ancestor. Self-correction velocity=self_ancestor-cross_ancestor, with self transport L->L at the SAME epsilon as the cross-stage map.",
+  "fixed": [
+    "all original cross-label compatible pools and anchors",
+    "PCA20",
+    "kernel bandwidth, ridge and support gate",
+    "original raw speed cap",
+    "horizon .25 and4steps",
+    "selected362 outputs and source sample",
+    "source anchors, constrained decoder and all other outputs"
+  ],
+  "negative_control": "Use the exact same late cloud on both sides. Original labels are b-self_ancestor; corrected labels are identically zero. This is a mechanistic identity test, not future validation.",
+  "limits": [
+    "Self-debiasing cannot identify real ancestry or extrapolation persistence.",
+    "Exact same-cloud identity is an algebraic property, not a measured forecast win.",
+    "A smaller movement after correction is not automatically more accurate.",
+    "Original candidate preserved; no coefficient search."
+  ],
+  "source": {
+    "title": "Feydy et al., AISTATS2019, Interpolating between Optimal Transport and MMD using Sinkhorn Divergences",
+    "url": "https://proceedings.mlr.press/v89/feydy19a.html",
+    "relation": "Self-cost debiasing motivation. Our application is a custom self-barycenter velocity correction, not a claim of reproducing the paper training algorithm."
+  },
+  "models": {
+    "neural_crosslabel_debiased": {
+      "architecture": "Frozen best shared branch plus same-epsilon self-barycenter-corrected cross-label RBF experts for362 uncovered outputs"
+    }
+  },
+  "files": {
+    "neural_crosslabel_debiased": {
+      "path": "analysis/results/crosslabel_audit_round18/neural_crosslabel_debiased_E10.5.h5ad",
+      "sha256": "a88c268cc1838f322b8d9d199fc5fbeb2e2f0cc85ef9d485b1cf810d162b3e5f",
+      "bytes": 40588162
+    }
+  },
+  "diagnostics": {
+    "raw_target_replay_max_error": 0.0,
+    "raw_output_replay_max_error": 0.0,
+    "newly_covered_cells": 362,
+    "unselected_outputs_unchanged": true,
+    "n_unique_optimized": 337,
+    "converged": 337
+  },
+  "by_type": [
+    {
+      "late_type": "BEC",
+      "n_output": 36,
+      "self_regularization_velocity_rms": 2.3467711858612548,
+      "raw_velocity_rms": 6.452792534412221,
+      "corrected_velocity_rms": 5.4625688664638,
+      "self_bias_mean_norm": 2.272285775311666e-07,
+      "mean_velocity_preservation_error": 2.2722857763073517e-07,
+      "raw_forecast_motion": 1.4584080924401066,
+      "corrected_forecast_motion": 1.2121970310989931,
+      "same_cloud_raw_motion": 0.46740790634342105,
+      "same_cloud_corrected_motion": 0.0,
+      "same_cloud_raw_variance_ratio": 1.0575152673053312,
+      "crossstage_target_variance_raw": 1.1890652450921284,
+      "crossstage_target_variance_corrected": 1.1282232697982753,
+      "mean_motion_direction_cosine": 0.9956829728119676,
+      "self_ot_marginal_error": 9.93552688429225e-09,
+      "decoded_variance_ratio": 1.1032381102169198,
+      "decoder_target_residual": 0.21836742447700136,
+      "gene_mean_change_vs_raw_rmse": 0.0007191172939070394
+    },
+    {
+      "late_type": "Endocardium",
+      "n_output": 167,
+      "self_regularization_velocity_rms": 2.342965147930808,
+      "raw_velocity_rms": 6.869556255030936,
+      "corrected_velocity_rms": 5.7615426276269295,
+      "self_bias_mean_norm": 3.153137159622554e-07,
+      "mean_velocity_preservation_error": 3.153137151278887e-07,
+      "raw_forecast_motion": 1.5948754442259687,
+      "corrected_forecast_motion": 1.2754937460081022,
+      "same_cloud_raw_motion": 0.5045212057910451,
+      "same_cloud_corrected_motion": 0.0,
+      "same_cloud_raw_variance_ratio": 1.063920403971525,
+      "crossstage_target_variance_raw": 1.2087184155872335,
+      "crossstage_target_variance_corrected": 1.1401842144777314,
+      "mean_motion_direction_cosine": 0.9992665903321184,
+      "self_ot_marginal_error": 1.85158613983695e-08,
+      "decoded_variance_ratio": 1.1152405910317895,
+      "decoder_target_residual": 0.21815651701429428,
+      "gene_mean_change_vs_raw_rmse": 0.0006479762290903495
+    },
+    {
+      "late_type": "Epithelium",
+      "n_output": 30,
+      "self_regularization_velocity_rms": 2.749512058355394,
+      "raw_velocity_rms": 7.882144294585279,
+      "corrected_velocity_rms": 7.3337328938822095,
+      "self_bias_mean_norm": 1.4611285119623671e-06,
+      "mean_velocity_preservation_error": 1.46112851116437e-06,
+      "raw_forecast_motion": 1.8806058869861173,
+      "corrected_forecast_motion": 1.6653929302431665,
+      "same_cloud_raw_motion": 0.6376230431825577,
+      "same_cloud_corrected_motion": 0.0,
+      "same_cloud_raw_variance_ratio": 1.1348536598672612,
+      "crossstage_target_variance_raw": 1.176731705662629,
+      "crossstage_target_variance_corrected": 1.0365568603827764,
+      "mean_motion_direction_cosine": 0.9978699341143745,
+      "self_ot_marginal_error": 6.431054035225398e-08,
+      "decoded_variance_ratio": 1.0277584834041924,
+      "decoder_target_residual": 0.3201899274389327,
+      "gene_mean_change_vs_raw_rmse": 0.001003212950221654
+    },
+    {
+      "late_type": "Hepatocyte",
+      "n_output": 129,
+      "self_regularization_velocity_rms": 3.046266930502527,
+      "raw_velocity_rms": 9.9256351360583,
+      "corrected_velocity_rms": 8.987608564197176,
+      "self_bias_mean_norm": 2.0263826600305795e-07,
+      "mean_velocity_preservation_error": 2.0263826701714443e-07,
+      "raw_forecast_motion": 2.2833651291688626,
+      "corrected_forecast_motion": 2.0237369874001567,
+      "same_cloud_raw_motion": 0.7030443999830149,
+      "same_cloud_corrected_motion": 0.0,
+      "same_cloud_raw_variance_ratio": 1.0989720042721018,
+      "crossstage_target_variance_raw": 1.2063872116150172,
+      "crossstage_target_variance_corrected": 1.1011092296684772,
+      "mean_motion_direction_cosine": 0.9991967400466001,
+      "self_ot_marginal_error": 9.161813000098384e-09,
+      "decoded_variance_ratio": 1.0817622498235189,
+      "decoder_target_residual": 0.33736698594699643,
+      "gene_mean_change_vs_raw_rmse": 0.0010153041715930304
+    }
+  ],
+  "script_sha256": "c4eb7754f3edb93e4e12834a77037e7cf26816c6bf1fe29b258688f2f71c9b51",
+  "input_sha256": {
+    "analysis/results/crosslabel_round17/crosslabel_kernel_experts.joblib": "a0a45e3bb87e63e7a2534988874de997b7b5d47368409a5ad8097ac93c1d30bd",
+    "analysis/results/crosslabel_round17/forecast_parameters.npz": "9955c63484a60766f530fe15cb133674c7c34daa8ff3b3bb02a8bb39c0a3266c",
+    "analysis/results/crosslabel_round17/neural_crosslabel_experts_E10.5.h5ad": "fc095d6dee0cb72e8d51e91d28e822b55d015c8806c600e7a1a9d8d65f3c508d",
+    "analysis/scripts/crosslabel_core.py": "36a5fafc26c1f5b35a1a660b6615d724e07e0f172279d94eab74c43070eff3e0",
+    "analysis/scripts/fit_decoder_t1.py": "f32636a77806eaede72ac4689546f70716d1c924eb0b8413b361fca510bc8e88",
+    "analysis/scripts/fit_gaussian_transport_t1.py": "3e8a6f881c63ac7669f0356e05e8a3d37d0095e4d673259cd80d12f533bdd944"
+  },
+  "official_evaluation": "scored_once",
+  "official_submission_id": "[submission-id-removed]",
+  "official_score_file": "score_[submission-id-removed].json"
+}

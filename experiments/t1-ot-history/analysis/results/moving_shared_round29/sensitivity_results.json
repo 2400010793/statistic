@@ -1,0 +1,969 @@
+{
+  "scope": "Sensitivity of E9.5-starting future forecasts; no E10.5 labels. Reuse five models trained on overlapping cell halves, not independent biological replicates.",
+  "probes": "Intersection of all five E9.5 outer checking pools, excluded from every fit and training PCA. Up to32 fixed sorted cells/type. Types with fewer than4 probes reported but not scored for stability.",
+  "forecast": "Both fields horizon.5/8steps, then same source-cell positive-support decoder. These source anchors isolate field variation and differ from the candidate legacy neural donor anchor.",
+  "measure": "Per-type mean gene change cosine over all10 fit pairs. Compare moving-debiased vs saved original neural models; no tuning.",
+  "gates_before_run": {
+    "macro_cosine_change_min": -0.02,
+    "worst_type_cosine_change_min": -0.05
+  },
+  "limit": "Stability alone can reward underprediction and cannot establish future accuracy.",
+  "rows": [
+    {
+      "celltype": "AVC-CM",
+      "n_probe": 12,
+      "evaluated": true,
+      "original": 0.9173808542596277,
+      "moving_debiased": 0.9498000144356556,
+      "change": 0.03241916017602797,
+      "mean_motion_norms": {
+        "original": [
+          3.0963013187329667,
+          3.4826509840071926,
+          3.16501256066749,
+          3.278475079580832,
+          3.0066218147504022
+        ],
+        "moving_debiased": [
+          2.7422335294247806,
+          2.8746611363573455,
+          2.7789935234283827,
+          2.9067072631393125,
+          2.722192339939572
+        ]
+      }
+    },
+    {
+      "celltype": "Blood",
+      "n_probe": 9,
+      "evaluated": true,
+      "original": 0.9453118806298922,
+      "moving_debiased": 0.9685773328725222,
+      "change": 0.02326545224262999,
+      "mean_motion_norms": {
+        "original": [
+          4.497993584520162,
+          4.271508271092625,
+          4.255686786955077,
+          4.49593766101643,
+          4.211200330360452
+        ],
+        "moving_debiased": [
+          3.716641359162491,
+          3.6317068027540205,
+          3.413195640383731,
+          3.6554533368553135,
+          3.553161564713223
+        ]
+      }
+    },
+    {
+      "celltype": "Foregut",
+      "n_probe": 22,
+      "evaluated": true,
+      "original": 0.8672713659682497,
+      "moving_debiased": 0.8899259415765606,
+      "change": 0.022654575608310856,
+      "mean_motion_norms": {
+        "original": [
+          2.479955681827146,
+          2.839510020812402,
+          2.9409154783690217,
+          2.3931584628229507,
+          2.536020301829372
+        ],
+        "moving_debiased": [
+          2.044212557401268,
+          2.437514765563386,
+          2.6579827412447656,
+          2.086047518322273,
+          2.2816413261690207
+        ]
+      }
+    },
+    {
+      "celltype": "IFT-CM",
+      "n_probe": 22,
+      "evaluated": true,
+      "original": 0.9420098976804556,
+      "moving_debiased": 0.9636015178960408,
+      "change": 0.02159162021558514,
+      "mean_motion_norms": {
+        "original": [
+          4.528829567523197,
+          4.553581707730774,
+          4.17999981954007,
+          4.469625752034494,
+          4.393303262597303
+        ],
+        "moving_debiased": [
+          4.691175355804439,
+          4.402661621905607,
+          4.2883566795876575,
+          4.594941307669231,
+          4.795360809542313
+        ]
+      }
+    },
+    {
+      "celltype": "NCC",
+      "n_probe": 1,
+      "evaluated": false
+    },
+    {
+      "celltype": "OFT/RV-CM",
+      "n_probe": 32,
+      "evaluated": true,
+      "original": 0.9410235847503152,
+      "moving_debiased": 0.9523869314712818,
+      "change": 0.011363346720966616,
+      "mean_motion_norms": {
+        "original": [
+          3.8757005307283254,
+          4.12262529188015,
+          4.029835724542267,
+          4.160746688177182,
+          4.070795088825912
+        ],
+        "moving_debiased": [
+          3.500201759460461,
+          3.6652110973451437,
+          3.5073163472668685,
+          3.7009498861538983,
+          3.629945861488631
+        ]
+      }
+    },
+    {
+      "celltype": "Pericardium",
+      "n_probe": 32,
+      "evaluated": true,
+      "original": 0.9259017749722089,
+      "moving_debiased": 0.9386369713423764,
+      "change": 0.012735196370167512,
+      "mean_motion_norms": {
+        "original": [
+          4.823201868560963,
+          4.793780640316785,
+          4.950363966399408,
+          4.823084258072014,
+          4.87029130420522
+        ],
+        "moving_debiased": [
+          4.543560744724841,
+          4.547746292254647,
+          4.4497955061170815,
+          4.426654454474861,
+          4.544340269535272
+        ]
+      }
+    },
+    {
+      "celltype": "SV-CM",
+      "n_probe": 32,
+      "evaluated": true,
+      "original": 0.9598448951402749,
+      "moving_debiased": 0.9705268068822963,
+      "change": 0.010681911742021377,
+      "mean_motion_norms": {
+        "original": [
+          5.987711692264267,
+          5.749922087150322,
+          5.737626208852124,
+          5.847526251445169,
+          5.7773366604201595
+        ],
+        "moving_debiased": [
+          5.577454835404772,
+          5.475800028262822,
+          5.48305609331778,
+          5.525893224484813,
+          5.529658261037837
+        ]
+      }
+    },
+    {
+      "celltype": "Surface Ectoderm",
+      "n_probe": 17,
+      "evaluated": true,
+      "original": 0.9249958734563062,
+      "moving_debiased": 0.933442141454311,
+      "change": 0.008446267998004853,
+      "mean_motion_norms": {
+        "original": [
+          3.191686183492455,
+          3.4072448748779816,
+          3.4118869509633565,
+          3.484908062050655,
+          3.5828475066864818
+        ],
+        "moving_debiased": [
+          2.652866040676722,
+          2.8363820556353896,
+          2.7471247702337642,
+          2.75683023396697,
+          3.196930128288647
+        ]
+      }
+    },
+    {
+      "celltype": "aSHF",
+      "n_probe": 32,
+      "evaluated": true,
+      "original": 0.9308187419807192,
+      "moving_debiased": 0.9501831300053741,
+      "change": 0.0193643880246549,
+      "mean_motion_norms": {
+        "original": [
+          4.6371103180012625,
+          4.856567141790905,
+          4.660206202405755,
+          4.576775857483471,
+          4.894548656251101
+        ],
+        "moving_debiased": [
+          4.178854995958889,
+          4.3944993728026835,
+          4.305763869523297,
+          4.251742202553243,
+          4.4229630961937305
+        ]
+      }
+    },
+    {
+      "celltype": "pSHF",
+      "n_probe": 31,
+      "evaluated": true,
+      "original": 0.935946486322714,
+      "moving_debiased": 0.9469337774445291,
+      "change": 0.010987291121815068,
+      "mean_motion_norms": {
+        "original": [
+          4.609554219033327,
+          4.60755147007865,
+          4.651713628502187,
+          4.428941339321951,
+          4.735004616353824
+        ],
+        "moving_debiased": [
+          4.139166848613245,
+          4.117500780964249,
+          3.992892283846589,
+          4.000907942500739,
+          4.117524701371989
+        ]
+      }
+    }
+  ],
+  "audit": [
+    {
+      "fold": 0,
+      "type": "AVC-CM",
+      "method": "original",
+      "n_probe": 12,
+      "converged": 12
+    },
+    {
+      "fold": 0,
+      "type": "AVC-CM",
+      "method": "moving_debiased",
+      "n_probe": 12,
+      "converged": 12
+    },
+    {
+      "fold": 0,
+      "type": "Blood",
+      "method": "original",
+      "n_probe": 9,
+      "converged": 9
+    },
+    {
+      "fold": 0,
+      "type": "Blood",
+      "method": "moving_debiased",
+      "n_probe": 9,
+      "converged": 9
+    },
+    {
+      "fold": 0,
+      "type": "Foregut",
+      "method": "original",
+      "n_probe": 22,
+      "converged": 22
+    },
+    {
+      "fold": 0,
+      "type": "Foregut",
+      "method": "moving_debiased",
+      "n_probe": 22,
+      "converged": 22
+    },
+    {
+      "fold": 0,
+      "type": "IFT-CM",
+      "method": "original",
+      "n_probe": 22,
+      "converged": 22
+    },
+    {
+      "fold": 0,
+      "type": "IFT-CM",
+      "method": "moving_debiased",
+      "n_probe": 22,
+      "converged": 22
+    },
+    {
+      "fold": 0,
+      "type": "OFT/RV-CM",
+      "method": "original",
+      "n_probe": 32,
+      "converged": 32
+    },
+    {
+      "fold": 0,
+      "type": "OFT/RV-CM",
+      "method": "moving_debiased",
+      "n_probe": 32,
+      "converged": 32
+    },
+    {
+      "fold": 0,
+      "type": "Pericardium",
+      "method": "original",
+      "n_probe": 32,
+      "converged": 32
+    },
+    {
+      "fold": 0,
+      "type": "Pericardium",
+      "method": "moving_debiased",
+      "n_probe": 32,
+      "converged": 32
+    },
+    {
+      "fold": 0,
+      "type": "SV-CM",
+      "method": "original",
+      "n_probe": 32,
+      "converged": 32
+    },
+    {
+      "fold": 0,
+      "type": "SV-CM",
+      "method": "moving_debiased",
+      "n_probe": 32,
+      "converged": 32
+    },
+    {
+      "fold": 0,
+      "type": "Surface Ectoderm",
+      "method": "original",
+      "n_probe": 17,
+      "converged": 17
+    },
+    {
+      "fold": 0,
+      "type": "Surface Ectoderm",
+      "method": "moving_debiased",
+      "n_probe": 17,
+      "converged": 17
+    },
+    {
+      "fold": 0,
+      "type": "aSHF",
+      "method": "original",
+      "n_probe": 32,
+      "converged": 32
+    },
+    {
+      "fold": 0,
+      "type": "aSHF",
+      "method": "moving_debiased",
+      "n_probe": 32,
+      "converged": 32
+    },
+    {
+      "fold": 0,
+      "type": "pSHF",
+      "method": "original",
+      "n_probe": 31,
+      "converged": 31
+    },
+    {
+      "fold": 0,
+      "type": "pSHF",
+      "method": "moving_debiased",
+      "n_probe": 31,
+      "converged": 31
+    },
+    {
+      "fold": 1,
+      "type": "AVC-CM",
+      "method": "original",
+      "n_probe": 12,
+      "converged": 12
+    },
+    {
+      "fold": 1,
+      "type": "AVC-CM",
+      "method": "moving_debiased",
+      "n_probe": 12,
+      "converged": 12
+    },
+    {
+      "fold": 1,
+      "type": "Blood",
+      "method": "original",
+      "n_probe": 9,
+      "converged": 9
+    },
+    {
+      "fold": 1,
+      "type": "Blood",
+      "method": "moving_debiased",
+      "n_probe": 9,
+      "converged": 9
+    },
+    {
+      "fold": 1,
+      "type": "Foregut",
+      "method": "original",
+      "n_probe": 22,
+      "converged": 22
+    },
+    {
+      "fold": 1,
+      "type": "Foregut",
+      "method": "moving_debiased",
+      "n_probe": 22,
+      "converged": 22
+    },
+    {
+      "fold": 1,
+      "type": "IFT-CM",
+      "method": "original",
+      "n_probe": 22,
+      "converged": 22
+    },
+    {
+      "fold": 1,
+      "type": "IFT-CM",
+      "method": "moving_debiased",
+      "n_probe": 22,
+      "converged": 22
+    },
+    {
+      "fold": 1,
+      "type": "OFT/RV-CM",
+      "method": "original",
+      "n_probe": 32,
+      "converged": 32
+    },
+    {
+      "fold": 1,
+      "type": "OFT/RV-CM",
+      "method": "moving_debiased",
+      "n_probe": 32,
+      "converged": 32
+    },
+    {
+      "fold": 1,
+      "type": "Pericardium",
+      "method": "original",
+      "n_probe": 32,
+      "converged": 32
+    },
+    {
+      "fold": 1,
+      "type": "Pericardium",
+      "method": "moving_debiased",
+      "n_probe": 32,
+      "converged": 32
+    },
+    {
+      "fold": 1,
+      "type": "SV-CM",
+      "method": "original",
+      "n_probe": 32,
+      "converged": 32
+    },
+    {
+      "fold": 1,
+      "type": "SV-CM",
+      "method": "moving_debiased",
+      "n_probe": 32,
+      "converged": 32
+    },
+    {
+      "fold": 1,
+      "type": "Surface Ectoderm",
+      "method": "original",
+      "n_probe": 17,
+      "converged": 17
+    },
+    {
+      "fold": 1,
+      "type": "Surface Ectoderm",
+      "method": "moving_debiased",
+      "n_probe": 17,
+      "converged": 17
+    },
+    {
+      "fold": 1,
+      "type": "aSHF",
+      "method": "original",
+      "n_probe": 32,
+      "converged": 32
+    },
+    {
+      "fold": 1,
+      "type": "aSHF",
+      "method": "moving_debiased",
+      "n_probe": 32,
+      "converged": 32
+    },
+    {
+      "fold": 1,
+      "type": "pSHF",
+      "method": "original",
+      "n_probe": 31,
+      "converged": 31
+    },
+    {
+      "fold": 1,
+      "type": "pSHF",
+      "method": "moving_debiased",
+      "n_probe": 31,
+      "converged": 31
+    },
+    {
+      "fold": 2,
+      "type": "AVC-CM",
+      "method": "original",
+      "n_probe": 12,
+      "converged": 12
+    },
+    {
+      "fold": 2,
+      "type": "AVC-CM",
+      "method": "moving_debiased",
+      "n_probe": 12,
+      "converged": 12
+    },
+    {
+      "fold": 2,
+      "type": "Blood",
+      "method": "original",
+      "n_probe": 9,
+      "converged": 9
+    },
+    {
+      "fold": 2,
+      "type": "Blood",
+      "method": "moving_debiased",
+      "n_probe": 9,
+      "converged": 9
+    },
+    {
+      "fold": 2,
+      "type": "Foregut",
+      "method": "original",
+      "n_probe": 22,
+      "converged": 22
+    },
+    {
+      "fold": 2,
+      "type": "Foregut",
+      "method": "moving_debiased",
+      "n_probe": 22,
+      "converged": 22
+    },
+    {
+      "fold": 2,
+      "type": "IFT-CM",
+      "method": "original",
+      "n_probe": 22,
+      "converged": 22
+    },
+    {
+      "fold": 2,
+      "type": "IFT-CM",
+      "method": "moving_debiased",
+      "n_probe": 22,
+      "converged": 22
+    },
+    {
+      "fold": 2,
+      "type": "OFT/RV-CM",
+      "method": "original",
+      "n_probe": 32,
+      "converged": 32
+    },
+    {
+      "fold": 2,
+      "type": "OFT/RV-CM",
+      "method": "moving_debiased",
+      "n_probe": 32,
+      "converged": 32
+    },
+    {
+      "fold": 2,
+      "type": "Pericardium",
+      "method": "original",
+      "n_probe": 32,
+      "converged": 32
+    },
+    {
+      "fold": 2,
+      "type": "Pericardium",
+      "method": "moving_debiased",
+      "n_probe": 32,
+      "converged": 32
+    },
+    {
+      "fold": 2,
+      "type": "SV-CM",
+      "method": "original",
+      "n_probe": 32,
+      "converged": 32
+    },
+    {
+      "fold": 2,
+      "type": "SV-CM",
+      "method": "moving_debiased",
+      "n_probe": 32,
+      "converged": 32
+    },
+    {
+      "fold": 2,
+      "type": "Surface Ectoderm",
+      "method": "original",
+      "n_probe": 17,
+      "converged": 17
+    },
+    {
+      "fold": 2,
+      "type": "Surface Ectoderm",
+      "method": "moving_debiased",
+      "n_probe": 17,
+      "converged": 17
+    },
+    {
+      "fold": 2,
+      "type": "aSHF",
+      "method": "original",
+      "n_probe": 32,
+      "converged": 32
+    },
+    {
+      "fold": 2,
+      "type": "aSHF",
+      "method": "moving_debiased",
+      "n_probe": 32,
+      "converged": 32
+    },
+    {
+      "fold": 2,
+      "type": "pSHF",
+      "method": "original",
+      "n_probe": 31,
+      "converged": 31
+    },
+    {
+      "fold": 2,
+      "type": "pSHF",
+      "method": "moving_debiased",
+      "n_probe": 31,
+      "converged": 31
+    },
+    {
+      "fold": 3,
+      "type": "AVC-CM",
+      "method": "original",
+      "n_probe": 12,
+      "converged": 12
+    },
+    {
+      "fold": 3,
+      "type": "AVC-CM",
+      "method": "moving_debiased",
+      "n_probe": 12,
+      "converged": 12
+    },
+    {
+      "fold": 3,
+      "type": "Blood",
+      "method": "original",
+      "n_probe": 9,
+      "converged": 9
+    },
+    {
+      "fold": 3,
+      "type": "Blood",
+      "method": "moving_debiased",
+      "n_probe": 9,
+      "converged": 9
+    },
+    {
+      "fold": 3,
+      "type": "Foregut",
+      "method": "original",
+      "n_probe": 22,
+      "converged": 22
+    },
+    {
+      "fold": 3,
+      "type": "Foregut",
+      "method": "moving_debiased",
+      "n_probe": 22,
+      "converged": 22
+    },
+    {
+      "fold": 3,
+      "type": "IFT-CM",
+      "method": "original",
+      "n_probe": 22,
+      "converged": 22
+    },
+    {
+      "fold": 3,
+      "type": "IFT-CM",
+      "method": "moving_debiased",
+      "n_probe": 22,
+      "converged": 22
+    },
+    {
+      "fold": 3,
+      "type": "OFT/RV-CM",
+      "method": "original",
+      "n_probe": 32,
+      "converged": 32
+    },
+    {
+      "fold": 3,
+      "type": "OFT/RV-CM",
+      "method": "moving_debiased",
+      "n_probe": 32,
+      "converged": 32
+    },
+    {
+      "fold": 3,
+      "type": "Pericardium",
+      "method": "original",
+      "n_probe": 32,
+      "converged": 32
+    },
+    {
+      "fold": 3,
+      "type": "Pericardium",
+      "method": "moving_debiased",
+      "n_probe": 32,
+      "converged": 32
+    },
+    {
+      "fold": 3,
+      "type": "SV-CM",
+      "method": "original",
+      "n_probe": 32,
+      "converged": 32
+    },
+    {
+      "fold": 3,
+      "type": "SV-CM",
+      "method": "moving_debiased",
+      "n_probe": 32,
+      "converged": 32
+    },
+    {
+      "fold": 3,
+      "type": "Surface Ectoderm",
+      "method": "original",
+      "n_probe": 17,
+      "converged": 17
+    },
+    {
+      "fold": 3,
+      "type": "Surface Ectoderm",
+      "method": "moving_debiased",
+      "n_probe": 17,
+      "converged": 17
+    },
+    {
+      "fold": 3,
+      "type": "aSHF",
+      "method": "original",
+      "n_probe": 32,
+      "converged": 32
+    },
+    {
+      "fold": 3,
+      "type": "aSHF",
+      "method": "moving_debiased",
+      "n_probe": 32,
+      "converged": 32
+    },
+    {
+      "fold": 3,
+      "type": "pSHF",
+      "method": "original",
+      "n_probe": 31,
+      "converged": 31
+    },
+    {
+      "fold": 3,
+      "type": "pSHF",
+      "method": "moving_debiased",
+      "n_probe": 31,
+      "converged": 31
+    },
+    {
+      "fold": 4,
+      "type": "AVC-CM",
+      "method": "original",
+      "n_probe": 12,
+      "converged": 12
+    },
+    {
+      "fold": 4,
+      "type": "AVC-CM",
+      "method": "moving_debiased",
+      "n_probe": 12,
+      "converged": 12
+    },
+    {
+      "fold": 4,
+      "type": "Blood",
+      "method": "original",
+      "n_probe": 9,
+      "converged": 9
+    },
+    {
+      "fold": 4,
+      "type": "Blood",
+      "method": "moving_debiased",
+      "n_probe": 9,
+      "converged": 9
+    },
+    {
+      "fold": 4,
+      "type": "Foregut",
+      "method": "original",
+      "n_probe": 22,
+      "converged": 22
+    },
+    {
+      "fold": 4,
+      "type": "Foregut",
+      "method": "moving_debiased",
+      "n_probe": 22,
+      "converged": 22
+    },
+    {
+      "fold": 4,
+      "type": "IFT-CM",
+      "method": "original",
+      "n_probe": 22,
+      "converged": 22
+    },
+    {
+      "fold": 4,
+      "type": "IFT-CM",
+      "method": "moving_debiased",
+      "n_probe": 22,
+      "converged": 22
+    },
+    {
+      "fold": 4,
+      "type": "OFT/RV-CM",
+      "method": "original",
+      "n_probe": 32,
+      "converged": 32
+    },
+    {
+      "fold": 4,
+      "type": "OFT/RV-CM",
+      "method": "moving_debiased",
+      "n_probe": 32,
+      "converged": 32
+    },
+    {
+      "fold": 4,
+      "type": "Pericardium",
+      "method": "original",
+      "n_probe": 32,
+      "converged": 32
+    },
+    {
+      "fold": 4,
+      "type": "Pericardium",
+      "method": "moving_debiased",
+      "n_probe": 32,
+      "converged": 32
+    },
+    {
+      "fold": 4,
+      "type": "SV-CM",
+      "method": "original",
+      "n_probe": 32,
+      "converged": 32
+    },
+    {
+      "fold": 4,
+      "type": "SV-CM",
+      "method": "moving_debiased",
+      "n_probe": 32,
+      "converged": 32
+    },
+    {
+      "fold": 4,
+      "type": "Surface Ectoderm",
+      "method": "original",
+      "n_probe": 17,
+      "converged": 17
+    },
+    {
+      "fold": 4,
+      "type": "Surface Ectoderm",
+      "method": "moving_debiased",
+      "n_probe": 17,
+      "converged": 17
+    },
+    {
+      "fold": 4,
+      "type": "aSHF",
+      "method": "original",
+      "n_probe": 32,
+      "converged": 32
+    },
+    {
+      "fold": 4,
+      "type": "aSHF",
+      "method": "moving_debiased",
+      "n_probe": 32,
+      "converged": 32
+    },
+    {
+      "fold": 4,
+      "type": "pSHF",
+      "method": "original",
+      "n_probe": 31,
+      "converged": 31
+    },
+    {
+      "fold": 4,
+      "type": "pSHF",
+      "method": "moving_debiased",
+      "n_probe": 31,
+      "converged": 31
+    }
+  ],
+  "common_probe_pool": 560,
+  "macro_change": 0.017350921022018427,
+  "worst_type_change": 0.008446267998004853,
+  "gates": {
+    "macro": true,
+    "worst_type": true
+  },
+  "gate_passed": true,
+  "script_sha256": "99d5aa5366178e7cdc69c0aafacf000cd7f0f10c27aa999b6c9f662a957cae77"
+}

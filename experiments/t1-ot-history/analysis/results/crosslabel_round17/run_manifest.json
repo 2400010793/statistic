@@ -1,0 +1,175 @@
+{
+  "seed": 20261123,
+  "scope": "Exploratory new architecture: frozen best neural predictor plus gated cross-label kernel-transport experts. No API, external training data, or future labels.",
+  "inspiration": [
+    {
+      "title": "TrajectoryNet (ICML2020)",
+      "url": "https://proceedings.mlr.press/v119/tong20a.html",
+      "relation": "Related distributional dynamics problem, not a reimplementation or imported model."
+    },
+    {
+      "title": "Mapping cells through time and space with moscot (Nature2025)",
+      "url": "https://www.nature.com/articles/s41586-024-08453-2",
+      "relation": "Motivates cross-stage state mapping; this implementation is custom NumPy/SciPy, not moscot."
+    }
+  ],
+  "candidate": "neural_crosslabel_experts",
+  "architecture": "Cross-label compatible early pools -> entropy OT derived velocities -> independent RBF-kernel velocity expert for each newly covered late type -> uncertainty-gated short extrapolation -> existing constrained decoder.",
+  "gate": "Only formerly unshared late types. Top early-type fraction among 30-nearest expression neighbors >=.90 in full early pool and >=.90 in EACH of two disjoint early halves, with the same winning early type. Each output cell must have >=.80 full-pool neighbors in that winning type.",
+  "pool": "Early anchors drawn without replacement, weighted by appearances among the late group nearest30 compatible early neighbors; cap384. Late anchors cap384. Actual expression compatibility, NOT asserted ancestry.",
+  "OT": "Uniform-marginal Sinkhorn inside each compatible pool, epsilon=.1 median squared distance, <=2000 iterations, marginal tolerance1e-6. Conditional early barycenter gives derived velocity.",
+  "kernel": "RBF K based on median squared late-anchor distance; f(z)=mean_velocity+k(z,B)(K+.1I)^(-1)(v-mean_velocity). Objective squared error plus RKHS ridge penalty. 20% derived-label anchors for diagnostic; refit all anchors after diagnostic.",
+  "extrapolation": "Fixed horizon .25 with4 Euler steps; speed cap derived-label velocity norm95%. Kernel support variance u=clip(1-k(K+.1I)^(-1)k.T,0,1); multiply each step velocity by1-u. Smaller update away from observed expert states.",
+  "decoder": "Single original .1-regularized constrained decoder; source E9.5 expression anchor for newly covered cells, which were copied by old best. Shared-type outputs bitwise frozen.",
+  "selection": "Thresholds/architecture fixed after descriptive neighbor audit; no independent validation claim, no parameter search based on future scores.",
+  "limitations": [
+    "Expression neighbors are not proven ancestors; labels and PCA may be batch-sensitive.",
+    "The same-name diagnostic demonstrates nearest matching can fail for some types.",
+    "Kernel/OT held-out diagnostic labels are constructed from both training stages, not future truth.",
+    "Continuation of branch specification beyond E9.5 may be wrong.",
+    "Only two stages cannot establish acceleration or saturation.",
+    "Frozen source zero support misses newly activated genes.",
+    "Kernel variance is a support heuristic, not calibrated biological uncertainty.",
+    "The .25 horizon is a conservative design assumption, not a data-identified future interval."
+  ],
+  "models": {
+    "neural_crosslabel_experts": {
+      "architecture": "Cross-label compatible early pools -> entropy OT derived velocities -> independent RBF-kernel velocity expert for each newly covered late type -> uncertainty-gated short extrapolation -> existing constrained decoder."
+    }
+  },
+  "files": {
+    "neural_crosslabel_experts": {
+      "path": "analysis/results/crosslabel_round17/neural_crosslabel_experts_E10.5.h5ad",
+      "sha256": "fc095d6dee0cb72e8d51e91d28e822b55d015c8806c600e7a1a9d8d65f3c508d",
+      "bytes": 40626283
+    }
+  },
+  "expert_diagnostics": [
+    {
+      "late_type": "BEC",
+      "early_pool_type": "Endothelium",
+      "early_pool_size": 968,
+      "n_early_anchors": 384,
+      "n_late_anchors": 271,
+      "ot_error": 1.2548054052416435e-07,
+      "derived_velocity_mse": 0.10607403014047742,
+      "constant_velocity_mse": 1.265013976195013,
+      "mse_ratio": 0.08385206182427599,
+      "mean_motion": 1.4584080924401066,
+      "mean_kernel_support": 0.9712412157809429,
+      "selected_output_cells": 36
+    },
+    {
+      "late_type": "Endocardium",
+      "early_pool_type": "Endothelium",
+      "early_pool_size": 1028,
+      "n_early_anchors": 384,
+      "n_late_anchors": 384,
+      "ot_error": 5.126433915824541e-09,
+      "derived_velocity_mse": 0.09073460078464211,
+      "constant_velocity_mse": 1.6078750408066045,
+      "mse_ratio": 0.056431375873043164,
+      "mean_motion": 1.5948754442259687,
+      "mean_kernel_support": 0.959825534982195,
+      "selected_output_cells": 167
+    },
+    {
+      "late_type": "Epithelium",
+      "early_pool_type": "Foregut",
+      "early_pool_size": 471,
+      "n_early_anchors": 384,
+      "n_late_anchors": 233,
+      "ot_error": 2.9571127994204582e-09,
+      "derived_velocity_mse": 0.11601301046696032,
+      "constant_velocity_mse": 0.9000814765566134,
+      "mse_ratio": 0.12889167646331773,
+      "mean_motion": 1.8806058869861173,
+      "mean_kernel_support": 0.9646306994143747,
+      "selected_output_cells": 30
+    },
+    {
+      "late_type": "Hepatocyte",
+      "early_pool_type": "Foregut",
+      "early_pool_size": 1230,
+      "n_early_anchors": 384,
+      "n_late_anchors": 384,
+      "ot_error": 3.609578019593031e-07,
+      "derived_velocity_mse": 0.16302089927465302,
+      "constant_velocity_mse": 1.822509858533718,
+      "mse_ratio": 0.08944856924165548,
+      "mean_motion": 2.2833651291688626,
+      "mean_kernel_support": 0.9660272603405751,
+      "selected_output_cells": 129
+    }
+  ],
+  "by_type": [
+    {
+      "late_type": "BEC",
+      "n": 36,
+      "gene_mean_change_rmse": 0.0056153379810462666,
+      "target_mean_displacement": 0.9547885603680029,
+      "actual_mean_displacement": 0.7957319279173768,
+      "mean_decoder_residual": 0.2663949417107157,
+      "decoded_variance_ratio": 1.1528443805121227
+    },
+    {
+      "late_type": "Endocardium",
+      "n": 167,
+      "gene_mean_change_rmse": 0.005629688022334171,
+      "target_mean_displacement": 0.9649124097236045,
+      "actual_mean_displacement": 0.8045029000989833,
+      "mean_decoder_residual": 0.27478081244455294,
+      "decoded_variance_ratio": 1.1711027199647381
+    },
+    {
+      "late_type": "Epithelium",
+      "n": 30,
+      "gene_mean_change_rmse": 0.009312728302758654,
+      "target_mean_displacement": 1.6446680113309728,
+      "actual_mean_displacement": 1.3365027739249926,
+      "mean_decoder_residual": 0.36872363005816944,
+      "decoded_variance_ratio": 1.1395320492944863
+    },
+    {
+      "late_type": "Hepatocyte",
+      "n": 129,
+      "gene_mean_change_rmse": 0.011051202018640289,
+      "target_mean_displacement": 1.9240865914574892,
+      "actual_mean_displacement": 1.6158536882244223,
+      "mean_decoder_residual": 0.3981332571583378,
+      "decoded_variance_ratio": 1.1653382428815515
+    }
+  ],
+  "diagnostics": {
+    "previously_active_output_cells": 1044,
+    "newly_active_output_cells": 362,
+    "remaining_copied_cells": 594,
+    "shared_best_output_bitwise_unchanged": true,
+    "zero_support_unchanged": true,
+    "mean_abs_change_vs_best": 0.00045656869770027697,
+    "zero_motion_identity_max_difference": 0.0,
+    "optimized_unique_cells": 337,
+    "converged": 337,
+    "accepted": 337
+  },
+  "script_sha256": "824ca8537c5d88a3267cd03e80fb4643a7dc2a853356fd0fd7677ae233c38d61",
+  "input_sha256": {
+    "analysis/results/architecture_round4/fitted_neural_flow.joblib": "f05d3e8177f71216243b9600a3a3740179197bc69c5aca0e1e6e2baa563cf468",
+    "analysis/results/architecture_round4/generation_parameters.npz": "fbd44c9d0ae2f406f56fec041da1d809563c840f44fa698e8473cbeb82bf9865",
+    "analysis/results/decoder_round6/neural_ot_decode_E10.5.h5ad": "ebce2f71765a3f01479436a00ada57554992bf689ed8f6771bb3db06035149a5",
+    "analysis/results/crosslabel_round17/neighbor_assignments.npz": "6e7e73987957cc60790fc7b10efd80cf7c5f63251aecec9db221b1a76d4f7bbf",
+    "analysis/scripts/fit_decoder_t1.py": "f32636a77806eaede72ac4689546f70716d1c924eb0b8413b361fca510bc8e88",
+    "analysis/scripts/fit_gaussian_transport_t1.py": "3e8a6f881c63ac7669f0356e05e8a3d37d0095e4d673259cd80d12f533bdd944",
+    "data/raw/T1/E8.5_RNA.h5ad": "8eab2d0ccaa89f92861b09816b76b6a731b8ed6b5995e4af196d9ed8ff76e504",
+    "data/raw/T1/E9.5_RNA.h5ad": "0296e0043842f944a663f3c11ac1542d1bbee733c1cd657bd56f75af65958361"
+  },
+  "python": "3.14.6",
+  "packages": {
+    "numpy": "2.4.6",
+    "scipy": "1.18.0",
+    "scikit-learn": "1.9.0",
+    "anndata": "0.13.4",
+    "joblib": "1.5.3"
+  },
+  "official_evaluation": "not_submitted; no API requests"
+}

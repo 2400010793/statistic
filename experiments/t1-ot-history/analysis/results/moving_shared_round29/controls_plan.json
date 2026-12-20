@@ -1,0 +1,18 @@
+{
+  "seed": 20261210,
+  "scope": "Mechanism controls in E9.5, not future validation. PCA is shared with candidate, not an independently fitted representation.",
+  "null": "For each of11 shared labels, split E9.5 into40%early-reference,40%late-reference,20%probe. Three deterministic partitions; at most384 anchors and16 probes. Fit raw and self-debiased OT moving heads. Source-support constrained decode to compare false gene movement. Same-cloud identity checked separately.",
+  "signal": "Add a fixed random direction of norm2 in PCA20 to late references and probes; refit cross/self OT. Compare debiased forecast increment against .5*known shift, subtracting the unshifted forecast. No gene truth or nonlinear future behavior implied.",
+  "fixed": "moving field horizon.5,8steps; bandwidth/ridge/cap same rules as candidate. One prespecified perturbation size, no sweep.",
+  "gates_before_run": {
+    "same_cloud_zero_atol": 1e-10,
+    "null_macro_relative_max": 0.8,
+    "null_improving_types_min": 9,
+    "signal_mean_cosine_min": 0.9,
+    "signal_min_type_cosine": 0.8,
+    "signal_type_response_range": [
+      0.5,
+      1.5
+    ]
+  }
+}

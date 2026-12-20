@@ -1,0 +1,21 @@
+{
+  "scope": "One fixed extension of the old-best-preserving residual model; no grid, no API.",
+  "architecture": "Freeze original neural forecast. Protect the union of original PCA20 and30 components fitted to up to2000 latest-stage outer-training cells. Re-estimate the same reliability-shrunk gene axis in the nullspace of this50D basis. Joint constrained correction starts from the original decoded prediction.",
+  "rare_type_rule": "If either training stage has fewer than64 cells, apply no additional correction. This conservative rule is fixed now after observing the prior NCC evidence gap; not claimed to have preceded earlier exploratory data inspection.",
+  "late_direction_check": "On excluded E9.5 cells, calculate within-type rank correlation between the fitted residual axis and the historical PCA20 direction. This is not observed pseudotime, causal maturation or future truth. Never use it to handpick type masks.",
+  "gate_before_run": {
+    "DE_vs_original_max": 0.95,
+    "mean_MMD_variogram_vs_original_max": 1.01,
+    "direction_change_min": -0.01,
+    "max_protected_coordinate_change": 1e-05,
+    "enabled_acceptance_min": 0.95,
+    "median_late_check_correlation_min": 0,
+    "positive_types_min": 8
+  },
+  "limits": [
+    "Latest-stage PCA is only a proxy for unknown future covariance, not the official truth-fitted basis.",
+    "All partitions reused, no independent embryo or future validation.",
+    "Expanded protection may remove genuine future dynamics.",
+    "Rare-type fallback sacrifices potential signal for unsupported extrapolation risk."
+  ]
+}

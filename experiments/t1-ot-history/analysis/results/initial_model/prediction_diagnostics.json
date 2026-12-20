@@ -1,0 +1,9 @@
+{
+  "scope": "Prediction-only diagnostics, not accuracy on E10.5",
+  "mean_sum_on_log_scale_baseline": 3883.120849609375,
+  "mean_sum_on_log_scale_model": 3921.282958984375,
+  "mean_log_scale_sum_ratio": 1.009827733039856,
+  "baseline_zero_fraction": 0.8770843890351556,
+  "model_zero_fraction": 0.7313589282948738,
+  "unchanged_cell_fraction": 0.4805
+}

@@ -1,0 +1,18 @@
+{
+  "task": "T1",
+  "phase": "p2",
+  "split": "val",
+  "model": "Course T1 r40_carry seed20261122",
+  "status": "scored",
+  "scored_at": "2026-11-21T15:43:28+00:00",
+  "filename": "r40_carry_E10.5.h5ad",
+  "bytes": 46070851,
+  "sha256": "b03d435e3ce507762843e40922692f07d40b10e91426f9e9113669d9d9fa0475",
+  "headline": 50.604,
+  "metrics": {
+    "de_score": 43.7145,
+    "de_direction": 53.7008,
+    "mmd_u": 53.5159,
+    "variogram": 50.977
+  }
+}

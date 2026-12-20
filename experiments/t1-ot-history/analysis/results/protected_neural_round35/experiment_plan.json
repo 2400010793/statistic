@@ -1,0 +1,23 @@
+{
+  "scope": "Freeze the original best neural flow. Isolate full-gene residual information from backbone replacement; no API.",
+  "arms": {
+    "neural_gene_axis": "Original20D neural future target plus shared reliable gene axis; legacy anchor and joint21D decoder.",
+    "protected_neural_axis": "Start from original decoded prediction, optimize the gene-axis target with hard equality constraints preserving every realized20D PCA coordinate.",
+    "protected_zero_shift": "Same protected decoder and same learned axis, but no historical displacement on the added axis; post-hoc mechanism control."
+  },
+  "loss": "Half squared error on added gene coordinate plus.05 times squared change from original decoded expression; exact20D equality, positive support and total10000 preserved. Same bounded log-count tilt; SLSQP80 iterations. On numerical failure keep original prediction.",
+  "axis": "Reuse exactly the round34 train-only empirical-Bayes and complementary-half-reliability axis, no new fitting or outer-score coefficient choice.",
+  "gate_before_run": {
+    "protected_DE_vs_original_max": 0.95,
+    "protected_mean_variogram_MMD_vs_original_max": 1.01,
+    "protected_direction_drop_max": 0.01,
+    "max_realized_PCA_coordinate_error": 1e-05,
+    "accepted_cell_fraction_min": 0.95
+  },
+  "limits": [
+    "This preserves the original model geometry only in its own PCA20, not in every official metric representation.",
+    "Historical gene-axis continuation remains unvalidated outside E9.5.",
+    "Existing cell partitions reused; these are mechanism checks, not independent embryos or new future holdouts.",
+    "A numerical fallback is a fixed safety rule, not per-type score selection."
+  ]
+}

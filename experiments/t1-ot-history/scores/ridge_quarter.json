@@ -1,0 +1,18 @@
+{
+  "task": "T1",
+  "phase": "p2",
+  "split": "val",
+  "model": "Course T1 ridge_quarter seed20261115",
+  "status": "scored",
+  "scored_at": "2026-11-15T13:13:26+00:00",
+  "filename": "ridge_quarter_E10.5.h5ad",
+  "bytes": 64152035,
+  "sha256": "f4c367749280aee78cfd81623d07f70cfd96f118d8d250100e16581d2743a251",
+  "headline": 46.5668,
+  "metrics": {
+    "de_score": 38.6979,
+    "de_direction": 52.7507,
+    "mmd_u": 49.4528,
+    "variogram": 44.3442
+  }
+}

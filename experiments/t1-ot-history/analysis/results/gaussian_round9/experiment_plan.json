@@ -1,0 +1,41 @@
+{
+  "seed": 20261116,
+  "round": 9,
+  "target": "E10.5",
+  "name": "gaussian_ot_decode",
+  "models": {
+    "gaussian_ot_decode": {
+      "architecture": "Type-conditional Ledoit-Wolf Gaussian OT affine extrapolation; bounded within-type deformation; frozen donor support and constrained decoder"
+    }
+  },
+  "scope": "Offline candidate only. No submissions, format API calls, external data or E10.5 ground truth.",
+  "fixed": [
+    "original 2000 source indices and order",
+    "cell composition",
+    "PCA20",
+    "original neural donor indices and expression anchor",
+    "zero support",
+    "decoder objective and optimization"
+  ],
+  "covariance": "Separate Ledoit-Wolf covariance per type and observed stage; eigenvalue floor max(1e-8,1e-6*trace(cov)/20).",
+  "transport": "A=S0^(-1/2) (S0^(1/2) S1 S0^(1/2))^(1/2) S0^(-1/2); maps early Gaussian to late Gaussian.",
+  "forecast": "z_future=mu1+0.5*(mu1-mu0)+B*(z_late-mu1), B=I+h_cov*(I-A^(-1)); h_cov=0.5*n_min/(n_min+100). Clamp eigenvalues of B to [0.5,1.5].",
+  "mean_horizon": 0.5,
+  "covariance_horizon": "0.5*n_min/(n_min+100)",
+  "deformation_eigenvalue_bounds": [
+    0.5,
+    1.5
+  ],
+  "selection": "One prespecified conservative setting; no sweep. Mean and shape continuation beyond observed stages is an assumption.",
+  "decoder": "Identical .1 expression trust penalty and smooth pre-normalization count gains [0.5,2] as scored decoder; unchanged raw neural expression anchor, not repeated refinement.",
+  "local_validation": "Five repeated cell half splits of observed stages. Fit means/covariance/maps on fitting halves; compare transformed early checking cells to late checking cells. PCA is fixed from all released training stages, so this is conditional-on-representation moment generalization, NOT fully independent end-to-end or future validation.",
+  "limitations": [
+    "Gaussian approximation ignores branches within a type.",
+    "Covariance shrinkage and bounded extrapolation trade bias for stability.",
+    "Historical covariance changes need not continue.",
+    "Inherited donor choices and support were chosen using the old neural forecast; this isolates target changes but may constrain the Gaussian model.",
+    "PCA20 does not capture all transcriptomic variation.",
+    "Unmatched types remain unchanged.",
+    "Cell halves cannot assess embryo or batch variation."
+  ]
+}

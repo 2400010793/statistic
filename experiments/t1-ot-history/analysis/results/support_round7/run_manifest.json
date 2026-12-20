@@ -1,0 +1,220 @@
+{
+  "name": "neural_stable_support",
+  "seed": 20261116,
+  "scope": "Offline only; no submissions, no format API calls, no new-seed official comparisons.",
+  "models": {
+    "neural_stable_support": {
+      "architecture": "Frozen neural flow with training-stable detection residuals, bounded neighbor support edits and constrained decoder"
+    }
+  },
+  "fixed": [
+    "scored candidate source cells and order",
+    "composition",
+    "neural flow",
+    "future PCA20 targets",
+    "PCA representation"
+  ],
+  "detection": "Jeffreys logit drift; positive-part reliability max(0,1-variance/drift^2); previous type lambda; >=90% agreement in ten repeated two-half splits; >=10 positives and >=1% detection at each stage.",
+  "variance": "Delta-method logit variance 1/(k+.5)+1/(n-k+.5), summed over stages.",
+  "avoid_double_counting": "Forecast count anchored to original source sample, not donor predictions. Only supply remaining change toward that count in the training-supported direction. Never add a full second expression drift.",
+  "budget": "Per-gene change capped at ceil(0.1*n_type); each cell at most ceil(0.05*old_nonzero_count) support flips; prioritize reliable genes.",
+  "activation": "Same-type K15 original-source PCA neighbors, excluding exact source; require positive neighbor evidence; initialize from neighbor conditional positive mean.",
+  "deactivation": "Remove weakest positive values first subject to cell flip budget.",
+  "decoder": "Same .1 expression trust penalty and smooth 0.5-2 gains; anchor to the original unrefined neural expression with proposed support, not a second refinement of the scored candidate. No-op rows stay bitwise unchanged. Reconstruct scored output as a no-support-change control.",
+  "validation": "Five separate within-stage half splits; fit drift/reliability using train halves only, compare to noisy held-out stage differences. Diagnostic of estimated differences, NOT temporal forecast validation.",
+  "limitations": [
+    "Fixed future target may conflict with detection trend.",
+    "No embryo-level metadata; cell halves do not control batch or biological replicate effects.",
+    "Unmatched types remain unchanged.",
+    "Duplicate source cells can acquire different support through finite-population allocation.",
+    "Local checks do not establish improved official score."
+  ],
+  "diagnostics": {
+    "geometry": {
+      "scored_model": {
+        "mean_error": 1.2522894611898707,
+        "median_direction_cosine": 0.984813928678919,
+        "opposite_direction_fraction": 0.0,
+        "zero_fraction": 0.8797148830726343
+      },
+      "support_only": {
+        "mean_error": 1.2640074428286083,
+        "median_direction_cosine": 0.9791596703477525,
+        "opposite_direction_fraction": 0.0,
+        "zero_fraction": 0.8797316400805327
+      },
+      "support_plus_decoder": {
+        "mean_error": 1.0882591320924357,
+        "median_direction_cosine": 0.9874644162268655,
+        "opposite_direction_fraction": 0.0,
+        "zero_fraction": 0.8797316400805327
+      }
+    },
+    "changed_rows": 1044,
+    "activated_entries": 93367,
+    "deactivated_entries": 94449,
+    "mean_absolute_change": 0.0030771365854889154,
+    "top200_correlation_relative_change": 0.027165682951441436,
+    "max_absolute_change": 3.756890296936035,
+    "inverse_log_sum_min_max": [
+      9999.999324727134,
+      10000.000428975809
+    ],
+    "optimizer_converged": 1044,
+    "optimizer_accepted": 1044,
+    "no_support_change_control_max_abs_difference_vs_scored": 0.0
+  },
+  "type_parameters": [
+    {
+      "celltype": "AVC-CM",
+      "n": 44,
+      "eligible_genes": 12426,
+      "stable_genes": 5302,
+      "activated_entries": 4424,
+      "deactivated_entries": 3347,
+      "changed_rows": 44,
+      "requested_flips": 7772,
+      "performed_flips": 7771,
+      "max_fraction_old_positive_count_flipped": 0.050106609808102345
+    },
+    {
+      "celltype": "Blood",
+      "n": 36,
+      "eligible_genes": 8580,
+      "stable_genes": 5379,
+      "activated_entries": 145,
+      "deactivated_entries": 3842,
+      "changed_rows": 36,
+      "requested_flips": 6766,
+      "performed_flips": 3987,
+      "max_fraction_old_positive_count_flipped": 0.050616482803374434
+    },
+    {
+      "celltype": "Foregut",
+      "n": 81,
+      "eligible_genes": 13523,
+      "stable_genes": 7236,
+      "activated_entries": 4784,
+      "deactivated_entries": 9407,
+      "changed_rows": 81,
+      "requested_flips": 15809,
+      "performed_flips": 14191,
+      "max_fraction_old_positive_count_flipped": 0.05042391789379741
+    },
+    {
+      "celltype": "IFT-CM",
+      "n": 100,
+      "eligible_genes": 13308,
+      "stable_genes": 7995,
+      "activated_entries": 18367,
+      "deactivated_entries": 3170,
+      "changed_rows": 100,
+      "requested_flips": 21621,
+      "performed_flips": 21537,
+      "max_fraction_old_positive_count_flipped": 0.05040448039825762
+    },
+    {
+      "celltype": "NCC",
+      "n": 11,
+      "eligible_genes": 7388,
+      "stable_genes": 2769,
+      "activated_entries": 1023,
+      "deactivated_entries": 599,
+      "changed_rows": 11,
+      "requested_flips": 1622,
+      "performed_flips": 1622,
+      "max_fraction_old_positive_count_flipped": 0.05013927576601671
+    },
+    {
+      "celltype": "OFT/RV-CM",
+      "n": 208,
+      "eligible_genes": 14128,
+      "stable_genes": 8656,
+      "activated_entries": 23838,
+      "deactivated_entries": 18496,
+      "changed_rows": 208,
+      "requested_flips": 42354,
+      "performed_flips": 42334,
+      "max_fraction_old_positive_count_flipped": 0.05029311940759025
+    },
+    {
+      "celltype": "Pericardium",
+      "n": 92,
+      "eligible_genes": 12958,
+      "stable_genes": 7854,
+      "activated_entries": 3123,
+      "deactivated_entries": 11768,
+      "changed_rows": 92,
+      "requested_flips": 20273,
+      "performed_flips": 14891,
+      "max_fraction_old_positive_count_flipped": 0.05042016806722689
+    },
+    {
+      "celltype": "SV-CM",
+      "n": 152,
+      "eligible_genes": 11691,
+      "stable_genes": 6620,
+      "activated_entries": 7842,
+      "deactivated_entries": 16971,
+      "changed_rows": 152,
+      "requested_flips": 24839,
+      "performed_flips": 24813,
+      "max_fraction_old_positive_count_flipped": 0.0502497796062298
+    },
+    {
+      "celltype": "Surface Ectoderm",
+      "n": 74,
+      "eligible_genes": 12928,
+      "stable_genes": 7151,
+      "activated_entries": 3161,
+      "deactivated_entries": 9196,
+      "changed_rows": 74,
+      "requested_flips": 14434,
+      "performed_flips": 12357,
+      "max_fraction_old_positive_count_flipped": 0.050424128180961356
+    },
+    {
+      "celltype": "aSHF",
+      "n": 120,
+      "eligible_genes": 13365,
+      "stable_genes": 8498,
+      "activated_entries": 6234,
+      "deactivated_entries": 13903,
+      "changed_rows": 120,
+      "requested_flips": 23966,
+      "performed_flips": 20137,
+      "max_fraction_old_positive_count_flipped": 0.050522648083623695
+    },
+    {
+      "celltype": "pSHF",
+      "n": 126,
+      "eligible_genes": 13308,
+      "stable_genes": 8288,
+      "activated_entries": 20426,
+      "deactivated_entries": 3750,
+      "changed_rows": 126,
+      "requested_flips": 27060,
+      "performed_flips": 24176,
+      "max_fraction_old_positive_count_flipped": 0.05043988269794721
+    }
+  ],
+  "files": {
+    "neural_stable_support": {
+      "path": "analysis/results/support_round7/neural_stable_support_E10.5.h5ad",
+      "sha256": "95f1df02045c64ded48ffb8187a88db94a5946d4969e711704f6e82f86bbf589",
+      "bytes": 37224249
+    }
+  },
+  "script_sha256": "34b83e7595648709c20a6b529ef02c1de5ee5a2a1755abf4339ac12254b98920",
+  "input_sha256": {
+    "data/raw/T1/E8.5_RNA.h5ad": "8eab2d0ccaa89f92861b09816b76b6a731b8ed6b5995e4af196d9ed8ff76e504",
+    "data/raw/T1/E9.5_RNA.h5ad": "0296e0043842f944a663f3c11ac1542d1bbee733c1cd657bd56f75af65958361",
+    "analysis/results/decoder_round6/neural_ot_decode_E10.5.h5ad": "ebce2f71765a3f01479436a00ada57554992bf689ed8f6771bb3db06035149a5",
+    "analysis/results/architecture_round4/neural_ot_E10.5.h5ad": "a24520a91bbc601ed9601bf0f6d8f8e140c76eb2165ed177ce116f04b22642bb",
+    "analysis/results/architecture_round4/fitted_neural_flow.joblib": "f05d3e8177f71216243b9600a3a3740179197bc69c5aca0e1e6e2baa563cf468",
+    "analysis/results/architecture_round4/generation_parameters.npz": "fbd44c9d0ae2f406f56fec041da1d809563c840f44fa698e8473cbeb82bf9865",
+    "analysis/scripts/fit_decoder_t1.py": "f32636a77806eaede72ac4689546f70716d1c924eb0b8413b361fca510bc8e88",
+    "analysis/results/data_patterns/training_patterns.json": "9b393932e3f09914c537328c7e443e870f861f06d94fad73c24ee2435d7562bb"
+  },
+  "official_evaluation": "not_submitted; no API calls this round"
+}

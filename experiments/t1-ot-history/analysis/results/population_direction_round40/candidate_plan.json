@@ -1,0 +1,14 @@
+{
+  "architecture": "Start scored expanded50 candidate. Release one training-derived pooled historical direction inside Q50, freeze49 orthogonal coordinates. Move every cell toward a common projected increment correcting half the still-missing pooled shift. Same bounded positive-support decoder.",
+  "horizon": 0.5,
+  "missing_shift_fraction": 0.5,
+  "seed_search": false,
+  "fixed": [
+    "Source2000 cells and duplicates",
+    "Original neural parameters and donors",
+    "All other49 protected coordinates",
+    "Positive support and count-normalization10000"
+  ],
+  "limitation": "Observed pooled historical change mixes type composition and within-type expression. Global motion is not lineage tracing or demonstrated future continuation. Source labels are only provenance.",
+  "evaluation": "Five reused historical cell folds; no future truth. Candidate created locally only; no API call."
+}

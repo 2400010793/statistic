@@ -1,0 +1,1160 @@
+{
+  "scope": "Five repeated cell half splits of observed stages. Fit means/covariance/maps on fitting halves; compare transformed early checking cells to late checking cells. PCA is fixed from all released training stages, so this is conditional-on-representation moment generalization, NOT fully independent end-to-end or future validation.",
+  "rows": [
+    {
+      "celltype": "AVC-CM",
+      "repeat": 0,
+      "method": "identity",
+      "covariance_relative_error": 0.4494660774314595,
+      "mean_error": 6.278249292741222
+    },
+    {
+      "celltype": "AVC-CM",
+      "repeat": 0,
+      "method": "mean_only",
+      "covariance_relative_error": 0.44946607743145944,
+      "mean_error": 0.7811690973483314
+    },
+    {
+      "celltype": "AVC-CM",
+      "repeat": 0,
+      "method": "gaussian_ot",
+      "covariance_relative_error": 0.3984904203593494,
+      "mean_error": 0.8076021172396071
+    },
+    {
+      "celltype": "AVC-CM",
+      "repeat": 1,
+      "method": "identity",
+      "covariance_relative_error": 0.40579420562766816,
+      "mean_error": 6.110352193058317
+    },
+    {
+      "celltype": "AVC-CM",
+      "repeat": 1,
+      "method": "mean_only",
+      "covariance_relative_error": 0.40579420562766827,
+      "mean_error": 0.9136725112512626
+    },
+    {
+      "celltype": "AVC-CM",
+      "repeat": 1,
+      "method": "gaussian_ot",
+      "covariance_relative_error": 0.3385761918749511,
+      "mean_error": 0.8830194800510658
+    },
+    {
+      "celltype": "AVC-CM",
+      "repeat": 2,
+      "method": "identity",
+      "covariance_relative_error": 0.46642210289349895,
+      "mean_error": 6.3877848751354795
+    },
+    {
+      "celltype": "AVC-CM",
+      "repeat": 2,
+      "method": "mean_only",
+      "covariance_relative_error": 0.46642210289349895,
+      "mean_error": 1.2554930778305144
+    },
+    {
+      "celltype": "AVC-CM",
+      "repeat": 2,
+      "method": "gaussian_ot",
+      "covariance_relative_error": 0.38008065501631416,
+      "mean_error": 1.3948866599771863
+    },
+    {
+      "celltype": "AVC-CM",
+      "repeat": 3,
+      "method": "identity",
+      "covariance_relative_error": 0.4774717798353418,
+      "mean_error": 6.337101420577177
+    },
+    {
+      "celltype": "AVC-CM",
+      "repeat": 3,
+      "method": "mean_only",
+      "covariance_relative_error": 0.4774717798353419,
+      "mean_error": 1.0114107350270667
+    },
+    {
+      "celltype": "AVC-CM",
+      "repeat": 3,
+      "method": "gaussian_ot",
+      "covariance_relative_error": 0.280038617189144,
+      "mean_error": 0.9809494192988318
+    },
+    {
+      "celltype": "AVC-CM",
+      "repeat": 4,
+      "method": "identity",
+      "covariance_relative_error": 0.49137224689001907,
+      "mean_error": 6.080944402700606
+    },
+    {
+      "celltype": "AVC-CM",
+      "repeat": 4,
+      "method": "mean_only",
+      "covariance_relative_error": 0.4913722468900192,
+      "mean_error": 1.623278785250016
+    },
+    {
+      "celltype": "AVC-CM",
+      "repeat": 4,
+      "method": "gaussian_ot",
+      "covariance_relative_error": 0.35620657953530294,
+      "mean_error": 1.7192553076083035
+    },
+    {
+      "celltype": "Blood",
+      "repeat": 0,
+      "method": "identity",
+      "covariance_relative_error": 0.41197896645014787,
+      "mean_error": 7.393830995989409
+    },
+    {
+      "celltype": "Blood",
+      "repeat": 0,
+      "method": "mean_only",
+      "covariance_relative_error": 0.411978966450148,
+      "mean_error": 1.971851013619184
+    },
+    {
+      "celltype": "Blood",
+      "repeat": 0,
+      "method": "gaussian_ot",
+      "covariance_relative_error": 0.5881344379828852,
+      "mean_error": 2.0906421565929034
+    },
+    {
+      "celltype": "Blood",
+      "repeat": 1,
+      "method": "identity",
+      "covariance_relative_error": 0.41704843755149207,
+      "mean_error": 7.622099750292638
+    },
+    {
+      "celltype": "Blood",
+      "repeat": 1,
+      "method": "mean_only",
+      "covariance_relative_error": 0.417048437551492,
+      "mean_error": 1.5366081988409637
+    },
+    {
+      "celltype": "Blood",
+      "repeat": 1,
+      "method": "gaussian_ot",
+      "covariance_relative_error": 0.7187642545812762,
+      "mean_error": 1.6492170722080908
+    },
+    {
+      "celltype": "Blood",
+      "repeat": 2,
+      "method": "identity",
+      "covariance_relative_error": 0.48231578823655974,
+      "mean_error": 7.922167069423495
+    },
+    {
+      "celltype": "Blood",
+      "repeat": 2,
+      "method": "mean_only",
+      "covariance_relative_error": 0.48231578823655963,
+      "mean_error": 0.9880348537596665
+    },
+    {
+      "celltype": "Blood",
+      "repeat": 2,
+      "method": "gaussian_ot",
+      "covariance_relative_error": 0.49234344432630356,
+      "mean_error": 0.9559815583177893
+    },
+    {
+      "celltype": "Blood",
+      "repeat": 3,
+      "method": "identity",
+      "covariance_relative_error": 0.4151440975975834,
+      "mean_error": 7.768892651013827
+    },
+    {
+      "celltype": "Blood",
+      "repeat": 3,
+      "method": "mean_only",
+      "covariance_relative_error": 0.41514409759758336,
+      "mean_error": 1.0563449652543362
+    },
+    {
+      "celltype": "Blood",
+      "repeat": 3,
+      "method": "gaussian_ot",
+      "covariance_relative_error": 0.505169007101598,
+      "mean_error": 1.0546387963952193
+    },
+    {
+      "celltype": "Blood",
+      "repeat": 4,
+      "method": "identity",
+      "covariance_relative_error": 0.40137213112806525,
+      "mean_error": 7.444355579152426
+    },
+    {
+      "celltype": "Blood",
+      "repeat": 4,
+      "method": "mean_only",
+      "covariance_relative_error": 0.4013721311280653,
+      "mean_error": 1.8527561457089883
+    },
+    {
+      "celltype": "Blood",
+      "repeat": 4,
+      "method": "gaussian_ot",
+      "covariance_relative_error": 0.4693749579621989,
+      "mean_error": 1.9060353522686757
+    },
+    {
+      "celltype": "Foregut",
+      "repeat": 0,
+      "method": "identity",
+      "covariance_relative_error": 0.442616129417453,
+      "mean_error": 4.453603099350536
+    },
+    {
+      "celltype": "Foregut",
+      "repeat": 0,
+      "method": "mean_only",
+      "covariance_relative_error": 0.442616129417453,
+      "mean_error": 0.7766565858958073
+    },
+    {
+      "celltype": "Foregut",
+      "repeat": 0,
+      "method": "gaussian_ot",
+      "covariance_relative_error": 0.12596946345023344,
+      "mean_error": 0.7688582246414125
+    },
+    {
+      "celltype": "Foregut",
+      "repeat": 1,
+      "method": "identity",
+      "covariance_relative_error": 0.4420715855501818,
+      "mean_error": 5.000536767622668
+    },
+    {
+      "celltype": "Foregut",
+      "repeat": 1,
+      "method": "mean_only",
+      "covariance_relative_error": 0.4420715855501819,
+      "mean_error": 1.905241227692222
+    },
+    {
+      "celltype": "Foregut",
+      "repeat": 1,
+      "method": "gaussian_ot",
+      "covariance_relative_error": 0.2286006749301029,
+      "mean_error": 1.8720110645461083
+    },
+    {
+      "celltype": "Foregut",
+      "repeat": 2,
+      "method": "identity",
+      "covariance_relative_error": 0.42923848795536557,
+      "mean_error": 4.351302439213665
+    },
+    {
+      "celltype": "Foregut",
+      "repeat": 2,
+      "method": "mean_only",
+      "covariance_relative_error": 0.42923848795536557,
+      "mean_error": 0.9076193466165218
+    },
+    {
+      "celltype": "Foregut",
+      "repeat": 2,
+      "method": "gaussian_ot",
+      "covariance_relative_error": 0.15455991790540477,
+      "mean_error": 0.9132176376684275
+    },
+    {
+      "celltype": "Foregut",
+      "repeat": 3,
+      "method": "identity",
+      "covariance_relative_error": 0.43746438676969757,
+      "mean_error": 4.31350703020842
+    },
+    {
+      "celltype": "Foregut",
+      "repeat": 3,
+      "method": "mean_only",
+      "covariance_relative_error": 0.43746438676969757,
+      "mean_error": 1.3165111728686676
+    },
+    {
+      "celltype": "Foregut",
+      "repeat": 3,
+      "method": "gaussian_ot",
+      "covariance_relative_error": 0.16087332792501557,
+      "mean_error": 1.343529490401425
+    },
+    {
+      "celltype": "Foregut",
+      "repeat": 4,
+      "method": "identity",
+      "covariance_relative_error": 0.4308074946366976,
+      "mean_error": 4.127369806083293
+    },
+    {
+      "celltype": "Foregut",
+      "repeat": 4,
+      "method": "mean_only",
+      "covariance_relative_error": 0.4308074946366976,
+      "mean_error": 1.435271490953783
+    },
+    {
+      "celltype": "Foregut",
+      "repeat": 4,
+      "method": "gaussian_ot",
+      "covariance_relative_error": 0.13891559369348386,
+      "mean_error": 1.4419302219853614
+    },
+    {
+      "celltype": "IFT-CM",
+      "repeat": 0,
+      "method": "identity",
+      "covariance_relative_error": 1.2682197218958429,
+      "mean_error": 9.309829896475309
+    },
+    {
+      "celltype": "IFT-CM",
+      "repeat": 0,
+      "method": "mean_only",
+      "covariance_relative_error": 1.268219721895842,
+      "mean_error": 1.9973713080111832
+    },
+    {
+      "celltype": "IFT-CM",
+      "repeat": 0,
+      "method": "gaussian_ot",
+      "covariance_relative_error": 0.28747785886648086,
+      "mean_error": 1.8596711724983324
+    },
+    {
+      "celltype": "IFT-CM",
+      "repeat": 1,
+      "method": "identity",
+      "covariance_relative_error": 1.3274692329504116,
+      "mean_error": 8.866866559832202
+    },
+    {
+      "celltype": "IFT-CM",
+      "repeat": 1,
+      "method": "mean_only",
+      "covariance_relative_error": 1.3274692329504119,
+      "mean_error": 0.9839412058869796
+    },
+    {
+      "celltype": "IFT-CM",
+      "repeat": 1,
+      "method": "gaussian_ot",
+      "covariance_relative_error": 0.3665785039160044,
+      "mean_error": 0.9478576860627806
+    },
+    {
+      "celltype": "IFT-CM",
+      "repeat": 2,
+      "method": "identity",
+      "covariance_relative_error": 1.2530248644882147,
+      "mean_error": 8.600400242206982
+    },
+    {
+      "celltype": "IFT-CM",
+      "repeat": 2,
+      "method": "mean_only",
+      "covariance_relative_error": 1.2530248644882147,
+      "mean_error": 0.5610260862892161
+    },
+    {
+      "celltype": "IFT-CM",
+      "repeat": 2,
+      "method": "gaussian_ot",
+      "covariance_relative_error": 0.2598543900170792,
+      "mean_error": 0.5617398889991062
+    },
+    {
+      "celltype": "IFT-CM",
+      "repeat": 3,
+      "method": "identity",
+      "covariance_relative_error": 1.242562636741822,
+      "mean_error": 8.71688657637894
+    },
+    {
+      "celltype": "IFT-CM",
+      "repeat": 3,
+      "method": "mean_only",
+      "covariance_relative_error": 1.2425626367418219,
+      "mean_error": 0.706022742589539
+    },
+    {
+      "celltype": "IFT-CM",
+      "repeat": 3,
+      "method": "gaussian_ot",
+      "covariance_relative_error": 0.24347671850348204,
+      "mean_error": 0.6625506446901834
+    },
+    {
+      "celltype": "IFT-CM",
+      "repeat": 4,
+      "method": "identity",
+      "covariance_relative_error": 1.3288400813320773,
+      "mean_error": 8.777890218367643
+    },
+    {
+      "celltype": "IFT-CM",
+      "repeat": 4,
+      "method": "mean_only",
+      "covariance_relative_error": 1.3288400813320773,
+      "mean_error": 1.6700894523936518
+    },
+    {
+      "celltype": "IFT-CM",
+      "repeat": 4,
+      "method": "gaussian_ot",
+      "covariance_relative_error": 0.2082822486112711,
+      "mean_error": 1.502065404304608
+    },
+    {
+      "celltype": "NCC",
+      "repeat": 0,
+      "method": "identity",
+      "covariance_relative_error": 0.471734570882157,
+      "mean_error": 9.179400365567188
+    },
+    {
+      "celltype": "NCC",
+      "repeat": 0,
+      "method": "mean_only",
+      "covariance_relative_error": 0.47173457088215687,
+      "mean_error": 1.779299539315004
+    },
+    {
+      "celltype": "NCC",
+      "repeat": 0,
+      "method": "gaussian_ot",
+      "covariance_relative_error": 0.6846844673939049,
+      "mean_error": 1.6337558532261651
+    },
+    {
+      "celltype": "NCC",
+      "repeat": 1,
+      "method": "identity",
+      "covariance_relative_error": 0.5910644034126572,
+      "mean_error": 8.687306259827551
+    },
+    {
+      "celltype": "NCC",
+      "repeat": 1,
+      "method": "mean_only",
+      "covariance_relative_error": 0.5910644034126571,
+      "mean_error": 3.0645194691836566
+    },
+    {
+      "celltype": "NCC",
+      "repeat": 1,
+      "method": "gaussian_ot",
+      "covariance_relative_error": 0.621126270765156,
+      "mean_error": 3.040526888949062
+    },
+    {
+      "celltype": "NCC",
+      "repeat": 2,
+      "method": "identity",
+      "covariance_relative_error": 0.5725881574622397,
+      "mean_error": 8.604948083639323
+    },
+    {
+      "celltype": "NCC",
+      "repeat": 2,
+      "method": "mean_only",
+      "covariance_relative_error": 0.5725881574622395,
+      "mean_error": 2.296529410034112
+    },
+    {
+      "celltype": "NCC",
+      "repeat": 2,
+      "method": "gaussian_ot",
+      "covariance_relative_error": 0.5949828859574667,
+      "mean_error": 2.103176140783602
+    },
+    {
+      "celltype": "NCC",
+      "repeat": 3,
+      "method": "identity",
+      "covariance_relative_error": 0.5753516631757725,
+      "mean_error": 9.348702950718453
+    },
+    {
+      "celltype": "NCC",
+      "repeat": 3,
+      "method": "mean_only",
+      "covariance_relative_error": 0.5753516631757725,
+      "mean_error": 3.750948548314768
+    },
+    {
+      "celltype": "NCC",
+      "repeat": 3,
+      "method": "gaussian_ot",
+      "covariance_relative_error": 0.6595899724791027,
+      "mean_error": 3.7661642609119315
+    },
+    {
+      "celltype": "NCC",
+      "repeat": 4,
+      "method": "identity",
+      "covariance_relative_error": 0.51794273584677,
+      "mean_error": 8.752429319692721
+    },
+    {
+      "celltype": "NCC",
+      "repeat": 4,
+      "method": "mean_only",
+      "covariance_relative_error": 0.51794273584677,
+      "mean_error": 3.313192939861197
+    },
+    {
+      "celltype": "NCC",
+      "repeat": 4,
+      "method": "gaussian_ot",
+      "covariance_relative_error": 0.6584219082813978,
+      "mean_error": 3.111541027199155
+    },
+    {
+      "celltype": "OFT/RV-CM",
+      "repeat": 0,
+      "method": "identity",
+      "covariance_relative_error": 0.6712702887314476,
+      "mean_error": 7.953816655218322
+    },
+    {
+      "celltype": "OFT/RV-CM",
+      "repeat": 0,
+      "method": "mean_only",
+      "covariance_relative_error": 0.6712702887314477,
+      "mean_error": 1.008620359903357
+    },
+    {
+      "celltype": "OFT/RV-CM",
+      "repeat": 0,
+      "method": "gaussian_ot",
+      "covariance_relative_error": 0.256675945838077,
+      "mean_error": 1.0847846641333054
+    },
+    {
+      "celltype": "OFT/RV-CM",
+      "repeat": 1,
+      "method": "identity",
+      "covariance_relative_error": 0.5517907491847261,
+      "mean_error": 7.57012279861879
+    },
+    {
+      "celltype": "OFT/RV-CM",
+      "repeat": 1,
+      "method": "mean_only",
+      "covariance_relative_error": 0.5517907491847263,
+      "mean_error": 0.7480823299256251
+    },
+    {
+      "celltype": "OFT/RV-CM",
+      "repeat": 1,
+      "method": "gaussian_ot",
+      "covariance_relative_error": 0.15112643657618904,
+      "mean_error": 0.6626080166108737
+    },
+    {
+      "celltype": "OFT/RV-CM",
+      "repeat": 2,
+      "method": "identity",
+      "covariance_relative_error": 0.5884378612633344,
+      "mean_error": 7.574895231945235
+    },
+    {
+      "celltype": "OFT/RV-CM",
+      "repeat": 2,
+      "method": "mean_only",
+      "covariance_relative_error": 0.5884378612633344,
+      "mean_error": 0.5247975415235939
+    },
+    {
+      "celltype": "OFT/RV-CM",
+      "repeat": 2,
+      "method": "gaussian_ot",
+      "covariance_relative_error": 0.1691226821522461,
+      "mean_error": 0.4988340124175605
+    },
+    {
+      "celltype": "OFT/RV-CM",
+      "repeat": 3,
+      "method": "identity",
+      "covariance_relative_error": 0.6096802691793842,
+      "mean_error": 7.783559420149576
+    },
+    {
+      "celltype": "OFT/RV-CM",
+      "repeat": 3,
+      "method": "mean_only",
+      "covariance_relative_error": 0.609680269179384,
+      "mean_error": 0.8368438132644688
+    },
+    {
+      "celltype": "OFT/RV-CM",
+      "repeat": 3,
+      "method": "gaussian_ot",
+      "covariance_relative_error": 0.14034489616094586,
+      "mean_error": 0.9275857691371443
+    },
+    {
+      "celltype": "OFT/RV-CM",
+      "repeat": 4,
+      "method": "identity",
+      "covariance_relative_error": 0.5402157447823931,
+      "mean_error": 7.700498031387669
+    },
+    {
+      "celltype": "OFT/RV-CM",
+      "repeat": 4,
+      "method": "mean_only",
+      "covariance_relative_error": 0.540215744782393,
+      "mean_error": 1.2093699833691665
+    },
+    {
+      "celltype": "OFT/RV-CM",
+      "repeat": 4,
+      "method": "gaussian_ot",
+      "covariance_relative_error": 0.15582236568312904,
+      "mean_error": 1.0079783734154197
+    },
+    {
+      "celltype": "Pericardium",
+      "repeat": 0,
+      "method": "identity",
+      "covariance_relative_error": 0.6444851761388931,
+      "mean_error": 9.623898585088215
+    },
+    {
+      "celltype": "Pericardium",
+      "repeat": 0,
+      "method": "mean_only",
+      "covariance_relative_error": 0.6444851761388931,
+      "mean_error": 1.695834015976763
+    },
+    {
+      "celltype": "Pericardium",
+      "repeat": 0,
+      "method": "gaussian_ot",
+      "covariance_relative_error": 0.27025558713135833,
+      "mean_error": 1.795431472164777
+    },
+    {
+      "celltype": "Pericardium",
+      "repeat": 1,
+      "method": "identity",
+      "covariance_relative_error": 0.5581951394422743,
+      "mean_error": 9.764632918009502
+    },
+    {
+      "celltype": "Pericardium",
+      "repeat": 1,
+      "method": "mean_only",
+      "covariance_relative_error": 0.5581951394422745,
+      "mean_error": 1.5545876097150269
+    },
+    {
+      "celltype": "Pericardium",
+      "repeat": 1,
+      "method": "gaussian_ot",
+      "covariance_relative_error": 0.23450097456574165,
+      "mean_error": 1.7371986554061214
+    },
+    {
+      "celltype": "Pericardium",
+      "repeat": 2,
+      "method": "identity",
+      "covariance_relative_error": 0.6089009918043967,
+      "mean_error": 9.426166227515063
+    },
+    {
+      "celltype": "Pericardium",
+      "repeat": 2,
+      "method": "mean_only",
+      "covariance_relative_error": 0.6089009918043966,
+      "mean_error": 1.2703744774283867
+    },
+    {
+      "celltype": "Pericardium",
+      "repeat": 2,
+      "method": "gaussian_ot",
+      "covariance_relative_error": 0.18749421894681664,
+      "mean_error": 1.6640937108346354
+    },
+    {
+      "celltype": "Pericardium",
+      "repeat": 3,
+      "method": "identity",
+      "covariance_relative_error": 0.6140255895657015,
+      "mean_error": 9.556189782507714
+    },
+    {
+      "celltype": "Pericardium",
+      "repeat": 3,
+      "method": "mean_only",
+      "covariance_relative_error": 0.6140255895657015,
+      "mean_error": 1.0487122310667305
+    },
+    {
+      "celltype": "Pericardium",
+      "repeat": 3,
+      "method": "gaussian_ot",
+      "covariance_relative_error": 0.1809066308061122,
+      "mean_error": 1.0379381783058477
+    },
+    {
+      "celltype": "Pericardium",
+      "repeat": 4,
+      "method": "identity",
+      "covariance_relative_error": 0.6007745020171175,
+      "mean_error": 9.606148855003665
+    },
+    {
+      "celltype": "Pericardium",
+      "repeat": 4,
+      "method": "mean_only",
+      "covariance_relative_error": 0.6007745020171176,
+      "mean_error": 1.484526932184542
+    },
+    {
+      "celltype": "Pericardium",
+      "repeat": 4,
+      "method": "gaussian_ot",
+      "covariance_relative_error": 0.2460619643316173,
+      "mean_error": 1.4460295043303917
+    },
+    {
+      "celltype": "SV-CM",
+      "repeat": 0,
+      "method": "identity",
+      "covariance_relative_error": 0.5587899114662406,
+      "mean_error": 12.106397825104725
+    },
+    {
+      "celltype": "SV-CM",
+      "repeat": 0,
+      "method": "mean_only",
+      "covariance_relative_error": 0.5587899114662406,
+      "mean_error": 1.2387535323203436
+    },
+    {
+      "celltype": "SV-CM",
+      "repeat": 0,
+      "method": "gaussian_ot",
+      "covariance_relative_error": 0.3265261746879778,
+      "mean_error": 1.307702424375436
+    },
+    {
+      "celltype": "SV-CM",
+      "repeat": 1,
+      "method": "identity",
+      "covariance_relative_error": 0.5408604948907272,
+      "mean_error": 12.096273946649628
+    },
+    {
+      "celltype": "SV-CM",
+      "repeat": 1,
+      "method": "mean_only",
+      "covariance_relative_error": 0.5408604948907272,
+      "mean_error": 1.6313335960533555
+    },
+    {
+      "celltype": "SV-CM",
+      "repeat": 1,
+      "method": "gaussian_ot",
+      "covariance_relative_error": 0.4711835954670293,
+      "mean_error": 1.8697147006405848
+    },
+    {
+      "celltype": "SV-CM",
+      "repeat": 2,
+      "method": "identity",
+      "covariance_relative_error": 0.569861651405348,
+      "mean_error": 12.230366928160846
+    },
+    {
+      "celltype": "SV-CM",
+      "repeat": 2,
+      "method": "mean_only",
+      "covariance_relative_error": 0.569861651405348,
+      "mean_error": 1.362155610908151
+    },
+    {
+      "celltype": "SV-CM",
+      "repeat": 2,
+      "method": "gaussian_ot",
+      "covariance_relative_error": 0.29286200492563497,
+      "mean_error": 1.6463087151840274
+    },
+    {
+      "celltype": "SV-CM",
+      "repeat": 3,
+      "method": "identity",
+      "covariance_relative_error": 0.570389022666167,
+      "mean_error": 12.267685722560842
+    },
+    {
+      "celltype": "SV-CM",
+      "repeat": 3,
+      "method": "mean_only",
+      "covariance_relative_error": 0.570389022666167,
+      "mean_error": 1.739897118679649
+    },
+    {
+      "celltype": "SV-CM",
+      "repeat": 3,
+      "method": "gaussian_ot",
+      "covariance_relative_error": 0.3529462310241014,
+      "mean_error": 2.0896468725549706
+    },
+    {
+      "celltype": "SV-CM",
+      "repeat": 4,
+      "method": "identity",
+      "covariance_relative_error": 0.5582303237795839,
+      "mean_error": 12.128733266819179
+    },
+    {
+      "celltype": "SV-CM",
+      "repeat": 4,
+      "method": "mean_only",
+      "covariance_relative_error": 0.5582303237795839,
+      "mean_error": 1.3278202153146414
+    },
+    {
+      "celltype": "SV-CM",
+      "repeat": 4,
+      "method": "gaussian_ot",
+      "covariance_relative_error": 0.5671083651499286,
+      "mean_error": 2.073956536510845
+    },
+    {
+      "celltype": "Surface Ectoderm",
+      "repeat": 0,
+      "method": "identity",
+      "covariance_relative_error": 0.6111043416522506,
+      "mean_error": 6.220551508468706
+    },
+    {
+      "celltype": "Surface Ectoderm",
+      "repeat": 0,
+      "method": "mean_only",
+      "covariance_relative_error": 0.6111043416522506,
+      "mean_error": 1.32269337084556
+    },
+    {
+      "celltype": "Surface Ectoderm",
+      "repeat": 0,
+      "method": "gaussian_ot",
+      "covariance_relative_error": 0.2009212361233234,
+      "mean_error": 1.2764787020757284
+    },
+    {
+      "celltype": "Surface Ectoderm",
+      "repeat": 1,
+      "method": "identity",
+      "covariance_relative_error": 0.6933206263703551,
+      "mean_error": 6.449963677444938
+    },
+    {
+      "celltype": "Surface Ectoderm",
+      "repeat": 1,
+      "method": "mean_only",
+      "covariance_relative_error": 0.6933206263703551,
+      "mean_error": 1.905558784499058
+    },
+    {
+      "celltype": "Surface Ectoderm",
+      "repeat": 1,
+      "method": "gaussian_ot",
+      "covariance_relative_error": 0.2096559955858573,
+      "mean_error": 1.8347197598176355
+    },
+    {
+      "celltype": "Surface Ectoderm",
+      "repeat": 2,
+      "method": "identity",
+      "covariance_relative_error": 0.6165443375493302,
+      "mean_error": 5.954770153299517
+    },
+    {
+      "celltype": "Surface Ectoderm",
+      "repeat": 2,
+      "method": "mean_only",
+      "covariance_relative_error": 0.6165443375493302,
+      "mean_error": 0.9501115206188908
+    },
+    {
+      "celltype": "Surface Ectoderm",
+      "repeat": 2,
+      "method": "gaussian_ot",
+      "covariance_relative_error": 0.21771959403951874,
+      "mean_error": 0.9702734021148919
+    },
+    {
+      "celltype": "Surface Ectoderm",
+      "repeat": 3,
+      "method": "identity",
+      "covariance_relative_error": 0.5981039760102078,
+      "mean_error": 5.820313862225763
+    },
+    {
+      "celltype": "Surface Ectoderm",
+      "repeat": 3,
+      "method": "mean_only",
+      "covariance_relative_error": 0.5981039760102077,
+      "mean_error": 1.7054469940152355
+    },
+    {
+      "celltype": "Surface Ectoderm",
+      "repeat": 3,
+      "method": "gaussian_ot",
+      "covariance_relative_error": 0.19002012337469829,
+      "mean_error": 1.7703593644075204
+    },
+    {
+      "celltype": "Surface Ectoderm",
+      "repeat": 4,
+      "method": "identity",
+      "covariance_relative_error": 0.5700718110748242,
+      "mean_error": 5.531725089116324
+    },
+    {
+      "celltype": "Surface Ectoderm",
+      "repeat": 4,
+      "method": "mean_only",
+      "covariance_relative_error": 0.5700718110748242,
+      "mean_error": 1.8540164961140058
+    },
+    {
+      "celltype": "Surface Ectoderm",
+      "repeat": 4,
+      "method": "gaussian_ot",
+      "covariance_relative_error": 0.2231511580415485,
+      "mean_error": 1.808366428418826
+    },
+    {
+      "celltype": "aSHF",
+      "repeat": 0,
+      "method": "identity",
+      "covariance_relative_error": 0.6361450757990038,
+      "mean_error": 9.019031178301876
+    },
+    {
+      "celltype": "aSHF",
+      "repeat": 0,
+      "method": "mean_only",
+      "covariance_relative_error": 0.6361450757990038,
+      "mean_error": 0.8442834716244052
+    },
+    {
+      "celltype": "aSHF",
+      "repeat": 0,
+      "method": "gaussian_ot",
+      "covariance_relative_error": 0.17317676143968275,
+      "mean_error": 0.868433316551631
+    },
+    {
+      "celltype": "aSHF",
+      "repeat": 1,
+      "method": "identity",
+      "covariance_relative_error": 0.62905417573581,
+      "mean_error": 9.62120322965889
+    },
+    {
+      "celltype": "aSHF",
+      "repeat": 1,
+      "method": "mean_only",
+      "covariance_relative_error": 0.6290541757358099,
+      "mean_error": 2.2800721133215274
+    },
+    {
+      "celltype": "aSHF",
+      "repeat": 1,
+      "method": "gaussian_ot",
+      "covariance_relative_error": 0.17929451279726225,
+      "mean_error": 2.930079675955454
+    },
+    {
+      "celltype": "aSHF",
+      "repeat": 2,
+      "method": "identity",
+      "covariance_relative_error": 0.6467137379149026,
+      "mean_error": 9.199304223018222
+    },
+    {
+      "celltype": "aSHF",
+      "repeat": 2,
+      "method": "mean_only",
+      "covariance_relative_error": 0.6467137379149026,
+      "mean_error": 1.1566192143828111
+    },
+    {
+      "celltype": "aSHF",
+      "repeat": 2,
+      "method": "gaussian_ot",
+      "covariance_relative_error": 0.18226269773973158,
+      "mean_error": 1.230400799052865
+    },
+    {
+      "celltype": "aSHF",
+      "repeat": 3,
+      "method": "identity",
+      "covariance_relative_error": 0.6196279650464815,
+      "mean_error": 9.47115515367997
+    },
+    {
+      "celltype": "aSHF",
+      "repeat": 3,
+      "method": "mean_only",
+      "covariance_relative_error": 0.6196279650464817,
+      "mean_error": 1.2390677025909453
+    },
+    {
+      "celltype": "aSHF",
+      "repeat": 3,
+      "method": "gaussian_ot",
+      "covariance_relative_error": 0.18907584669665473,
+      "mean_error": 1.5323250402328346
+    },
+    {
+      "celltype": "aSHF",
+      "repeat": 4,
+      "method": "identity",
+      "covariance_relative_error": 0.6387925799382933,
+      "mean_error": 9.118590913422727
+    },
+    {
+      "celltype": "aSHF",
+      "repeat": 4,
+      "method": "mean_only",
+      "covariance_relative_error": 0.6387925799382933,
+      "mean_error": 1.1866697208721235
+    },
+    {
+      "celltype": "aSHF",
+      "repeat": 4,
+      "method": "gaussian_ot",
+      "covariance_relative_error": 0.1685071544700128,
+      "mean_error": 1.413757235533175
+    },
+    {
+      "celltype": "pSHF",
+      "repeat": 0,
+      "method": "identity",
+      "covariance_relative_error": 0.47625880922270153,
+      "mean_error": 8.393263194705103
+    },
+    {
+      "celltype": "pSHF",
+      "repeat": 0,
+      "method": "mean_only",
+      "covariance_relative_error": 0.4762588092227016,
+      "mean_error": 0.8621475949070098
+    },
+    {
+      "celltype": "pSHF",
+      "repeat": 0,
+      "method": "gaussian_ot",
+      "covariance_relative_error": 0.15778709972272295,
+      "mean_error": 0.7852386395816777
+    },
+    {
+      "celltype": "pSHF",
+      "repeat": 1,
+      "method": "identity",
+      "covariance_relative_error": 0.47030740736221793,
+      "mean_error": 8.559457264131376
+    },
+    {
+      "celltype": "pSHF",
+      "repeat": 1,
+      "method": "mean_only",
+      "covariance_relative_error": 0.47030740736221793,
+      "mean_error": 0.9623975692645526
+    },
+    {
+      "celltype": "pSHF",
+      "repeat": 1,
+      "method": "gaussian_ot",
+      "covariance_relative_error": 0.15185484560564272,
+      "mean_error": 0.9837185641848869
+    },
+    {
+      "celltype": "pSHF",
+      "repeat": 2,
+      "method": "identity",
+      "covariance_relative_error": 0.47033549307740946,
+      "mean_error": 8.242041231938911
+    },
+    {
+      "celltype": "pSHF",
+      "repeat": 2,
+      "method": "mean_only",
+      "covariance_relative_error": 0.47033549307740946,
+      "mean_error": 0.7702222235913975
+    },
+    {
+      "celltype": "pSHF",
+      "repeat": 2,
+      "method": "gaussian_ot",
+      "covariance_relative_error": 0.17347180300238688,
+      "mean_error": 0.7548186393379774
+    },
+    {
+      "celltype": "pSHF",
+      "repeat": 3,
+      "method": "identity",
+      "covariance_relative_error": 0.4535311341656631,
+      "mean_error": 8.339635745600381
+    },
+    {
+      "celltype": "pSHF",
+      "repeat": 3,
+      "method": "mean_only",
+      "covariance_relative_error": 0.4535311341656631,
+      "mean_error": 0.5793370355125833
+    },
+    {
+      "celltype": "pSHF",
+      "repeat": 3,
+      "method": "gaussian_ot",
+      "covariance_relative_error": 0.15657730978856776,
+      "mean_error": 0.5790929956922815
+    },
+    {
+      "celltype": "pSHF",
+      "repeat": 4,
+      "method": "identity",
+      "covariance_relative_error": 0.4667044896684639,
+      "mean_error": 8.314428403625625
+    },
+    {
+      "celltype": "pSHF",
+      "repeat": 4,
+      "method": "mean_only",
+      "covariance_relative_error": 0.466704489668464,
+      "mean_error": 0.8841114457364989
+    },
+    {
+      "celltype": "pSHF",
+      "repeat": 4,
+      "method": "gaussian_ot",
+      "covariance_relative_error": 0.15052449395458234,
+      "mean_error": 0.842674079112726
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "stage": "E10.5",
+  "seed": 20261115,
+  "round": 2,
+  "selection": "Two ablations fixed before round-2 scoring; informed by round-1 validation feedback. Not an independent test.",
+  "models": {
+    "ridge_quarter": {
+      "lambda": 0.25,
+      "rank": null,
+      "architecture": "Type-mean ridge shift alpha=3 lambda=0.25; fixed E9.5 composition"
+    },
+    "pca20_half": {
+      "lambda": 0.5,
+      "rank": 20,
+      "architecture": "Training-PCA rank20 type-mean ridge shift alpha=1 lambda=0.5; fixed E9.5 composition"
+    }
+  },
+  "pca": {
+    "n_cells_per_stage": 1500,
+    "n_genes": 32285,
+    "center": true,
+    "scale_genes": false,
+    "svd_solver": "randomized",
+    "seed": 20261115
+  },
+  "loss": "||delta-v||^2 + alpha*||v||^2; v restricted to PCA span for pca20_half",
+  "files": {
+    "ridge_quarter": {
+      "path": "analysis/results/update_round2/ridge_quarter_E10.5.h5ad",
+      "sha256": "f4c367749280aee78cfd81623d07f70cfd96f118d8d250100e16581d2743a251",
+      "bytes": 64152035
+    },
+    "pca20_half": {
+      "path": "analysis/results/update_round2/pca20_half_E10.5.h5ad",
+      "sha256": "32fd446723651224ef1cd7bd69504a30993d98fe73e866c527d38c6e86cdbfde",
+      "bytes": 66393661
+    }
+  },
+  "diagnostics": {
+    "ridge_quarter": {
+      "zero_fraction": 0.7313543905838624,
+      "negative_clipping_fraction": 0.14814485054979093,
+      "mean_absolute_change_from_base": 0.0018595661967992783,
+      "new_positive_fraction_of_original_zeros": 0.16615319114417745,
+      "log_scale_sum_ratio_to_base": 1.0049110651016235
+    },
+    "pca20_half": {
+      "zero_fraction": 0.7185553662691653,
+      "negative_clipping_fraction": 0.16141650921480563,
+      "mean_absolute_change_from_base": 0.003123820060864091,
+      "new_positive_fraction_of_original_zeros": 0.18074775707644572,
+      "log_scale_sum_ratio_to_base": 1.0075517892837524
+    }
+  },
+  "explained_variance_ratio_sum": 0.18730497360229492,
+  "type_delta_projection_retained_energy": {
+    "AVC-CM": 0.45935173829427217,
+    "BEC": null,
+    "Blood": 0.4632960718029468,
+    "Endocardium": null,
+    "Epithelium": null,
+    "Foregut": 0.36556948648477616,
+    "Hepatocyte": null,
+    "IFT-CM": 0.6949825885125082,
+    "NCC": 0.29757565655059826,
+    "NCC-derived": null,
+    "OFT/RV-CM": 0.6421532456255672,
+    "Pericardium": 0.6961745736148536,
+    "Proepicardium": null,
+    "ST": null,
+    "SV-CM": 0.7597025248559252,
+    "Surface Ectoderm": 0.5696097177198892,
+    "V-CM": null,
+    "aPHM": null,
+    "aSHF": 0.6705177531322217,
+    "pPHM": null,
+    "pSHF": 0.701443878484139
+  },
+  "versions": {
+    "anndata": "0.13.4",
+    "numpy": "2.4.6",
+    "scipy": "1.18.0",
+    "scikit-learn": "1.9.0"
+  },
+  "training_input_sha256": {
+    "E8.5": "8eab2d0ccaa89f92861b09816b76b6a731b8ed6b5995e4af196d9ed8ff76e504",
+    "E9.5": "0296e0043842f944a663f3c11ac1542d1bbee733c1cd657bd56f75af65958361"
+  },
+  "generation_script_sha256": "15a5b4111b4e60d8b5f4f25c81a1cbc06705437ab939e7d925b8ce03c2d19345",
+  "fixed_baseline_prediction_sha256": "5d509d7d2b281207931e2314a905d41f02fc750173dbf250fd7e7913e04b4e4d",
+  "method_provenance": "Extends the proposal and official per-type pseudobulk_shift with shrinkage and PCA projection; no novelty claim. Only released T1 measurements are used."
+}

@@ -1,0 +1,18 @@
+{
+  "task": "T1",
+  "phase": "p2",
+  "split": "val",
+  "model": "Course T1 pca20_half seed20261115",
+  "status": "scored",
+  "scored_at": "2026-11-15T13:16:27+00:00",
+  "filename": "pca20_half_E10.5.h5ad",
+  "bytes": 66393661,
+  "sha256": "32fd446723651224ef1cd7bd69504a30993d98fe73e866c527d38c6e86cdbfde",
+  "headline": 46.9898,
+  "metrics": {
+    "de_score": 40.5015,
+    "de_direction": 53.3095,
+    "mmd_u": 49.8371,
+    "variogram": 42.9298
+  }
+}

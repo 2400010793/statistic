@@ -1,0 +1,16 @@
+{
+  "captured_at_utc": "2026-11-17T12:42:49.544782+00:00",
+  "python": "3.14.6",
+  "packages": {
+    "numpy": "2.4.6",
+    "scipy": "1.18.0",
+    "scikit-learn": "1.9.0",
+    "anndata": "0.13.4",
+    "h5py": "3.16.0",
+    "joblib": "1.5.3",
+    "pandas": "3.0.3",
+    "matplotlib": "3.11.0",
+    "requests": "2.34.2"
+  },
+  "note": "Current environment only; not a complete lockfile or a past-run attestation."
+}

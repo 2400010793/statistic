@@ -1,0 +1,18 @@
+{
+  "task": "T1",
+  "phase": "p2",
+  "split": "val",
+  "model": "Course T1 gaussian_fixed_source seed20261116",
+  "status": "scored",
+  "scored_at": "2026-11-16T07:26:42+00:00",
+  "filename": "gaussian_fixed_source_E10.5.h5ad",
+  "bytes": 37271496,
+  "sha256": "c6c665a3ba03026b218c5842acae78f82ecb066c684ab966f4edecafba1d01c1",
+  "headline": 49.8177,
+  "metrics": {
+    "de_score": 43.2941,
+    "de_direction": 53.2951,
+    "mmd_u": 51.8584,
+    "variogram": 50.5645
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "scope": "Set future target equal to original source coordinates while keeping anchors frozen. This is a mechanism identity check, not a biological validation or a rerun of the old neural donor-selection process.",
+  "results": {
+    "legacy_neural_anchor": {
+      "max_absolute_difference_from_source": 5.141360282897949,
+      "mean_L2_difference_from_source_shared": 39.07781219482422,
+      "zero_support_disagreements_from_source": 2545624,
+      "mean_target_residual_shared": 0.77812260519107,
+      "bitwise_identity_to_source": false
+    },
+    "raw_E9_source": {
+      "max_absolute_difference_from_source": 0.0,
+      "mean_L2_difference_from_source_shared": 0.0,
+      "zero_support_disagreements_from_source": 0,
+      "mean_target_residual_shared": 0.0,
+      "bitwise_identity_to_source": true
+    }
+  },
+  "script_sha256": "2f43e035590ca41093c3f40777f8a19a0e141d23338baff754209a76e5d76fcf"
+}

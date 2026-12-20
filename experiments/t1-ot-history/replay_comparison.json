@@ -1,0 +1,107 @@
+{
+  "check": "Numeric comparison of isolated local replay against archived P2 predictions; no competition evaluation. X is log1p(CP10K).",
+  "raw": {
+    "data/raw/T1/E8.5_RNA.h5ad": "8eab2d0ccaa89f92861b09816b76b6a731b8ed6b5995e4af196d9ed8ff76e504",
+    "data/raw/T1/E9.5_RNA.h5ad": "0296e0043842f944a663f3c11ac1542d1bbee733c1cd657bd56f75af65958361",
+    "panels/T1__val.genes.txt": "2aeae4cd284933956242bbc9c5ab4f565c1d2acc7cc3fd3037977e4bce8be4bf"
+  },
+  "scripts": {
+    "analysis/scripts/fit_decoder_t1.py": "f32636a77806eaede72ac4689546f70716d1c924eb0b8413b361fca510bc8e88",
+    "analysis/scripts/fit_initial_t1.py": "6b2589355dd05b293bdf256e76b85d9b967b106e71bafd235abf13064ed4a608",
+    "analysis/scripts/fit_neural_transport_t1.py": "0c3715836733b8d0184ebb8ea1fe10003a5a4423c2680b9df997f246b23799be",
+    "analysis/scripts/fit_updated_t1.py": "15a5b4111b4e60d8b5f4f25c81a1cbc06705437ab939e7d925b8ce03c2d19345"
+  },
+  "outputs": {
+    "analysis/results/architecture_round4/neural_ot_E10.5.h5ad": {
+      "archived_sha256": "a24520a91bbc601ed9601bf0f6d8f8e140c76eb2165ed177ce116f04b22642bb",
+      "replayed_sha256": "a24520a91bbc601ed9601bf0f6d8f8e140c76eb2165ed177ce116f04b22642bb",
+      "shape": [
+        2000,
+        32285
+      ],
+      "axes_identical": true,
+      "support_mismatch": 0,
+      "num_nonidentical": 0,
+      "max_absolute_error": 0.0,
+      "rmse": 0.0
+    },
+    "analysis/results/architecture_round4/neural_ot_growth_E10.5.h5ad": {
+      "archived_sha256": "0636d0b8850b74b360465e6c8869675e9c26d1d3fbe2e9976c691d4f9c14bd5b",
+      "replayed_sha256": "0636d0b8850b74b360465e6c8869675e9c26d1d3fbe2e9976c691d4f9c14bd5b",
+      "shape": [
+        2000,
+        32285
+      ],
+      "axes_identical": true,
+      "support_mismatch": 0,
+      "num_nonidentical": 0,
+      "max_absolute_error": 0.0,
+      "rmse": 0.0
+    },
+    "analysis/results/decoder_round6/neural_ot_decode_E10.5.h5ad": {
+      "archived_sha256": "ebce2f71765a3f01479436a00ada57554992bf689ed8f6771bb3db06035149a5",
+      "replayed_sha256": "ebce2f71765a3f01479436a00ada57554992bf689ed8f6771bb3db06035149a5",
+      "shape": [
+        2000,
+        32285
+      ],
+      "axes_identical": true,
+      "support_mismatch": 0,
+      "num_nonidentical": 0,
+      "max_absolute_error": 0.0,
+      "rmse": 0.0
+    },
+    "analysis/results/initial_model/copy_last_E10.5.h5ad": {
+      "archived_sha256": "5d509d7d2b281207931e2314a905d41f02fc750173dbf250fd7e7913e04b4e4d",
+      "replayed_sha256": "5d509d7d2b281207931e2314a905d41f02fc750173dbf250fd7e7913e04b4e4d",
+      "shape": [
+        2000,
+        32285
+      ],
+      "axes_identical": true,
+      "support_mismatch": 0,
+      "num_nonidentical": 0,
+      "max_absolute_error": 0.0,
+      "rmse": 0.0
+    },
+    "analysis/results/initial_model/ridge_type_shift_E10.5.h5ad": {
+      "archived_sha256": "d4aefd4f4aab81bb4ec97465f987f8fa9551978d2b4e700dfc5a6c935f438f51",
+      "replayed_sha256": "d4aefd4f4aab81bb4ec97465f987f8fa9551978d2b4e700dfc5a6c935f438f51",
+      "shape": [
+        2000,
+        32285
+      ],
+      "axes_identical": true,
+      "support_mismatch": 0,
+      "num_nonidentical": 0,
+      "max_absolute_error": 0.0,
+      "rmse": 0.0
+    },
+    "analysis/results/update_round2/pca20_half_E10.5.h5ad": {
+      "archived_sha256": "32fd446723651224ef1cd7bd69504a30993d98fe73e866c527d38c6e86cdbfde",
+      "replayed_sha256": "32fd446723651224ef1cd7bd69504a30993d98fe73e866c527d38c6e86cdbfde",
+      "shape": [
+        2000,
+        32285
+      ],
+      "axes_identical": true,
+      "support_mismatch": 0,
+      "num_nonidentical": 0,
+      "max_absolute_error": 0.0,
+      "rmse": 0.0
+    },
+    "analysis/results/update_round2/ridge_quarter_E10.5.h5ad": {
+      "archived_sha256": "f4c367749280aee78cfd81623d07f70cfd96f118d8d250100e16581d2743a251",
+      "replayed_sha256": "f4c367749280aee78cfd81623d07f70cfd96f118d8d250100e16581d2743a251",
+      "shape": [
+        2000,
+        32285
+      ],
+      "axes_identical": true,
+      "support_mismatch": 0,
+      "num_nonidentical": 0,
+      "max_absolute_error": 0.0,
+      "rmse": 0.0
+    }
+  }
+}

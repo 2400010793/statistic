@@ -1,0 +1,199 @@
+{
+  "architecture": "Start frozen scored-best neural_population_direction. Preserve its successful global historical coordinate. Estimate unwanted mean displacement in its49D orthogonal complement, shrink its norm by projected sampling-noise energy, correct half along one direction. Freeze48 remaining coordinates and the original global coordinate, preserve positive support and10000 normalization.",
+  "horizon": 0.5,
+  "missing_fraction": 0.5,
+  "source_sample": "Exactly same2000 output cells including duplicates,1883 unique sources; no seed selection.",
+  "limits": [
+    "Two timepoints do not verify future continuation.",
+    "Historical whole-population statistics mix composition, expression and batch.",
+    "Noise estimate is approximate, duplicate source rows are not independent; source-half sensitivity is reported.",
+    "Reused historical folds are exploratory, not independent future replicates."
+  ],
+  "candidate_gate": "All historical, null and source-sensitivity gates passed. Future source-half correction cosine>=.8 and length ratio [.5,1.5]; coordinate error<1e-5; accepted optimizations>=95%; finite nonnegative normalized matrix and panel order.",
+  "official_activity": "One authorized scoring submission plus format and status queries.",
+  "models": {
+    "neural_orthogonal_mean_debias": {
+      "architecture": "Start frozen scored-best neural_population_direction. Preserve its successful global historical coordinate. Estimate unwanted mean displacement in its49D orthogonal complement, shrink its norm by projected sampling-noise energy, correct half along one direction. Freeze48 remaining coordinates and the original global coordinate, preserve positive support and10000 normalization."
+    }
+  },
+  "files": {
+    "neural_orthogonal_mean_debias": {
+      "path": "analysis/results/residual_population_round47/neural_orthogonal_mean_debias_E10.5.h5ad",
+      "bytes": 45912730,
+      "sha256": "66d0569e637dddf2150ada1c36aac5e2a667349c354a17f82da553926addc0da"
+    }
+  },
+  "diagnostics": {
+    "shape": [
+      2000,
+      32285
+    ],
+    "unique_optimized": 1883,
+    "accepted": 1883,
+    "converged": 1883,
+    "protected_dimensions": 49,
+    "max_preserved_coordinate_error": 1.7631650760067952e-07,
+    "original_global_axis_error": 1.307153753742397e-07,
+    "history_projection_norm": 1.3686919721694676e-14,
+    "raw_residual_length": 0.8158593018661414,
+    "shrunk_residual_length": 0.7901010706697297,
+    "weight": 0.9684280964407783,
+    "noise_energy": 0.021015092521211136,
+    "target_axis_shift": 0.39505053533486484,
+    "actual_axis_shift": 0.2857384932643972,
+    "mean_drift_norm_before": 0.8158593018661443,
+    "mean_drift_norm_after": 0.5301208086017468,
+    "mean_cell_change_norm": 0.549598289358969,
+    "changed_rows": 2000,
+    "row_sum_range": [
+      9999.999681354335,
+      10000.00059932481
+    ],
+    "source_cluster_half_sensitivity": [
+      {
+        "rep": 0,
+        "rows": 1002,
+        "unique": 941,
+        "cosine": 0.987255310424827,
+        "length_ratio": 1.0065603226380586,
+        "passed": true
+      },
+      {
+        "rep": 1,
+        "rows": 997,
+        "unique": 941,
+        "cosine": 0.9939430187889989,
+        "length_ratio": 1.0378484658101172,
+        "passed": true
+      },
+      {
+        "rep": 2,
+        "rows": 994,
+        "unique": 941,
+        "cosine": 0.9915041346244956,
+        "length_ratio": 1.0451743474476214,
+        "passed": true
+      }
+    ]
+  },
+  "by_type": [
+    {
+      "type": "AVC-CM",
+      "n_output": 44,
+      "mean_cell_change_norm": 0.5742710684509967
+    },
+    {
+      "type": "BEC",
+      "n_output": 36,
+      "mean_cell_change_norm": 0.5571012743697689
+    },
+    {
+      "type": "Blood",
+      "n_output": 36,
+      "mean_cell_change_norm": 0.6031838868610212
+    },
+    {
+      "type": "Endocardium",
+      "n_output": 167,
+      "mean_cell_change_norm": 0.552362620768235
+    },
+    {
+      "type": "Epithelium",
+      "n_output": 30,
+      "mean_cell_change_norm": 0.5410007071561294
+    },
+    {
+      "type": "Foregut",
+      "n_output": 81,
+      "mean_cell_change_norm": 0.5368114878769826
+    },
+    {
+      "type": "Hepatocyte",
+      "n_output": 131,
+      "mean_cell_change_norm": 0.5516515634391632
+    },
+    {
+      "type": "IFT-CM",
+      "n_output": 100,
+      "mean_cell_change_norm": 0.5879816940958916
+    },
+    {
+      "type": "NCC",
+      "n_output": 11,
+      "mean_cell_change_norm": 0.5464492893746958
+    },
+    {
+      "type": "NCC-derived",
+      "n_output": 76,
+      "mean_cell_change_norm": 0.5503331931383336
+    },
+    {
+      "type": "OFT/RV-CM",
+      "n_output": 208,
+      "mean_cell_change_norm": 0.5808533871153069
+    },
+    {
+      "type": "Pericardium",
+      "n_output": 92,
+      "mean_cell_change_norm": 0.5310455231749397
+    },
+    {
+      "type": "Proepicardium",
+      "n_output": 84,
+      "mean_cell_change_norm": 0.5344067226194423
+    },
+    {
+      "type": "ST",
+      "n_output": 112,
+      "mean_cell_change_norm": 0.5260766044913882
+    },
+    {
+      "type": "SV-CM",
+      "n_output": 152,
+      "mean_cell_change_norm": 0.5281862065248192
+    },
+    {
+      "type": "Surface Ectoderm",
+      "n_output": 74,
+      "mean_cell_change_norm": 0.540243566873746
+    },
+    {
+      "type": "V-CM",
+      "n_output": 128,
+      "mean_cell_change_norm": 0.5705166261973573
+    },
+    {
+      "type": "aPHM",
+      "n_output": 32,
+      "mean_cell_change_norm": 0.5411629114387357
+    },
+    {
+      "type": "aSHF",
+      "n_output": 120,
+      "mean_cell_change_norm": 0.5328689515498359
+    },
+    {
+      "type": "pPHM",
+      "n_output": 160,
+      "mean_cell_change_norm": 0.534930611626882
+    },
+    {
+      "type": "pSHF",
+      "n_output": 126,
+      "mean_cell_change_norm": 0.5371270607766451
+    }
+  ],
+  "script_sha256": "088595aaacb42393d285e090c0a590585d0f24207478a463eb9693a5085ec3c4",
+  "input_sha256": {
+    "analysis/results/population_direction_round40/neural_population_direction_E10.5.h5ad": "832c166cd3b32f4279ea72e55f473f5bd68cbaa8487a662909ee7efabc996902",
+    "analysis/results/population_direction_round40/candidate_axis.joblib": "7dfbeb29adf6ea647a1f813f3d39e3d4dfef35705a0836cb462febb408719786",
+    "analysis/results/population_direction_round40/forecast_parameters.npz": "7c9865bd8dfd574acfdcab543e50ab25814cd95fd981c0cd0d1591c3bec47e24",
+    "analysis/scripts/residual_population_core.py": "a9b631557abd31f0f15af1d412ba10d64980c54a3a3cd2520ebebf23e8c7b127",
+    "analysis/scripts/protected_residual_decoder.py": "3e4e682f496ff1c435530a64e49a9707d82cd4482cf49dd9c5d59f4257a27752",
+    "data/raw/T1/E8.5_RNA.h5ad": "8eab2d0ccaa89f92861b09816b76b6a731b8ed6b5995e4af196d9ed8ff76e504",
+    "data/raw/T1/E9.5_RNA.h5ad": "0296e0043842f944a663f3c11ac1542d1bbee733c1cd657bd56f75af65958361"
+  },
+  "official_evaluation": "scored_once",
+  "official_submission_id": "[submission-id-removed]",
+  "official_score_file": "score_[submission-id-removed].json"
+}

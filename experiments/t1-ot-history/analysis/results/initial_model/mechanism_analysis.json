@@ -1,0 +1,58 @@
+{
+  "scope": "Post-hoc diagnostics of the two submitted predictions; no E10.5 measured data. Changes relative to baseline are NOT target errors.",
+  "weighted_score_contributions": {
+    "de_score": 0.6199750000000002,
+    "de_direction": 0.5013500000000004,
+    "mmd_u": 0.43655999999999934,
+    "variogram": -1.16674
+  },
+  "baseline_zero_fraction": 0.8770843890351556,
+  "prediction_zero_fraction": 0.7313589282948738,
+  "zero_to_positive_fraction_of_all_entries": 0.14573037014093232,
+  "zero_to_positive_fraction_of_original_zeros": 0.16615319114417745,
+  "new_positive_value_quantiles": {
+    "median": 0.0017550773918628693,
+    "p90": 0.021909154951572418,
+    "p99": 0.08595217019319534
+  },
+  "mean_sum_log_expression": {
+    "base": 3883.120849609375,
+    "before_clip": 3872.91259765625,
+    "after_clip": 3921.282958984375
+  },
+  "clipping_mean_sum_correction": 48.370601654052734,
+  "covariance_relative_frobenius_changes": {
+    "before_clip": {
+      "total": 0.131830769429781,
+      "within_type": 1.9085768895333696e-08,
+      "between_type": 0.14579569003385176
+    },
+    "after_clip": {
+      "total": 0.10663013328544814,
+      "within_type": 0.06376554167242679,
+      "between_type": 0.12126259148291318
+    }
+  },
+  "covariance_features": "Top 200 genes by variance in baseline prediction; population covariance; fixed sampled cell labels.",
+  "gene_pair_profile_squared_change_from_baseline": {
+    "before_clip": 0.001229922054335475,
+    "after_clip": 0.0004519217472989112
+  },
+  "gene_pair_profile_note": "Mean sqrt absolute gene-pair differences; 20,000 draws, excluding identical genes; all 2000 generated cells. Not the official target-based variogram score.",
+  "unresolved": [
+    "Cannot localize E10.5 errors to cell types or genes without target access or returned stratified metrics.",
+    "Cannot attribute official variogram decline solely to clipping.",
+    "Single seed does not establish robustness."
+  ],
+  "official_reference": {
+    "floor_skill": 50,
+    "source": "https://virtualembryo.ai/challenge/baselines",
+    "baseline_distinction": "Our copy_last is 2000-cell stratified bootstrap, not the exact reference-stage cell set used for official calibration. The cause of the score gap has not been isolated.",
+    "relation_to_existing_method": "Initial model is a ridge-shrunk variant of official per-type pseudobulk_shift. No claim of a new algorithm."
+  },
+  "next_experiments": [
+    "Paired repeats of baseline and shrinkage with the same new seeds, reporting all results.",
+    "Small prespecified shrinkage sensitivity comparison; choose settings before receiving scores.",
+    "Measure distribution and zero-preservation effects of PCA and clipping separately; never submit negative expression."
+  ]
+}
