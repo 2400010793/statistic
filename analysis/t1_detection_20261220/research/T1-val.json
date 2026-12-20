@@ -1,0 +1,39 @@
+{
+  "key": "T1:val",
+  "label": "T1 · validation (E10.5)",
+  "task": "T1",
+  "setting": null,
+  "split": "val",
+  "target_ko": null,
+  "public": true,
+  "n_genes": 32285,
+  "genes_file": "T1__val.genes.txt",
+  "genes_sha256": "807549e15be01989",
+  "needs_coords": false,
+  "obs_required": [],
+  "obsm_required": [],
+  "min_cells": 1000,
+  "max_cells": 5118,
+  "truth_cells": 1249,
+  "ref_cells": 1706,
+  "floor_model": "copy_last",
+  "anchors": {
+    "de_score": {
+      "floor": 0.0,
+      "ceiling": 0.8464
+    },
+    "de_direction": {
+      "floor": 0.0,
+      "ceiling": 0.7901
+    },
+    "mmd_u": {
+      "floor": 0.08359,
+      "ceiling": 0.00406
+    },
+    "variogram": {
+      "floor": 0.005219,
+      "ceiling": 0.000158
+    }
+  }
+}
+

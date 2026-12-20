@@ -1,0 +1,8 @@
+{
+  "early.npz": "adc21a4f36a60e00baed3126667aec97eaeb226aff292d82bb3bffa5c22ff89a",
+  "design.json": "f0948be3320e6da5f702f388224ae0922ad904bfb8d09813b09858bcab4573e7",
+  "protocol.md": "638b8e9d59607c1c9f02dfccd0beac672bb84a974df0375816f519abe8fc934c",
+  "fit.py": "d5096e1f2645eb3c2ece13ba36b94bf965dd54a4cb9fd9649f40f4d710632fc0",
+  "common.py": "60c95eef99bbb51044f5ae5f109e6c1564c4e929ace0add1d7cf08063511a4ee",
+  "raw_data.sha256": "6b291a086fe13d11e88b9b6ec6270fe76eb13d6782397d401eb991db48fe17ff"
+}

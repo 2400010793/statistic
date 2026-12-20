@@ -1,0 +1,13 @@
+*.npz
+*.h5ad
+*.log
+/main*.csv
+/disjoint*.csv
+/extra_*.csv
+/*_receipt.json
+/verified/
+/local_run/
+
+/rebuilt/
+/*.csv
+!/previous_raw.csv
