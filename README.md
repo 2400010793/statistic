@@ -4,6 +4,8 @@
 
 ## NeurIPS 2026 Virtual Embryo Challenge
 
+**外部两天回测**　[GSE193346 四期表达矩阵、复现指南和结果](experiments/t1-gse193346/README.md) · [直接查看数据](experiments/t1-gse193346/input/C57BL6)。使用小鼠心脏 E14.5、E15.5、E16.5 预测 E18.5，独立于竞赛提交。
+
 **12 月 22 日汇报准备**　[十分钟研究主线和插图](docs/t1-team/research-20261215.md) · [全部证据](docs/t1-team/evidence.md) · [组员复核指引](docs/t1-team/README.md)
 
 本轮聚焦一个问题。给定同样的 2,000 个名额，怎样兼顾未来的群构成、群内均值和基因协方差？[发育阶段分类与迁移](analysis/t1_clock_transfer_20261215/README.md)发现能分清过去两天的分数难以迁移。[配对选样与表达修正](analysis/t1_joint_20261215/README.md)显示，改选次数相同、早期增长得分相近时，按频率和方差分配使群内误差在五套划分都低于随机改选。直接对比只用群频率的版本，原判据未通过。所有新结论都属于 E10.5 回顾，不能换算成 E12.5 分数。

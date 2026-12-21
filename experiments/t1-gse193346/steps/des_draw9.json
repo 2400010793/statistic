@@ -1,0 +1,134 @@
+{
+  "once": {
+    "up": 7,
+    "down": 1,
+    "hits": [
+      "Crip1"
+    ],
+    "up_top9": [
+      "Xist",
+      "Mt1",
+      "Ckm",
+      "mt-Co2",
+      "Cox7a1",
+      "Cox8b",
+      "Crip1",
+      "mt-Nd3",
+      "mt-Nd1"
+    ],
+    "overlap": 0.125,
+    "null": 0.0,
+    "des_raw": 0.125,
+    "des_skill": 100.0,
+    "total": 63.59523365158273
+  },
+  "avg": {
+    "up": 7,
+    "down": 1,
+    "hits": [],
+    "up_top9": [
+      "Xist",
+      "Mt1",
+      "Ckm",
+      "mt-Co2",
+      "Cox7a1",
+      "Cox8b",
+      "mt-Nd3",
+      "Crip1",
+      "mt-Nd1"
+    ],
+    "overlap": 0.0,
+    "null": 0.0,
+    "des_raw": 0.0,
+    "des_skill": 50.0,
+    "total": 51.07354033060479
+  },
+  "decay": {
+    "up": 7,
+    "down": 1,
+    "hits": [],
+    "up_top9": [
+      "Xist",
+      "Mt1",
+      "Ckm",
+      "Cox7a1",
+      "mt-Co2",
+      "Cox8b",
+      "mt-Nd3",
+      "mt-Nd1",
+      "Crip1"
+    ],
+    "overlap": 0.0,
+    "null": 0.0,
+    "des_raw": 0.0,
+    "des_skill": 50.0,
+    "total": 51.50866937514681
+  },
+  "twice": {
+    "up": 7,
+    "down": 1,
+    "hits": [
+      "Crip1"
+    ],
+    "up_top9": [
+      "Xist",
+      "Mt1",
+      "Ckm",
+      "mt-Co2",
+      "Cox7a1",
+      "Crip1",
+      "mt-Nd3",
+      "mt-Nd1",
+      "Cox8b"
+    ],
+    "overlap": 0.125,
+    "null": 0.0,
+    "des_raw": 0.125,
+    "des_skill": 100.0,
+    "total": 64.53514126302552
+  },
+  "ceiling": {
+    "up": 7,
+    "down": 1,
+    "hits": [
+      "Ifitm3"
+    ],
+    "up_top9": [
+      "Ifitm3",
+      "Fabp5",
+      "Tagln2",
+      "Col4a1",
+      "Postn",
+      "Lgals1",
+      "Sparc",
+      "Igfbp7",
+      "Gm47283"
+    ],
+    "overlap": 0.125,
+    "null": 0.0,
+    "des_raw": 0.125,
+    "des_skill": 100.0,
+    "total": 100.0
+  },
+  "observed_up": [
+    "Gm47283",
+    "Lpl",
+    "Ckmt2",
+    "Nppb",
+    "Crip2",
+    "Ifitm3",
+    "Crip1"
+  ],
+  "observed_down": [
+    "Hmgb2"
+  ],
+  "hit_rank_from_top": {
+    "Crip1": {
+      "once": 7,
+      "avg": 8,
+      "decay": 9,
+      "twice": 6,
+      "ceiling": 13
+    }
+  }
+}

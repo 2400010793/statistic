@@ -1,0 +1,6 @@
+/replay/
+**/ranges/
+**/frozen/
+**/C57BL6_metadata.csv.gz
+/steps/input/
+/E18_external/input/
