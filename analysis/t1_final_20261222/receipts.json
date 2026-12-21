@@ -1,0 +1,54 @@
+{
+  "names": [
+    "de_score",
+    "de_direction",
+    "mmd_u",
+    "variogram"
+  ],
+  "weights": [
+    0.25,
+    0.25,
+    0.3,
+    0.2
+  ],
+  "official": [
+    {
+      "name": "copylast",
+      "sha256": "ee5617d8315b5254534d9d642bda86ef521a71aa142ec928aa4f4b6fba2dde21",
+      "date": "2026-11-26T11:44:54+00:00",
+      "values": [
+        66.9027,
+        76.6463,
+        64.8659,
+        67.1513
+      ],
+      "total": 68.7773
+    },
+    {
+      "name": "damped_group",
+      "sha256": "45eb60e67381f57b61fbef010f8a9d1da1b8989c3434c8ad8759683a892e7121",
+      "date": "2026-11-26T11:36:58+00:00",
+      "values": [
+        67.1123,
+        77.0816,
+        66.2864,
+        67.9291
+      ],
+      "total": 69.5202
+    }
+  ],
+  "contribution": [
+    0.05240000000000222,
+    0.1088249999999995,
+    0.4261500000000012,
+    0.15555999999999984
+  ],
+  "difference": 0.7429,
+  "changed": 1481,
+  "support_differences": 0,
+  "average_detection": 2932.372,
+  "sd_detection": 1256.8973966143776,
+  "mean_after20_expected": 2345.8976,
+  "midpoint": 2639.1348,
+  "source": "Archived team receipts and SHA-256 matched frozen predictions. No hidden truth. Midpoint compares absolute errors of two mean predictions only."
+}

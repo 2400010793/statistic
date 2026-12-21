@@ -4,6 +4,10 @@
 
 ## NeurIPS 2026 Virtual Embryo Challenge
 
+**12 月 22 日期末汇报**　[汇报入口](docs/t1-team/final-20261222/README.md) · [预览 PDF](docs/t1-team/final-20261222/T1-final.pdf) · [PPT](docs/t1-team/final-20261222/T1-final.pptx) · [讲稿和答疑](docs/t1-team/final-20261222/talk.md) · [各页数据与复算](analysis/t1_final_20261222/README.md)
+
+正式 12 群模型在 E12.5 上从 68.7773 提高到 69.5202。24 群是后续的本地研究方案。汇报用第 7 行演示 24 群算法，并在附录用正式版第 38 行复核。运行 `python3 -B analysis/t1_final_20261222/verify.py` 可离线核对成绩与实验表。
+
 **12 月 22 日汇报准备**　[十分钟研究主线和插图](docs/t1-team/research-20261215.md) · [全部证据](docs/t1-team/evidence.md) · [组员复核指引](docs/t1-team/README.md)
 
 本轮聚焦一个问题。给定同样的 2,000 个名额，怎样兼顾未来的群构成、群内均值和基因协方差？[发育阶段分类与迁移](analysis/t1_clock_transfer_20261215/README.md)发现能分清过去两天的分数难以迁移。[配对选样与表达修正](analysis/t1_joint_20261215/README.md)显示，改选次数相同、早期增长得分相近时，按频率和方差分配使群内误差在五套划分都低于随机改选。直接对比只用群频率的版本，原判据未通过。所有新结论都属于 E10.5 回顾，不能换算成 E12.5 分数。
