@@ -1,0 +1,5 @@
+private/
+*.npz
+*.npy
+.venv/
+.ruff_cache/
