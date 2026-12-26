@@ -1,13 +1,15 @@
 # 统计学习 · Virtual Embryo T1 课程材料
 
-重看班级汇报，请打开 [42 页展示稿](03-final/T1-class-42.pptx) 和 [逐页备注](03-final/T1-class-42-notes.md)。想看我们如何抽出 2,000 个细胞、怎样修正表达值，可以直接读 [第 29–36 页补充讲稿](03-final/part-06.md)。
+**课堂实际使用的是 [42 页展示稿](03-final/T1-class-42.pptx)**，原文件名为 `统计学习期末汇报班级展示版(1).pptx`。
+
+[逐页备注](03-final/T1-class-42-notes.md)与这份展示稿一一对应。想看我们如何抽出 2,000 个细胞、怎样修正表达值，可以直接读 [第 29–36 页补充讲稿](03-final/part-06.md)。
 
 | 阶段 | 材料 | 阅读提示 |
 | --- | --- | --- |
 | 11 月 3 日开题 | [开题报告 PDF](01-proposal/T1-proposal.pdf) | 研究问题、初步设计和计划 |
 | 11 月 17 日中期 | [中期报告 PDF](02-midterm/T1-midterm.pdf) · [Word 原稿](02-midterm/T1-midterm.docx) · [18 次评分记录](02-midterm/T1-midterm-scores.txt) | 这些分数来自当时的 P2 评测，和期末隐藏测试分开看 |
-| 期末班级展示，42 页 | [PPT](03-final/T1-class-42.pptx) · [逐页备注](03-final/T1-class-42-notes.md) · [第六部分讲稿](03-final/part-06.md) | 备注从这份 PPT 按页提取 |
-| 期末班级展示，39 页 | [PPT](03-final/T1-class-39.pptx) · [配套 Word 讲稿](03-final/T1-class-39-notes.docx) | 较早版本，讲稿页码只对应这一版 |
+| 期末课堂实讲版，42 页 | [PPT](03-final/T1-class-42.pptx) · [逐页备注](03-final/T1-class-42-notes.md) · [第六部分讲稿](03-final/part-06.md) | 备注从这份 PPT 按页提取 |
+| 期末展示早期版，39 页 | [PPT](03-final/T1-class-39.pptx) · [配套 Word 讲稿](03-final/T1-class-39-notes.docx) | 较早版本，讲稿页码只对应这一版 |
 | 期末研究汇报，22 页 | [原目录](../t1-team/final-20261222/README.md) · [PDF](../t1-team/final-20261222/T1-final.pdf) · [PPT](../t1-team/final-20261222/T1-final.pptx) · [讲稿及答疑](../t1-team/final-20261222/talk.md) | 适合逐项核对实验和数字 |
 
 各阶段原件保留当时的署名。课程材料存档只记录文件版本，向老师和助教递交的情况另行确认。
