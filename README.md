@@ -4,7 +4,9 @@
 
 ## NeurIPS 2026 Virtual Embryo Challenge
 
-**12 月 22 日期末汇报**　[汇报入口](docs/t1-team/final-20261222/README.md) · [预览 PDF](docs/t1-team/final-20261222/T1-final.pdf) · [PPT](docs/t1-team/final-20261222/T1-final.pptx) · [讲稿和答疑](docs/t1-team/final-20261222/talk.md) · [各页数据与复算](analysis/t1_final_20261222/README.md)
+**[T1 课程材料归档](docs/course-reports/README.md)**　[开题](docs/course-reports/01-proposal/T1-proposal.pdf) · [中期](docs/course-reports/02-midterm/T1-midterm.pdf) · [42 页班级展示稿](docs/course-reports/03-final/T1-class-42.pptx) · [逐页备注](docs/course-reports/03-final/T1-class-42-notes.md) · [39 页版配套讲稿](docs/course-reports/03-final/T1-class-39-notes.docx)
+
+**12 月 22 日期末汇报（22 页）**　[汇报入口](docs/t1-team/final-20261222/README.md) · [预览 PDF](docs/t1-team/final-20261222/T1-final.pdf) · [PPT](docs/t1-team/final-20261222/T1-final.pptx) · [讲稿和答疑](docs/t1-team/final-20261222/talk.md) · [各页数据与复算](analysis/t1_final_20261222/README.md)
 
 正式 12 群模型在 E12.5 上从 68.7773 提高到 69.5202。24 群是后续的本地研究方案。汇报用第 7 行演示 24 群算法，并在附录用正式版第 38 行复核。运行 `python3 -B analysis/t1_final_20261222/verify.py` 可离线核对成绩与实验表。
 

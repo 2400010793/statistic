@@ -1,0 +1,21 @@
+截至2026年11月17日已记录的18次有效P2评分
+所有指标为官方技能分，越高越好；不是独立最终测试。
+模型	总分	DE	方向	MMD	Variogram	目录
+copy_last	46.7599	38.2398	51.6371	48.7436	48.3381	initial_model
+ridge_type_shift	47.1511	40.7197	53.6425	50.1988	42.5044	initial_model
+ridge_quarter	46.5668	38.6979	52.7507	49.4528	44.3442	update_round2
+pca20_half	46.9898	40.5015	53.3095	49.8371	42.9298	update_round2
+positive_ridge	47.5588	39.4408	52.2830	49.7934	48.4492	hurdle_round3
+hurdle_knn	48.8307	40.5015	53.8986	51.2172	49.3275	hurdle_round3
+neural_ot	48.9065	40.2128	53.2305	51.2733	50.8184	architecture_round4
+neural_ot_growth	47.2643	38.7652	51.4288	49.9623	48.6354	architecture_round4
+neural_ot_decode	50.7919	43.5458	53.8803	53.7910	51.4905	decoder_round6
+neural_joint_support	50.7881	42.8839	54.3323	53.9113	51.5534	support_round8
+gaussian_fixed_source	49.8177	43.2941	53.2951	51.8584	50.5645	anchor_round12
+neural_residual_half	50.3722	43.5458	53.6643	52.7457	51.2299	neural_shrink_round15
+neural_crosslabel_debiased	50.7588	43.4608	53.7812	53.9004	51.3911	crosslabel_audit_round18
+moving_ot_debiased	50.1206	42.9645	53.5479	52.5263	51.1729	moving_shared_round29
+guarded_gene_axis_mmd	50.0947	43.2941	53.6972	52.0962	51.0902	shared_gene_axis_round34
+neural_expanded_protected_axis	50.7971	43.3784	53.9465	53.8821	51.5062	expanded_protection_round36
+neural_population_direction	51.0397	44.0535	54.1201	54.0984	51.3338	population_direction_round40
+neural_orthogonal_mean_debias	50.7643	43.4608	54.0202	53.8201	51.2403	residual_population_round47
